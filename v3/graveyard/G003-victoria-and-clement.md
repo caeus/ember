@@ -1,10 +1,23 @@
+> # KILLED
+>
+> **Reason.** The scene's whole payload was Clement saying something with total conviction
+> that he had no way of knowing — and there is no mechanism for him to know it. He is not
+> affected. The priming, if it happens at all, is a *consequence* of sleeping with Victoria,
+> not a precondition, so any uncanny certainty in or just after the encounter runs the
+> causality backwards. It was foreshadowing with nothing behind it.
+>
+> He is a sore loser. That is enough, and it is what G010 is for.
+>
+> **Do not regenerate** any variant where a character demonstrates knowledge the Field has
+> not had time to give them, or where an encounter announces its own significance.
+
 ---
 id: G003
 title: Victoria and Clement
 pov: Victoria
 when: before the original sleepers wake [OPEN — could sit either side]
 advances: [REL, CHAR, PLOT, MYSTERY]
-status: pool
+status: graveyard
 parents: [candidate-3]
 needs: []
 ---

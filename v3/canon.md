@@ -234,6 +234,14 @@ Unknown to Victoria, and initially to the reader: **sexual contact with her can 
 sensitize people to the Field.** Partners carry an increased probability of later
 manifestation.
 
+**Manifestation is deferred, always.** Priming raises a probability; it produces nothing in
+the encounter and nothing adjacent to it. A partner shows no symptom, no intuition, no
+uncanny certainty at the time — whatever comes, comes later, separated from the cause by
+enough time and enough other life that neither they nor the reader can draw the line.
+
+A scene in which a partner demonstrates knowledge they could not have is **backwards** and
+is the reason G003 is in the graveyard.
+
 `[OPEN, non-sacred]` Victoria eventually realizes she may have altered people without their
 knowledge or consent. The moral weight must land as:
 

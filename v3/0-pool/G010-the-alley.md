@@ -24,8 +24,9 @@ and it is the best thing that has ever happened to him.
    and entirely about him. `[Craft constraint: the reader must be able to see the taxonomy
    working and see that it is a taxonomy. No authorial elbow in the ribs.]`
 3. **She picks him.** Not seduction and not charity — something brisker, that he has no
-   category for at all. The scene's engine is that nothing in his model predicted this, and
-   his model's first move is to explain it anyway.
+   category for at all. She wants to, he is there, that is the entire chain of reasoning.
+   The scene's engine is that nothing in his model predicted this, and his model's first
+   move is to explain it anyway.
 4. The alley. First time, and it should be written as overwhelming rather than triumphant —
    mostly sensation, very little thought, and the thought that does arrive is wrong.
    `[Keep it short and non-explicit at scaffold level. What matters is beat 5.]`
@@ -33,9 +34,12 @@ and it is the best thing that has ever happened to him.
    woman, right now. And every marker he filed in beat 2 says she is beneath wanting. Two
    things he believes are both true and cannot both be true, and he is far too happy to
    notice he has a problem.
-6. She leaves without ceremony and **without a name.** He doesn't ask — asking isn't in his
-   script, and by the time he thinks of it she's gone. `[The missing name is the whole
-   plot. It must cost him nothing in the moment.]`
+6. She leaves without ceremony and **without a name — in either direction.** He doesn't
+   ask; asking isn't in his script, and by the time he thinks of it she's gone. She never
+   asks either, and it costs her nothing, because a name was never part of what this was
+   for. `[The missing name is the whole plot, and it must cost him nothing in the moment.
+   The asymmetry is the cruelty: he will spend years hunting a woman who never knew who he
+   was.]`
 7. Afterwards: the reinterpretation. He does not conclude *I was wrong about women.* He
    concludes **he was right all along and has finally been recognized** — the world
    corrected itself, late, in his favour. The resentment survives intact and is now
@@ -55,20 +59,24 @@ and it is the best thing that has ever happened to him.
 - **The worldview is stressed, not refuted** (canon §4). Beat 7 is the point: the encounter
   should have broken his model and instead it *fed* it. The breaking comes much later and
   costs much more. Any version where he softens here is wrong.
-- **Victoria's agency is protected.** She chooses, acts, and leaves. Nothing in this scene
-  may frame her as reckless, compulsive, damaged, or driven — the POV character will frame
-  her that way, and the prose must let the reader see the framing as his.
+- **Victoria's agency is protected.** She chooses, acts, and leaves. She is acting on plain
+  appetite — she wants to, he's there, and that is a complete motive with no wound
+  underneath it and no plot function hiding in it. Nothing here may frame her as reckless,
+  compulsive, damaged or driven; the POV character will frame her that way, and the prose
+  must let the reader see the framing as his. Per canon §4 this is who she is before any of
+  this, and the book never revises it.
+- **She doesn't know his name either**, and never wanted it. He is not a person she
+  selected, he is a person who was there. That asymmetry is the engine of everything that
+  follows: he builds a life around a woman who never knew who he was.
 - `[OPEN]` Whether the priming (reveal row 7) happens here. If it does, this is the origin
   of whatever Clement later becomes, and the scene is carrying far more than it appears to.
   Nothing in the writing should hint either way.
 
-**Collision — needs resolving.** `G003` is this encounter's aftermath from **Victoria's**
-POV, which would hand the reader her identity immediately and destroy the concealment. Three
-ways out:
+**Collision — resolved.** `G003` held this encounter's aftermath from Victoria's POV and
+is now in the graveyard: it had Clement voicing a certainty he had no mechanism for, and it
+would have handed the reader her identity on sight. Nothing from it needs rescuing here.
 
-1. **G003 moves much later** — becomes the reveal. The alley told twice, his version first,
-   hers after the reader has spent the book with the hunt. Strongest, and expensive: it
-   means G003's "strange certainty" beat happens in the alley, which changes it.
-2. **G003 becomes a different, later encounter** — after he finds her again. Keeps both
-   scenes; costs the alley its uniqueness.
-3. **G003 retires.** Its content folds into this scene and its reveal-side twin.
+**The scene still needs its Victoria-side twin eventually** — the alley told from her end,
+placed late enough to be the reveal rather than a spoiler. That is a future genome, and it
+must obey canon §4's deferred-manifestation rule: nothing uncanny happens to either of them
+in that alley.

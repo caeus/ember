@@ -24,7 +24,8 @@ up. A line that never becomes a scene was never an idea worth having.
 | B7 | A woken sleeper has a bad day and cannot tell whether it means anything | sleeper, post-waking | CHAR, MYSTERY |
 | B8 | Clement tells people about the alley and is not believed | Clement | CHAR, REL |
 | B18 | The hunt: Clement goes back, repeatedly, and builds a method out of it | Clement | CHAR, PLOT |
-| B19 | Clement finds her, and she does not remember him | Clement | REL, CHAR |
+| B19 | Clement finds her — she never knew who he was in the first place | Clement | REL, CHAR |
+| B21 | The alley from Victoria's end, placed late enough to be the reveal | Victoria | REL → reveal row 9-adjacent |
 | B20 | What the hunt costs him — the circle he loses, or keeps, for her sake | Clement | CHAR, REL |
 | B9 | Someone coins "brain to brain interference" in a sceptical brush-off that outlives them | institutional | WB → reveal row 6 |
 | B10 | Imogen after waking, failing to describe anything useful to anyone who needs her to | sleeper | CHAR, MYSTERY |
@@ -54,7 +55,7 @@ Carried over from the four unscored candidates. Written as beat scaffolds, all i
 |---|---|---|---|---|---|---|
 | G001 | Hugo at the Bedside | caretaker (sleeper's sister) | ~wk 7 of the sleep | MYSTERY, CHAR, WB | | |
 | G002 | Near Leaves | Imogen, asleep | mid-sleep | CHAR, REL, WB | | |
-| G003 | Victoria and Clement | Victoria | pre-waking | REL, CHAR, PLOT, MYSTERY | | |
+| G003 | Victoria and Clement | Victoria | — | — | **kill** | backwards causality; see graveyard |
 | G005 | Victoria Was There | Victoria | flashback, read after row 8 | PLOT, REL, MYSTERY, CHAR | | yours, added out of band |
 | G010 | The Alley | Clement | early | CHAR, REL, PLOT | | yours, added out of band |
 
