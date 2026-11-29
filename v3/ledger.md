@@ -30,6 +30,7 @@ generated; it is not a score or a commitment.
 | B11 | One sleeper does not wake with the others `[speculative]` | caretaker or institutional | PLOT |
 | B12 | Imogen notices what remains of Witness, and cannot tell it from grief `[speculative]` | Imogen, post-waking | REL, CHAR |
 | B13 | Two people with nothing in common went under within the same hour — someone notices the timestamps before anyone can say what it means | institutional or adjacent | PLOT, MYSTERY |
+| B21 | Miriam adds location and onset time to her spreadsheet and continues collecting accounts; no useful correlation is assumed | Miriam | MYSTERY, CHAR, PLOT |
 | B14 | A cohort wakes together, and the people who get them back have no idea they are a cohort | caretaker | CHAR, INST |
 | B17 | Hugo notices the world is more alive and more dull at once, and does not count it as a symptom | Hugo | CHAR, WB |
 
@@ -151,3 +152,9 @@ substantial, and the user has not decided to incur them.
 ## Spine commitment — G010
 
 The user approved the full Clement draft and requested spine placement. G010 keeps its ID and original title; the earlier scaffold is retained alongside the approved prose. The draft ends on her unexplained thanks, before Clement's reinterpretation or hunt. His degree, the precise chapter position, and the timing relative to the original event remain open.
+
+## Out-of-band spine commitment — G020
+
+| id | title | pov | when | advances | verdict | notes |
+|---|---|---|---|---|---|---|
+| G020 | [Three Weeks](3-spine/G020-three-weeks/draft.md) | Miriam, Gabriel's mother and a nurse | ~week 3 of original sleep | CHAR, REL, INST, PLOT, MYSTERY | spine (user request) | approved draft with names; next step B21: add location and onset time to spreadsheet |
