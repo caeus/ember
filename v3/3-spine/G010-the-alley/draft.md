@@ -250,6 +250,8 @@ At some point he stopped worrying about what he looked like.
 
 She adjusted her skirt and took out her phone.
 
+It occurred to him that she hadn't been wearing underwear. Had she gone out like that?
+
 "Oh, shit. I really need to go."
 
 "Where?"
