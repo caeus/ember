@@ -240,11 +240,19 @@ For a moment he simply stared at her.
 
 She looked up at him, searching his face. He nodded, managing a breathless yes.
 
-His thoughts deserted him.
+When she knelt, he glanced nervously toward the entrance to the alley.
+
+He could hardly believe what was happening.
+
+A little later, she stood up and lifted her skirt.
+
+She wasn't wearing underwear.
+
+Had she gone out like that?
+
+She drew him toward her before he could give it much thought.
 
 Everything that followed seemed impossibly fast. He was painfully aware of his own inexperience, of where to put his hands, of whether he was supposed to say something. Each time he hesitated, she guided him.
-
-She wasn't wearing underwear. Had she gone out like that?
 
 At some point he stopped worrying about what he looked like.
 
