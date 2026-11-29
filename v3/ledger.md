@@ -70,7 +70,7 @@ the reader has lived through, and that material has to exist first.
 
 ## Continuity and assimilation queue
 
-**Editorial debts, not verdicts.** Keep unresolved questions visible rather than resolving them through prose. Binding statements live in `canon.md`; unaccepted event candidates live in `events.md`. No genome has been scored or promoted.
+**Editorial debts, not verdicts.** Keep unresolved questions visible rather than resolving them through prose. Binding statements live in `canon.md`; unaccepted event candidates live in `events.md`. No pool genome has been scored or promoted.
 
 **Established:** event duration equals rig uptime (§4); the first cohort wakes when Hugo unplugs while clearing his flat on 26 October 2031 (§6a). These are no longer proposals.
 
@@ -139,3 +139,11 @@ the author-only physics in §10.
 **Deferred, not seeded as a genome:** E008, Victoria taking custody of an abandoned
 child. The emotional appeal is strong; the legal and long-term story obligations are
 substantial, and the user has not decided to incur them.
+
+---
+
+## Out-of-band spine commitment — G019
+
+| id | title | pov | when | advances | verdict | notes |
+|---|---|---|---|---|---|---|
+| G019 | [Someone Who Stays](3-spine/G019-someone-who-stays/draft.md) | Imogen, asleep | during original sleep; exact placement open | CHAR, REL, WB, MYSTERY | spine (user request) | approved prose and revised ending, created directly at spine at the user's request; no additional continuation |

@@ -14,7 +14,7 @@ without a position here is just a loose fact, and loose facts leak early.
 |---|---|---|---|---|
 | 1 | opening | people are entering months-long stupors; their brains are busy | canon §1 | fixed |
 | 2 | early | the medical categories don't fit, and nobody has a better one | canon §3 | fixed |
-| 3 | during | sleepers experience *something*, incommunicable and unshared | canon §2, G002 | fixed |
+| 3 | during | sleepers experience *something*, incommunicable and unshared | canon §2, G019, G002 | fixed |
 | 4 | — | the sleepers wake, nearly together, on **26 October 2031** | canon §1, §6a | fixed |
 | 5 | — | replicas — further events, each a synchronous cohort | canon §1 | fixed |
 | 5a | — | the synchrony is undeniable; the phenomenon becomes countable, and official | canon §1, §5 | fixed |
