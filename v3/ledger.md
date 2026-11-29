@@ -47,7 +47,7 @@ interference in the wave sense · the compound-word register.
 ## Generation 001 — post-reset
 
 Carried over from the four unscored candidates. Written as beat scaffolds, all in
-`0-pool/`, all awaiting a verdict.
+`0-pool/` at generation time; G010 has since been committed.
 
 | id | title | pov | when | advances | verdict | notes |
 |---|---|---|---|---|---|---|
@@ -55,7 +55,7 @@ Carried over from the four unscored candidates. Written as beat scaffolds, all i
 | G002 | Near Leaves | Imogen, asleep | mid-sleep | CHAR, REL, WB | | |
 | G003 | The Promise | Victoria (first POV) | after G010 with intervening scenes; exact placement open | CHAR, REL, PLOT | | wants monogamy; cheated with Clement; weaponizes boyfriend's jealousy |
 | G005 | Victoria Was There | Victoria | flashback, read after row 8 | PLOT, REL, MYSTERY, CHAR | | yours, added out of band |
-| G010 | The Alley | Clement | early | CHAR, REL, PLOT | | yours, added out of band |
+| G010 | [The Alley](3-spine/G010-the-alley/draft.md) | Clement | early | CHAR, REL, PLOT | spine (user request) | approved prose; ends before the hunt |
 
 **Spread check.** Five live genomes after the Hugo set went to `stashed/`: a caretaker, a
 sleeper, Victoria twice, Clement once. Better. Still missing anything institutional, public,
@@ -70,11 +70,11 @@ the reader has lived through, and that material has to exist first.
 
 ## Continuity and assimilation queue
 
-**Editorial debts, not verdicts.** Keep unresolved questions visible rather than resolving them through prose. Binding statements live in `canon.md`; unaccepted event candidates live in `events.md`. No pool genome has been scored or promoted.
+**Editorial debts, not verdicts.** Keep unresolved questions visible rather than resolving them through prose. Binding statements live in `canon.md`; unaccepted event candidates live in `events.md`. The remaining pool genomes are unscored; G010 has been promoted.
 
 **Established:** event duration equals rig uptime (§4); the first cohort wakes when Hugo unplugs while clearing his flat on 26 October 2031 (§6a). These are no longer proposals.
 
-**Resolved by user direction:** G001 is now `The Same Hour`, a caretaker meeting a researcher curious about apparently synchronous cases; **it is not Hugo**, and the questions do not imply a causal discovery. G010 is Clement's encounter with an unnamed woman; G003 provides the **first Victoria POV**, revealing her identity **relatively soon, but not immediately**. Some intervening material is intended; exact placement is open. Her identity is not a major mystery, and Clement still lacks her name. Both scenes remain unscored.
+**Resolved by user direction:** G001 is now `The Same Hour`, a caretaker meeting a researcher curious about apparently synchronous cases; **it is not Hugo**, and the questions do not imply a causal discovery. G010 is Clement's encounter with an unnamed woman; G003 provides the **first Victoria POV**, revealing her identity **relatively soon, but not immediately**. Some intervening material is intended; exact placement is open. Her identity is not a major mystery, and Clement still lacks her name. G003 remains unscored; G010 is committed to the spine.
 
 | material | outstanding collision / consolidation task |
 |---|---|
@@ -147,3 +147,7 @@ substantial, and the user has not decided to incur them.
 | id | title | pov | when | advances | verdict | notes |
 |---|---|---|---|---|---|---|
 | G019 | [Someone Who Stays](3-spine/G019-someone-who-stays/draft.md) | Imogen, asleep | during original sleep; exact placement open | CHAR, REL, WB, MYSTERY | spine (user request) | approved prose and revised ending, created directly at spine at the user's request; no additional continuation |
+
+## Spine commitment — G010
+
+The user approved the full Clement draft and requested spine placement. G010 keeps its ID and original title; the earlier scaffold is retained alongside the approved prose. The draft ends on her unexplained thanks, before Clement's reinterpretation or hunt. His degree, the precise chapter position, and the timing relative to the original event remain open.

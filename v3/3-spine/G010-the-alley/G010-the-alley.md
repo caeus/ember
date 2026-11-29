@@ -4,7 +4,7 @@ title: The Alley
 pov: Clement
 when: early. Before any of this is a phenomenon. `[OPEN: relative to the original event]`
 advances: [CHAR, REL, PLOT]
-status: pool
+status: spine
 parents: []          # user-supplied, out of band
 needs: []
 cycle:
@@ -14,10 +14,10 @@ cycle:
     conflict: "His desire contradicts his own taxonomy; asking her name is outside his script."
     disaster: "Yes, but: the encounter is overwhelming and gratifying, yet she leaves unnamed before he can establish a way to find her."
   sequel:
-    reaction: "Reinterprets the encounter as recognition rather than refutation of his worldview."
+    reaction: "Bewilderment at her abrupt departure and thanks."
     dilemma: null
-    decision: "Begins trying to find her despite not knowing her name."
-  note: "No initial goal to seek her is shown; the encounter generates that desire. The hunt is the next goal, not an already completed action."
+    decision: null
+  note: "The approved draft begins with gaming and hunger, then generates a desire for this woman. It ends on bewilderment; reinterpretation and the hunt are deferred, not committed actions."
 ---
 
 **Logline.** A woman Clement has already filed under *worthless* takes him into an alley,
@@ -74,3 +74,5 @@ and it is the best thing that has ever happened to him.
   of whatever Clement later becomes, and the scene is carrying far more than it appears to.
   Nothing in the writing should hint either way.
 
+
+**Spine commitment.** The user approved `draft.md` as written and requested its addition to the spine. The original scaffold above remains as development history; beats 7–8 are prospective continuation, not events in the approved draft. The draft does not explicitly establish a first sexual encounter or a fixed field of study. Its endpoint is the unanswered question about her thanks. No decision to begin the hunt is yet dramatized.
