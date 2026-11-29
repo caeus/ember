@@ -244,13 +244,13 @@ His thoughts deserted him.
 
 Everything that followed seemed impossibly fast. He was painfully aware of his own inexperience, of where to put his hands, of whether he was supposed to say something. Each time he hesitated, she guided him.
 
+She wasn't wearing underwear. Had she gone out like that?
+
 At some point he stopped worrying about what he looked like.
 
 ***
 
 She adjusted her skirt and took out her phone.
-
-It occurred to him that she hadn't been wearing underwear. Had she gone out like that?
 
 "Oh, shit. I really need to go."
 
