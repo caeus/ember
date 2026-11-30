@@ -3,7 +3,6 @@ id: G014
 title: The Unsealing
 pov: Imogen, asleep
 when: during her original sleep; [OPEN] relative to G002
-advances: [REL, CHAR, MYSTERY]
 status: pool
 parents: [E004]
 needs: ["whether a native entity can be held or released through a human bond"]

@@ -3,7 +3,6 @@ id: G006
 title: The Fourth Run
 pov: Hugo
 when: well after G004. The fourth time he turns the units on.
-advances: [CHAR, PLOT, MYSTERY]
 status: pool
 parents: [G004]
 needs: ["Hugo's mundane experimental domain (canon §4)", "a name for the events (see Notes)"]
@@ -63,7 +62,7 @@ good method requires it, and does not use the word coincidence any more.
   settled and the method has absorbed it. **If G004 and G006 both survive, they must not be
   the same scene twice** — G004 is a man arguing with himself, G006 is a man who has
   finished arguing.
-- MYSTERY: the reader gets everything and still cannot predict the next event, because
+- the reader gets everything and still cannot predict the next event, because
   Hugo's parameters mean nothing to them either.
 - Withheld: the outcome of run 4. It belongs to someone who never learns a cause.
 - `[OPEN]` Does he know, by run 4, that people are going under? Almost certainly. Whether

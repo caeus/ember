@@ -3,7 +3,6 @@ id: G001
 title: The Same Hour
 pov: Caretaker — the sleeper's older sister [name OPEN]. Sleeper is unrelated to Imogen.
 when: ~week 7 of the original sleep event, well before the waking
-advances: [MYSTERY, CHAR, WB]
 status: pool
 parents: []
 needs: []

@@ -3,7 +3,6 @@ id: G002
 title: Near Leaves
 pov: Imogen, asleep
 when: mid-sleep, somewhere in the middle third of her three months
-advances: [CHAR, REL, WB]
 status: pool
 parents: [candidate-2]
 needs: []
@@ -52,7 +51,7 @@ choice, made for reasons she could state if she had language.
   comprehension doesn't follow.
 - Keeps Near and Witness characterized by **manner**, never by appearance. Resist giving
   either a face, a voice or a name she hears.
-- REL: this is the scene that makes Witness matter later. The bond is chosen, not received,
+- this is the scene that makes Witness matter later. The bond is chosen, not received,
   which should cost her something after she wakes.
 - Risk flag: this genome is the easiest in the pool to overwrite into lyrical mush. If
   promoted, the draft needs hard concrete verbs and short sentences.

@@ -3,7 +3,6 @@ id: G015
 title: Publish
 pov: Hugo
 when: late, after deaths linked in his mind to his runs and after the reader's Hugo reveal
-advances: [CHAR, PLOT]
 status: pool
 parents: [E005]
 needs: ["whether and how Hugo's experiments caused deaths", "the mundane domain and what the operational blueprints actually contain"]

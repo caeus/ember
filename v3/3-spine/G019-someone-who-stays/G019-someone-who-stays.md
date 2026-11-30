@@ -3,7 +3,6 @@ id: G019
 title: Someone Who Stays
 pov: Imogen, asleep
 when: during the original sleep, before G002; exact placement open
-advances: [CHAR, REL, WB, MYSTERY]
 status: spine
 parents: []
 needs: []

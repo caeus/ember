@@ -3,7 +3,6 @@ id: G003
 title: The Promise
 pov: Victoria — her first POV scene in the book
 when: after G010, with some intervening scenes; exact placement [OPEN]
-advances: [CHAR, REL, PLOT]
 status: pool
 parents: [candidate-3, G010]
 needs: ["identity of Victoria's boyfriend; if Hugo, how to preserve reveal row 9"]

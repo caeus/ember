@@ -4,7 +4,6 @@ title: The Second Experiment
 pov: Hugo
 when: a later run — run 3. `[Renumbered: G007 now holds run 2. These are not the same
       scene and must not be collapsed — G007 is relief, G004 is the hope underneath it.]`
-advances: [CHAR, PLOT, MYSTERY]
 status: pool
 parents: [candidate-4]
 needs: ["Hugo's mundane experimental domain (canon §4)"]
@@ -45,7 +44,7 @@ on, and catches himself hoping it isn't.
 
 **Notes**
 
-- MYSTERY without revelation: the reader learns Hugo's relationship to the thing, not the
+- Mystery without revelation: the reader learns Hugo's relationship to the thing, not the
   mechanism. Outcome is **not shown here** — it belongs to another POV entirely, ideally
   someone who never learns a cause.
 - This is the genome that turns him from secretive to culpable. Everything before it can

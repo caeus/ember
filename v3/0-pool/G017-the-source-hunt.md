@@ -3,7 +3,6 @@ id: G017
 title: The Source Hunt
 pov: sister of someone who died during a sleeper episode
 when: after G015's anonymous blueprint leak; before any source is publicly established
-advances: [CHAR, PLOT, WB]
 status: pool
 parents: [E006, E005]
 needs: ["whether fatal sleeper cases occurred", "what identifying traces the leaked blueprints contain"]

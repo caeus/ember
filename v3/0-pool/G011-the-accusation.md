@@ -3,7 +3,6 @@ id: G011
 title: The Accusation
 pov: spouse of an investigative journalist
 when: after the journalist's affair with Victoria; [OPEN] relative to reveal row 7
-advances: [CHAR, REL, PLOT]
 status: pool
 parents: [E001]
 needs: ["journalist's identity and relationship terms; no confirmed cause of his change"]

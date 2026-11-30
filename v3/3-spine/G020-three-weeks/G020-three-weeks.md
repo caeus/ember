@@ -3,7 +3,6 @@ id: G020
 title: Three Weeks
 pov: Miriam, nurse and mother of Gabriel, an original sleeper
 when: approximately three weeks into the original sleep
-advances: [CHAR, REL, INST, PLOT, MYSTERY]
 status: spine
 parents: []
 needs: []

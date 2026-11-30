@@ -135,8 +135,7 @@ conflicts, disasters and dilemmas. Use `act`, `face`, `consider` and `decide` to
 generate causal continuations. A twist can emerge from an unexpected but believable
 resolution of a conflict, especially when it forces a character to change course.
 Use existing event candidates or new external shocks only where they are useful;
-there is no mandatory event-generation pass. Preserve the variety of narrative
-functions below rather than requiring every genome to advance plot.
+there is no mandatory event-generation pass. Vary the dramatic purpose of scenes rather than requiring every genome to advance plot.
 
 Each genome is:
 
@@ -152,17 +151,6 @@ require a time jump or a second location, it is two genomes.
 generation can hold something from inside Imogen's sleep, something months later, something
 around Victoria, something near Hugo. Four cosmetic variants of one idea is a failed
 generation.
-
-**Every genome declares what it advances:**
-
-| tag | advances |
-|---|---|
-| `WB` | worldbuilding |
-| `INST` | institutional or societal response |
-| `CHAR` | character development |
-| `REL` | relationship |
-| `PLOT` | causal / plot movement |
-| `MYSTERY` | useful pressure without cheap revelation |
 
 Prefer **observable situations and consequential choices** over exposition.
 
@@ -292,7 +280,6 @@ id: G001
 title: The Same Hour
 pov: <character, and their relation to the case>
 when: <position in chronology, relative — not a date>
-advances: [MYSTERY, CHAR]
 status: pool | kept | developed | spine | graveyard
 parents: []          # genome IDs this was mutated from, or the backlog line it came from
 needs: []            # [OPEN] canon points this genome would force closed

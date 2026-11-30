@@ -3,7 +3,6 @@ id: G018
 title: The Unbidden Draft
 pov: partner of a second, apparently ordinary whistleblower
 when: after the first anonymous source is detained
-advances: [CHAR, REL, MYSTERY]
 status: pool
 parents: [E007]
 needs: ["whether the second source is recruited, coerced, or affected by the Field"]

@@ -3,7 +3,6 @@ id: G016
 title: The Second Account
 pov: an investigator interviewing a detained anonymous whistleblower
 when: after a succession of credible political corruption revelations
-advances: [PLOT, MYSTERY, WB]
 status: pool
 parents: [E007]
 needs: ["political jurisdiction and the allegations' factual scope"]

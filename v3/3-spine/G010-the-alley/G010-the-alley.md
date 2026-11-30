@@ -3,7 +3,6 @@ id: G010
 title: The Alley
 pov: Clement
 when: early. Before any of this is a phenomenon. `[OPEN: relative to the original event]`
-advances: [CHAR, REL, PLOT]
 status: spine
 parents: []          # user-supplied, out of band
 needs: []

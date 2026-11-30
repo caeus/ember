@@ -3,7 +3,6 @@ id: G012
 title: Let Me Back
 pov: an original sleeper, recently awakened
 when: after 26 October 2031, during rehabilitation
-advances: [CHAR, REL, PLOT]
 status: pool
 parents: [E002]
 needs: []

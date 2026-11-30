@@ -3,7 +3,6 @@ id: G007
 title: The Relief
 pov: Hugo
 when: the second run — the first one he decided to do. `[OPEN: chronology, see Notes]`
-advances: [CHAR, PLOT, REL]
 status: pool
 parents: []          # user-supplied, out of band
 needs: ["who the related sleeper is", "whether the related sleeper is awake at this point"]

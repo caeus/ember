@@ -4,7 +4,6 @@ title: Victoria Was There
 pov: Victoria [OPEN — see Notes, this choice decides what the reveal means]
 when: flashback. Hours before Hugo first runs the experiment — the original sleeper event.
       Positioned for the reader *after* Hugo's reveal.
-advances: [PLOT, REL, MYSTERY, CHAR]
 status: pool
 parents: []          # user-supplied, out of band
 needs: ["Hugo's mundane experimental domain (canon §4)", "what Victoria and Hugo were to each other"]

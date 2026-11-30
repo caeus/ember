@@ -3,7 +3,6 @@ id: G013
 title: The Clip
 pov: Clement
 when: after his redpill friendships are established; [OPEN] relative to his hunt
-advances: [CHAR, REL, PLOT]
 status: pool
 parents: [E003]
 needs: []

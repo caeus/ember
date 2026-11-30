@@ -3,7 +3,6 @@ id: G009
 title: The Arithmetic
 pov: Hugo
 when: a later run. The second time the person closest to him goes under.
-advances: [CHAR, PLOT, REL]
 status: pool
 parents: [G007]
 needs: ["who the related sleeper is"]

@@ -3,7 +3,6 @@ id: G008
 title: By Morning
 pov: Hugo
 when: the end of the original event. Positioned for the reader *after* reveal row 8.
-advances: [PLOT, CHAR, MYSTERY]
 status: pool
 parents: []          # user-supplied, out of band
 needs: []
