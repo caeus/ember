@@ -21,7 +21,7 @@ generated; it is not a score or a commitment.
 | B5 | The phenomenon as content — a joke format, a grift, a revival — before it is an event | ordinary affected |
 | B6 | An animal does something undeniable and uninterpretable, witnessed by someone with no framework | adjacent |
 | B7 | A woken sleeper has a bad day and cannot tell whether it means anything | sleeper, post-waking |
-| B8 | Clement tells people about the alley and is not believed | Clement |
+| B8 | Clement tells people about the alley and is not believed (realized in G021) | Clement |
 | B18 | The hunt: Clement goes back, repeatedly, and builds a method out of it | Clement |
 | B19 | Clement finds her, and she does not remember him | Clement |
 | B20 | What the hunt costs him — the circle he loses, or keeps, for her sake | Clement |
@@ -158,3 +158,11 @@ The user approved the full Clement draft and requested spine placement. G010 kee
 | id | title | pov | when | verdict | notes |
 |---|---|---|---|---|---|
 | G020 | [Three Weeks](3-spine/G020-three-weeks/draft.md) | Miriam, Gabriel's mother and a nurse | ~week 3 of original sleep | spine (user request) | approved draft with names; next step B21: add location and onset time to spreadsheet |
+
+## Out-of-band spine commitment — G021
+
+| id | title | pov | when | verdict | notes |
+|---|---|---|---|---|---|
+| G021 | [The Confession](3-spine/G021-the-confession/draft.md) | Clement | immediately after G010 and over the following weeks | spine (user request) | user accepts placement, not every part of the prose; B8 realized, B18 seeded; Victoria is an invented name from Clement's perspective |
+
+Exact chapter placement remains open. The user requested preservation of the draft despite reservations about the whole excerpt.

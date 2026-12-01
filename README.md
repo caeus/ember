@@ -20,7 +20,7 @@ The active continuity is **v3**. Start with [v3/canon.md](v3/canon.md); the root
 - 12 active pool genomes (G001–G003, G005, G011–G018); no verdicts or promotions recorded for the active pool.
 - 5 paused Hugo genomes (G004, G006–G009); all still at pool status.
 - 8 event candidates (E001–E008), none canonically accepted.
-- 3 committed spine scenes ([G019 — Someone Who Stays](v3/3-spine/G019-someone-who-stays/draft.md), [G010 — The Alley](v3/3-spine/G010-the-alley/draft.md), [G020 — Three Weeks](v3/3-spine/G020-three-weeks/draft.md)); no `1-kept/` or `2-developed/` scenes yet.
+- 4 committed spine scenes ([G019 — Someone Who Stays](v3/3-spine/G019-someone-who-stays/draft.md), [G010 — The Alley](v3/3-spine/G010-the-alley/draft.md), [G020 — Three Weeks](v3/3-spine/G020-three-weeks/draft.md), [G021 — The Confession](v3/3-spine/G021-the-confession/draft.md)); no `1-kept/` or `2-developed/` scenes yet.
 
 **Next pass:** score and develop the existing pool material; the committed drafts have no fixed chapter positions yet. The [continuity and assimilation queue](v3/ledger.md#continuity-and-assimilation-queue) distinguishes unresolved debts from the recently resolved G001 and G003/G010 collisions. The queue is editorial analysis, **not** a verdict.
 
