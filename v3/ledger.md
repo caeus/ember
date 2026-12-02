@@ -166,3 +166,11 @@ The user approved the full Clement draft and requested spine placement. G010 kee
 | G021 | [The Confession](3-spine/G021-the-confession/draft.md) | Clement | immediately after G010 and over the following weeks | spine (user request) | user accepts placement, not every part of the prose; B8 realized, B18 seeded; Victoria is an invented name from Clement's perspective |
 
 Exact chapter placement remains open. The user requested preservation of the draft despite reservations about the whole excerpt.
+
+## Out-of-band spine commitment — G022
+
+| id | title | pov | when | verdict | notes |
+|---|---|---|---|---|---|
+| G022 | [The Evaluation](3-spine/G022-the-evaluation/draft.md) | Clement | after G021; exact chapter placement open | spine (user request) | academic appeal succeeds; teacher privately discloses her daughter is a sleeper and asks for confidentiality; Clement returns to gaming with friends |
+
+Clement's field of study is now established as marketing (superseding the open point in G010). His research into the public attention surrounding the sleepers and his creative work provide an independent thread. B18 remains seeded, not completed. No new goal of finding Victoria is committed here.
