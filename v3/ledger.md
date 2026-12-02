@@ -171,6 +171,6 @@ Exact chapter placement remains open. The user requested preservation of the dra
 
 | id | title | pov | when | verdict | notes |
 |---|---|---|---|---|---|
-| G022 | [The Evaluation](3-spine/G022-the-evaluation/draft.md) | Clement | after G021; exact chapter placement open | spine (user request) | academic appeal succeeds; teacher privately discloses her daughter is a sleeper and asks for confidentiality; Clement returns to gaming with friends |
+| G022 | [The Evaluation](3-spine/G022-the-evaluation/draft.md) | Clement | after G021; exact chapter placement open | spine (user request) | academic appeal succeeds; teacher privately discloses her daughter is a sleeper and asks for confidentiality; Clement returns to gaming with friends and begins defensively reinterpreting the encounter with Victoria |
 
 Clement's field of study is now established as marketing (superseding the open point in G010). His research into the public attention surrounding the sleepers and his creative work provide an independent thread. B18 remains seeded, not completed. No new goal of finding Victoria is committed here.
