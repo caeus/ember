@@ -147,7 +147,7 @@ substantial, and the user has not decided to incur them.
 
 | id | title | pov | when | verdict | notes |
 |---|---|---|---|---|---|
-| G019 | [Someone Who Stays](3-spine/G019-someone-who-stays/draft.md) | Imogen, asleep | during original sleep; exact placement open | spine (user request) | approved prose and revised ending, created directly at spine at the user's request; no additional continuation |
+| G019 | [Someone Who Stays](3-spine/G019-someone-who-stays/draft.md) | Imogen, asleep | during original sleep; exact placement open | spine (user request) | approved prose, created directly at spine at the user's request; revised and reapproved to ground isolation in failed communication, introduce Elliot and Sam, and disguise the puppy's replies as personification; no additional continuation |
 
 ## Spine commitment — G010
 

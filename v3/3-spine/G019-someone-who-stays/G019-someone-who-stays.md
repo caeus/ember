@@ -7,33 +7,35 @@ status: spine
 parents: []
 needs: []
 cycle:
-  shape: mixed
+  shape: scene
   scene:
-    goal: "Understand the people around her and find someone to be with."
-    conflict: "Their exchanges are intelligible to one another but inaccessible to her."
-    disaster: null
+    goal: "Understand what the people around her are saying so she can join their conversations."
+    conflict: "Their meaning always seems within reach, but she cannot quite grasp it despite repeated attempts."
+    disaster: "She gives up on joining the people at the terrace after another failed exchange."
   sequel:
-    reaction: "Recognition and comfort release the flood of sadness and abandonment imagery; gradually she settles."
+    reaction: "Embarrassment, frustration and loneliness; the puppy's companionship gives her relief."
     dilemma: null
     decision: null
-  note: "She finds companionship rather than suffering a final adverse outcome. Her attempt to explain her sadness produces a fleeting suspicion that she is dreaming, not a sustained realization or a new goal."
+  note: "The puppy provides an unexpected alternative to the failed human conversations. Its question about Sam briefly triggers autobiographical reflection, which the pigeon interrupts. No realization that she is asleep or committed investigation follows."
 ---
 
-**Logline.** Unable to join the people around her, Imogen finds an unexpected companion that understands her without words.
+**Logline.** Unable to join the people around her, Imogen finds an unexpected companion in a puppy whose replies seem to come from her own playful personification.
 
 **Beats**
 
-1. Ordinary encounters with connected people sharpen her sourceless sadness; unnoticed discontinuities carry her from a grass field to a crossing, a desk and a terrace.
-2. She tries to join conversations but cannot understand the words, despite recognizing their emotional cadence.
-3. A puppy approaches and she understands its concern without hearing a voice. Images of abandonment flood her.
-4. She holds the puppy as its continued presence gradually settles her.
-5. She searches her memories for an explanation for her sadness. Her waking-life memories prompt a fleeting thought that she might be dreaming.
-6. The thought slips away as the puppy comforts her; a half-remembered idea lingers without resolution.
+1. Imogen attempts to follow two women's conversation at a crossing; its meaning seems tantalizingly familiar but remains elusive.
+2. Her colleague Elliot gives her coffee. She tries joining a group in the kitchen, almost following a story but repeatedly missing its meaning.
+3. At a terrace she cannot establish whether a chair is available, retreats in embarrassment, and sits alone, frustrated by her inability to participate.
+4. A puppy approaches. She speaks for it playfully and discovers a comfortable exchange, recounting her failed conversations and laughing at herself.
+5. They walk and explore together. She mentions her boyfriend, Sam; the puppy's questions prompt her to recall him and briefly wonder where he is.
+6. A pigeon distracts the puppy and interrupts her reflection. She resumes their outing and carries it toward the terrace.
 
 **Notes**
 
 - The people, scenery, apparent speech and puppy are Imogen's renderings; no sensory content is transmitted.
-- Emotional continuity holds across unannounced changes of location. Do not explain the discontinuities in narration.
-- Sadness precedes its apparent causes; the abandonment imagery is not evidence that these events happened.
-- The puppy's apparent meaning is understood directly; neither the underlying identity nor the mechanism is explained to the reader.
-- User approved the prose and revised ending in conversation and requested spine placement. No continuation or final chapter position has been specified.
+- Write her immediate experience as ordinary life. The Field supplies independent semantic content; her rendering does not grant her control over other entities or events. Unremarked discontinuities need not become the focus of the prose.
+- Her frustration and isolation arise from her concrete difficulty participating in conversations. Understanding feels almost attainable, not like learning an unfamiliar language.
+- The puppy's apparent replies are presented as playful pet personification. The semantic exchange is real, but its mechanism and the entity's identity remain concealed from the reader.
+- Imogen's introspection is initially reactive and fragile. The puppy's question triggers it; the interruption ends it without a sustained realization. This describes her current ability, not an invariant of all sleepers.
+- Elliot and Sam are named in the approved prose; no further roles or histories are established.
+- The revised draft was approved by the user for commitment. Exact chapter placement and continuation remain open.

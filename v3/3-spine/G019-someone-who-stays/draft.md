@@ -1,68 +1,100 @@
 # Someone Who Stays
 
-Imogen walked through the grass, letting the taller stems brush against her fingertips. She had been walking for quite some time, though she wasn't particularly tired.
+Imogen walked through the grass, letting the taller stems brush against her fingertips.
 
 A little girl was sitting on her father's lap, feeding him pieces of bread. He pretended to bite her fingers, and she shrieked with laughter. Then she deliberately offered him another piece, already giggling in anticipation.
 
-Imogen smiled. Her eyes began to sting.
+Imogen smiled as she passed.
 
-Oh, come on.
+The traffic light was taking forever. Beside her, two women were talking. One seemed to be complaining about something, judging by the sympathetic expression on the other's face.
 
-She looked away and blinked a few times.
+Imogen listened. She had the distinct impression that the woman was talking about somebody they both disliked. Something about an inconvenience, perhaps. She leaned a little closer, hoping to catch the rest.
 
-The traffic light was taking forever. Beside her, two women were talking. One seemed to be complaining about something, judging by the sympathetic expression on the other's face. Imogen tried to follow their conversation, but she couldn't quite make out the words.
+The woman said something particularly emphatic, and her companion burst out laughing.
 
-One of them noticed her looking. Imogen smiled, and the woman smiled back before returning to her conversation.
+Imogen almost had it. There was something about the way she'd said that last part that made the whole thing seem terribly familiar.
 
-She wished they'd included her.
+"What did he do?"
 
-At her desk, she watched a colleague bring over two cups of coffee. He placed one beside a woman's keyboard and leaned against her desk. She stopped typing. Within moments, they were laughing about something.
+Both women looked at her. The one who had been speaking gestured toward the other and answered with a smile.
 
-Imogen opened a drawer, looked inside, and closed it again.
+Imogen frowned slightly, concentrating.
 
-She considered getting herself a coffee.
+"Sorry, what?"
 
-Perhaps someone would be in the kitchen.
+The woman repeated herself.
 
-There were four people gathered around the counter. She stood beside them, holding her cup with both hands, waiting for an opportunity to say something.
+The light changed, and the two women began walking. Imogen followed them across the street, still trying to work out what she'd been told.
 
-A man finished speaking. Everyone laughed.
+At her desk, Elliot placed a cup of coffee beside her keyboard.
 
-"What happened?"
+"Oh, thanks!"
 
-He looked at her and answered. She caught the rise and fall of his voice, the amusement in it, but nothing she could piece together into words.
+He said something, tapping the lid of her cup with his finger.
 
-"Sorry?"
+She smiled.
 
-Someone else said something, and the man turned toward them.
+He took the other cup to a woman a few desks away and leaned against her desk. She stopped typing. Within moments, they were laughing about something.
+
+Imogen picked up her coffee and went to the kitchen.
+
+There were four people gathered around the counter. She stood beside them.
+
+One of the men was telling a story. He was quite good at it. He paused at just the right moments, looking from one person to the next, occasionally suppressing a smile.
+
+Imogen watched his face intently. Every sentence seemed to bring her closer to understanding the previous one. She even found herself anticipating something funny before he reached the end.
+
+Everyone laughed.
+
+"Oh, wait. Tell me again."
+
+The man grinned and obliged her. He held his hands apart, demonstrating the size of something.
+
+"Was it that big?"
+
+He looked down at his hands and laughed. One of the women interjected, and the conversation moved on.
 
 Imogen took a sip of her coffee.
 
-She remained there a little longer, smiling whenever the others laughed.
+She tried a few more times to contribute, but there was always something she hadn't quite caught. Eventually, she found herself standing a little apart from the group, looking into her cup.
 
-Outside, she walked slowly between the tables of a crowded terrace. A woman was cutting something on her husband's plate. Two teenagers were sharing a pair of earphones. An elderly man had fallen asleep with his hand resting on his wife's knee.
+She returned to her desk.
 
-She stopped beside an empty chair.
+By lunchtime, she was thoroughly fed up.
+
+Outside, she walked between the tables of a crowded terrace. A woman was cutting something on her husband's plate. Two teenagers were sharing a pair of earphones. An elderly man had fallen asleep with his hand resting on his wife's knee.
+
+There was an empty chair beside a woman who seemed to be eating alone.
 
 "Is anyone sitting here?"
 
-The woman looked up. Again, that familiar cadence. An answer to a question she couldn't understand.
+The woman looked up and answered.
 
-Imogen nodded and moved on.
+Imogen hesitated.
 
-She could tell when someone was being teased, when someone was being reassured, when a conversation had taken an intimate turn. If only she could understand what they were saying. Perhaps she could join in.
+She couldn't tell whether the woman was inviting her to sit or explaining that somebody else would be joining her.
 
-She would have liked to be teased about something. Even an unkind joke at her expense would have been welcome.
+"Here?"
 
-She sat on a bench and watched people pass.
+She touched the back of the chair.
 
-Every time somebody looked in her direction, she straightened a little.
+The woman repeated herself, rather more slowly this time.
 
-She began imagining that someone might recognize her. They would stop, surprised to find her there, and ask what she was doing. Perhaps they'd sit beside her. Perhaps they'd put an arm around her without asking anything at all.
+Imogen felt her cheeks grow hot.
 
-Her vision blurred.
+"Never mind. Thanks."
 
-She wiped her cheeks with her sleeves.
+She walked away.
+
+For God's sake.
+
+She sat on a bench and watched people pass. A group of young men had gathered beneath a tree, passing something between them. One kept interrupting another, much to everybody else's amusement.
+
+She would have liked to be there. She would have liked to be the one they were laughing at, even.
+
+How difficult could it possibly be to have a conversation?
+
+She rubbed her forehead and closed her eyes.
 
 Something nudged her ankle.
 
@@ -70,120 +102,156 @@ A little puppy stood between her feet, looking up at her.
 
 "Hello."
 
-She offered it her hand, but the puppy kept looking at her face.
+Its tail began to wag.
 
-She moved her fingers invitingly.
+She offered it her hand, and it sniffed her fingers before pressing its nose into her palm.
 
-"Come here."
+"Where did you come from?"
+
+The puppy looked toward the grass.
+
+"I've been watching you," she said in a little voice, speaking for it.
+
+"Have you?"
+
+She scratched beneath its chin. Its hindquarters sank to the ground.
+
+"You're very cute."
 
 It tilted its head.
 
-*Why are you so sad?*
+"What are you doing here?" she supplied.
 
-Its mouth hadn't moved. There hadn't even been a sound, yet Imogen found herself drawing breath to answer.
+"Nothing much."
 
-Her chin trembled.
+She glanced toward the young men beneath the tree.
 
-"I..."
+"I was trying to talk to people."
 
-She saw her boyfriend sitting across from her at the dinner table, looking at his phone while she talked.
+The puppy rested its chin on her shoe.
 
-Their bed, neatly made on his side.
+"They keep saying things, and I nearly get them. Every bloody time. I'm standing there thinking, yes, yes, I know what you're talking about, and then..."
 
-His clothes folded into a suitcase.
+She spread her hands.
 
-His face as he told her that he'd met somebody. That awful tenderness in his expression. She wanted him to stop being so gentle with her.
-
-She shook her head.
-
-Another image. She was walking behind him, trying to keep up. He was holding somebody's hand. She couldn't see whose.
-
-Then they were eating breakfast together, and he was laughing with his mouth full, and somehow that hurt even more.
-
-She pressed her palms against her eyes.
-
-Please.
-
-She wanted to go home. She wanted him to hold her. She wanted somebody to tell her something funny. She wanted to be little enough to fall asleep in somebody's arms and be carried to bed.
+"Nothing."
 
 The puppy put its paws on her knees.
 
 She picked it up.
 
-It climbed against her chest, tucked its head beneath her chin and settled there.
+It climbed against her chest, struggled briefly to find a comfortable position and settled into the crook of her arm.
 
-Something changed in the way she felt its little body against hers. It was as though it had told her something.
+She stroked its belly.
 
-*I'm here. I'm staying.*
+"At least you're keeping me company."
 
-She folded her arms around it and sobbed.
+"I like keeping you company."
 
-For a while, the images kept coming. A half-empty wardrobe. An unanswered message. Her boyfriend laughing with someone across a room. Herself laughing with him on a Sunday morning.
+Imogen smiled.
 
-She buried her face in the puppy's fur.
+"Well, good."
 
-It stayed.
+She looked across the grass. The young men were leaving, one of them walking backwards as he finished whatever he'd been saying.
 
-Whenever she loosened her arms, expecting it to want to get down, it nestled closer.
+She looked down at the puppy.
 
-Eventually, she managed a long, uninterrupted breath.
+"You know, there was this guy earlier, telling a story. Everybody thought it was hilarious. I think there was something about a car, or somebody getting stuck somewhere."
 
-She ran her fingers along its back.
+She tried to reconstruct the man's gestures with her free hand.
 
-Another breath.
+"Like this. And then he did this."
 
-The little girl was still feeding her father pieces of bread.
+The puppy followed her hand with its eyes.
 
-Imogen watched them for a while, stroking the puppy.
+"Oh, I don't know. I'm probably making it worse."
 
-This time, she smiled.
+She laughed.
+
+It nestled closer.
+
+For the first time that day, she didn't feel the need to hurry through what she was saying.
+
+She told it about the two women at the crossing, the man in the kitchen and the stupid chair at the terrace. By the time she got to the woman repeating herself, she was doing an impression of her, complete with the exaggerated movement of her lips.
+
+"And I just stood there. Like an idiot."
+
+The puppy raised its head.
+
+"Why didn't you sit down?"
+
+She laughed and kissed it on the head.
+
+"I should have, shouldn't I?"
 
 ---
 
-"I don't know why I'm crying."
+They walked together for a while.
 
-She scratched behind the puppy's ear.
+The puppy was interested in practically everything. Progress was slow, and Imogen eventually gave up trying to keep it moving. She waited while it investigated the roots of a tree, then crouched beside it to see what it had found.
 
-Nothing had happened, had it?
+It wasn't particularly interested in the roots. There was something underneath them.
 
-She tried to think of the last conversation she'd had with her boyfriend. Had they argued about something?
+"What is it?"
 
-She remembered him brushing his teeth while she was getting undressed. He'd said something ridiculous through a mouthful of toothpaste, and she'd made him repeat it.
+She pushed aside some leaves.
 
-She couldn't remember what it was.
+A beetle crawled over her finger.
 
-She remembered laughing, though.
+"Oh!"
 
-The puppy stirred against her chest. She looked down at it and felt something resembling a question. Not quite a question, perhaps, but an invitation to continue.
+She withdrew her hand, laughing, and the puppy bounded after the beetle until it disappeared into the grass.
 
-"I miss him."
+"Poor thing. Leave it alone."
 
-Her eyes filled again.
+She sat beneath the tree and stretched her legs out in front of her.
 
-How long had it been since she'd seen him?
+There was a couple nearby, talking quietly. The man had his arm around the woman's shoulders.
 
-She remembered his cold feet against hers. Pulling the sheets up to her shoulder. He'd reached for her waist just as she was getting comfortable.
+Imogen watched them.
 
-She could almost feel his hand there.
+"Sam would love you."
 
-It was almost as if she were dreaming.
+She picked a piece of dry grass from the puppy's fur.
 
-The puppy pushed its head into the hollow beneath her chin, and a peculiar tenderness came over her. She kissed its forehead.
+"Who's Sam?"
 
-"You're such a sweetheart."
+"My boyfriend. He'd pretend he didn't like you, of course. And then I'd find you two asleep on the sofa together."
 
-She watched a woman across the street straighten a little boy's collar. The boy wriggled impatiently, and the woman laughed.
-
-Something she'd been thinking about a moment ago seemed important. She tried to retrieve it, but the woman's laughter made her think of her boyfriend again.
-
-Her lips trembled.
+She smiled at the thought.
 
 The puppy looked up at her.
 
-There was something in its expression that she understood perfectly, although she wouldn't have known how to put it into words. Something about not having to be anywhere else.
+"And where is he?"
 
-She breathed in and held it closer.
+Imogen opened her mouth.
 
-What had she been thinking about?
+She pictured him brushing his teeth while she was getting undressed. He'd said something ridiculous through a mouthful of toothpaste, and she'd made him repeat it.
 
-It would come back to her.
+She remembered laughing.
+
+Where was he?
+
+A pigeon landed a few feet away. The puppy scrambled out of her lap and charged toward it, sending it flapping into the air.
+
+"Hey!"
+
+She got up and brushed the grass from her trousers.
+
+The puppy came running back, immensely pleased with itself.
+
+"Oh, you're a menace."
+
+She scooped it up before it could go after another bird.
+
+"Come on. Let's find somewhere to sit."
+
+"But I like it here."
+
+"Somewhere without pigeons."
+
+It pressed its little body against her chest.
+
+She carried it toward the terrace.
+
+Perhaps she could find them a table in the shade.
