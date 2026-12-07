@@ -147,7 +147,7 @@ substantial, and the user has not decided to incur them.
 
 | id | title | pov | when | verdict | notes |
 |---|---|---|---|---|---|
-| G019 | [Someone Who Stays](3-spine/G019-someone-who-stays/draft.md) | Imogen, asleep | during original sleep; exact placement open | spine (user request) | approved prose, created directly at spine at the user's request; revised and reapproved to ground isolation in failed communication, introduce Elliot and Sam, and disguise the puppy's replies as personification; no additional continuation |
+| G019 | [Someone Who Stays](3-spine/G019-someone-who-stays/draft.md) | Imogen, asleep | during original sleep; exact placement open | spine (user request) | approved prose, created directly at spine at the user's request; revised and reapproved to ground isolation in failed communication, introduce Elliot and Sam, and disguise the puppy's replies as personification; ending revised to retain unease after interrupted introspection; continued in G023 |
 
 ## Spine commitment — G010
 
@@ -174,3 +174,9 @@ Exact chapter placement remains open. The user requested preservation of the dra
 | G022 | [The Evaluation](3-spine/G022-the-evaluation/draft.md) | Clement | after G021; exact chapter placement open | spine (user request) | academic appeal succeeds; teacher privately discloses her daughter is a sleeper and asks for confidentiality; Clement returns to gaming with friends and begins defensively reinterpreting the encounter with Victoria |
 
 Clement's field of study is now established as marketing (superseding the open point in G010). His research into the public attention surrounding the sleepers and his creative work provide an independent thread. B18 remains seeded, not completed. No new goal of finding Victoria is committed here.
+
+## Out-of-band spine commitment — G023
+
+| id | title | pov | when | verdict | notes |
+|---|---|---|---|---|---|
+| G023 | [Home](3-spine/G023-home/draft.md) | Imogen, asleep | immediately after G019; exact chapter placement open | spine (user request) | approved prose; Fig named, mental replies become independent without notice, appearance changes unremarked, local customs shown, both searches for home blur; intentional final thought about Sam |

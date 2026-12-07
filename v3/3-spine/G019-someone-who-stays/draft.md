@@ -224,34 +224,14 @@ The puppy looked up at her.
 
 "And where is he?"
 
-Imogen opened her mouth.
+Imogen opened her mouth. She pictured him brushing his teeth while she was getting undressed, saying something ridiculous through a mouthful of toothpaste. She remembered making him repeat it, remembered laughing, but couldn't quite remember what had been so funny. Had that been this morning? She tried to reconstruct the rest of her morning, working backwards from the office.
 
-She pictured him brushing his teeth while she was getting undressed. He'd said something ridiculous through a mouthful of toothpaste, and she'd made him repeat it.
+A pigeon landed a few feet away, and the puppy scrambled out of her lap to chase it. Imogen jumped to her feet, laughing as the bird narrowly escaped. The puppy came bounding back, immensely pleased with itself. She scooped it up and brushed the grass from her trousers.
 
-She remembered laughing.
+"Holy fuck."
 
-Where was he?
+What had she been thinking about?
 
-A pigeon landed a few feet away. The puppy scrambled out of her lap and charged toward it, sending it flapping into the air.
+She stood there, searching for the thought with an urgency she couldn't explain. Whatever it was, it had troubled her enough that she could still feel the discomfort in her stomach. She tried looking at the things she'd been looking at before, the tree, the grass, the couple sitting nearby. Nothing helped.
 
-"Hey!"
-
-She got up and brushed the grass from her trousers.
-
-The puppy came running back, immensely pleased with itself.
-
-"Oh, you're a menace."
-
-She scooped it up before it could go after another bird.
-
-"Come on. Let's find somewhere to sit."
-
-"But I like it here."
-
-"Somewhere without pigeons."
-
-It pressed its little body against her chest.
-
-She carried it toward the terrace.
-
-Perhaps she could find them a table in the shade.
+The puppy licked her chin, and she absentmindedly scratched behind its ears. Perhaps she needed something to eat. She carried it towards the terrace, hoping to find a table in the shade, although she couldn't quite shake the unpleasant conviction that there was something important she ought to be doing instead.
