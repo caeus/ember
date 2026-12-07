@@ -24,7 +24,7 @@ cycle:
 3. Fig approaches an elderly woman and learns that she remembers home differently. Imogen feels she has intruded on their exchange.
 4. Imogen takes Fig's hand without remarking on his changed appearance. At a gathering, Fig is chastened for not greeting the responsible woman first.
 5. An elderly hare-like figure receives them; Imogen's name has relational significance in the exchange. Others dispute whom to approach next.
-6. Imogen still cannot understand the others reliably and asks Fig to explain. Someone agrees to accompany them. She wonders whether Sam will be waiting for her at home.
+6. Imogen still cannot understand the others reliably and asks Fig to explain. A woman agrees to guide them in exchange for two grains, which Imogen renders as small green glass-like stones. Another guide may charge separately. She wonders whether Sam will be waiting for her at home.
 
 **Notes**
 
@@ -32,5 +32,6 @@ cycle:
 - Fig's puppy-to-humanoid discontinuity goes unremarked. The hare-like figure and other people are also Imogen's renderings, not objective Field bodies.
 - Home is Fig's term for his community. Imogen's search for her own home blurs into his; the last sentence is deliberately dissonant.
 - Local organization is shown through greeting order, welcome, responsibility, recognition, names, and restraint about intervening in others' affairs. These are situated customs, not universal Field laws; their precise meanings and wider consequences remain open.
+- Grains are a local means of payment for guidance or passage. Their apparent material is Imogen's rendering; the underlying nature of the currency, pricing and transport remain open.
 - Fig's identity relative to other established entities is not resolved here.
 - User-approved prose, committed directly to the spine at the user's request.

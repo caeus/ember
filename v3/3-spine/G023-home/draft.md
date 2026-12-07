@@ -76,7 +76,11 @@ There was some disagreement about whom they ought to approach next. Imogen follo
 
 *It wouldn't be right for me to.*
 
-She wasn't sure why, but Fig looked so uncomfortable at the suggestion that she didn't pursue it. Instead, she straightened his collar and waited with him until the matter was resolved. Eventually, someone agreed to accompany them.
+She wasn't sure why, but Fig looked so uncomfortable at the suggestion that she didn't pursue it. Instead, she straightened his collar and waited with him until the matter was resolved. Eventually, a woman agreed to accompany them. Fig opened his hand to reveal three little green stones, like the glass pebbles people put in the bottom of vases. The woman took two and gently closed his fingers over the third.
+
+"Do we have enough?" Imogen asked.
+
+*Two grains to take us to the next guide. I don't know what he'll ask.*
 
 "Are we nearly home, then?"
 
