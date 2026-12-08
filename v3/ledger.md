@@ -180,3 +180,9 @@ Clement's field of study is now established as marketing (superseding the open p
 | id | title | pov | when | verdict | notes |
 |---|---|---|---|---|---|
 | G023 | [Home](3-spine/G023-home/draft.md) | Imogen, asleep | immediately after G019; exact chapter placement open | spine (user request) | approved prose; Fig named, mental replies become independent without notice, appearance changes unremarked, local customs shown, both searches for home blur; intentional final thought about Sam |
+
+## Out-of-band spine commitment — G024
+
+| id | title | pov | when | verdict | notes |
+|---|---|---|---|---|---|
+| G024 | [The Consolation Prize](3-spine/G024-the-consolation-prize/draft.md) | Victoria | chronology and chapter placement open | spine (user request) | approved for placement; feedback pending; Victoria exposes Gyron's contradictory advice on provision and desire without resolving her own shame |
