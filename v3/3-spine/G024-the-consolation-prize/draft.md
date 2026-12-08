@@ -14,7 +14,7 @@ A red banner hung from the table.
 
 "Oh, for fuck's sake."
 
-Two cameras stood on tripods, one trained on the man, the other on a microphone several feet in front of him. A young man wearing a headset managed the queue. Occasionally, someone shouted from the crowd, and the speaker would invite them forward with a gracious extension of his hand.
+Metal crowd barriers enclosed a patch of lawn in front of the tent. Two cameras stood on tripods inside, one trained on the man, the other on a microphone on a stand several feet in front of his table. A young man wearing a headset managed the queue at a gap in the barriers. Occasionally, someone shouted from the crowd, and the speaker would invite them forward with a gracious extension of his hand.
 
 His name was printed in smaller letters at the bottom of the banner. Gyron Maines. It meant nothing to her.
 
@@ -86,7 +86,7 @@ The young man laughed awkwardly and rubbed the back of his neck.
 
 "Exactly. Don't be the consolation prize with a paycheck."
 
-Gyron reached across the table to shake his hand. A woman near the exit called after the young man, telling him not to listen to that shit. He kept walking.
+Gyron gave him an approving nod. As the young man returned to the crowd, a woman called after him, telling him not to listen to that shit. He kept walking.
 
 Victoria sucked hard on her straw. Ice rattled against her teeth.
 
@@ -212,7 +212,7 @@ At the microphone, she adjusted the stand, bent slightly towards it and looked a
 
 "That teacher's got bigger balls than you."
 
-A woman let out a delighted shriek. Someone near Gyron's table told Victoria to shut up.
+A woman let out a delighted shriek. Someone at the barrier told Victoria to shut up.
 
 Gyron burst out laughing.
 
@@ -412,7 +412,7 @@ Gyron gestured towards the queue.
 
 "Next. Let's get somebody up here who's actually interested in having a serious conversation."
 
-Victoria stepped away from the microphone. The man with the headset was trying to persuade the girl with the tote to stop shouting across the barrier.
+Victoria stepped away from the microphone and headed back through the gap in the barriers. The man with the headset was trying to persuade the girl with the tote to stop shouting.
 
 Her hands were trembling.
 
