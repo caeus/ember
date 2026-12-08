@@ -378,17 +378,15 @@ Instead, she looked towards the teacher.
 
 He was still holding her cup.
 
-She smiled.
+She turned back to Gyron and smiled.
 
-"Some of them, hopefully."
+"Don't flatter yourself, Gyron. I make my own money. I don't have to settle for men like you."
 
-The man laughed.
-
-Gyron gestured towards the queue.
+She let go of the microphone stand. The girl with the tote was jumping up and down. Gyron was speaking again, but Victoria had already turned her back on him.
 
 "Next. Let's get somebody up here who's actually interested in having a serious conversation."
 
-Victoria stepped away from the microphone and headed back through the gap in the barriers. The man with the headset was trying to persuade the girl with the tote to stop shouting.
+She headed back through the gap in the barriers. The man with the headset was trying to persuade the girl with the tote to stop shouting.
 
 Her hands were trembling.
 
