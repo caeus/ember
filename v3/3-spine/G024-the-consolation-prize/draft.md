@@ -270,7 +270,7 @@ Gyron spread his hands.
 
 "Okay."
 
-"The other's more my type. Absolutely gorgeous. I can't keep my hands off him. But we'd need both our salaries to raise a family."
+"The other's much more my type. He's funny. He can make me laugh and get me all flustered in the same breath. I can't keep my hands off him. But we'd need both our salaries to raise a family."
 
 Gyron leaned forward.
 
@@ -290,7 +290,7 @@ Gyron leaned forward.
 
 The girl with the tote turned to the woman beside her, both hands out in exasperation.
 
-"And I should stop seeing the gorgeous one?"
+"And I should stop seeing the funny one?"
 
 "If you're serious about finding a husband? Absolutely."
 
@@ -378,7 +378,7 @@ Gyron raised his voice.
 
 "They both make more than me."
 
-"Okay, but you're assuming that physical attraction is the only component of female attraction."
+"Okay, but you're assuming that sexual attraction is the only component of female attraction."
 
 "I'm not. I like both of them. I just have to be a little less picky about which man touches me and a little more picky about which man pays for me."
 
