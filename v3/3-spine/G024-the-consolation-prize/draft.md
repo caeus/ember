@@ -382,11 +382,11 @@ She turned back to Gyron and smiled.
 
 "Don't flatter yourself, Gyron. I make my own money. I don't have to settle for men like you."
 
-She let go of the microphone stand. The girl with the tote was jumping up and down. Gyron was speaking again, but Victoria had already turned her back on him.
+The girl with the tote was jumping up and down. Gyron tried to speak over the cheering, but Victoria couldn't make out his words. She caught his eyes flicking towards the men at the front of the crowd again. This time he wasn't smiling.
 
-"Next. Let's get somebody up here who's actually interested in having a serious conversation."
+She let go of the microphone stand and turned her back on him.
 
-She headed back through the gap in the barriers. The man with the headset was trying to persuade the girl with the tote to stop shouting.
+At the gap in the barriers, the man with the headset was trying to persuade the girl with the tote to stop shouting.
 
 Her hands were trembling.
 
@@ -413,8 +413,6 @@ He introduced himself. She gave him her name, moved closer and plucked a tiny pi
 "Good."
 
 She took his arm and began walking.
-
-Behind them, Gyron was asking another woman how many men she'd slept with.
 
 Victoria buttoned her blouse.
 
