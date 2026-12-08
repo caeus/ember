@@ -266,11 +266,11 @@ Gyron spread his hands.
 
 "Let's hear it."
 
-"Two men. Both lovely. Both want children. One's very successful, makes enough money that I could stay home with the kids."
+"Two men. Both lovely. Both want children. One's tall, handsome, very intelligent. I could talk to him for hours. He's wealthy enough that I could stay home with the kids."
 
 "Okay."
 
-"The other's much more my type. He's funny. He can make me laugh and get me all flustered in the same breath. I can't keep my hands off him. But we'd need both our salaries to raise a family."
+"The other's much more my type. He's funny, a little mischievous. The way he flirts with me, he can make me laugh and get me all flustered in the same breath. I can't keep my hands off him. But we'd need both our salaries to raise a family."
 
 Gyron leaned forward.
 
