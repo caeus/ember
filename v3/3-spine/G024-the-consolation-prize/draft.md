@@ -314,9 +314,9 @@ Victoria turned towards the spectators.
 
 A man who'd been laughing a moment ago looked at his friend. Neither answered.
 
-Gyron raised his microphone.
+Gyron chuckled and pointed a thumb at his chest.
 
-"Hold on. Hold on. Don't ask the audience. You're debating me."
+"Hey, hey. You're debating me, not the audience."
 
 Victoria turned back to him.
 
