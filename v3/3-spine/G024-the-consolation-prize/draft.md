@@ -356,7 +356,7 @@ Gyron raised his voice.
 
 "Okay, but you're assuming that sexual attraction is the only component of female attraction."
 
-"I'm not. I like both of them. I just have to be a little less picky about which man touches me and a little more picky about which man pays for me."
+"I like both of them. Giving up my job doesn't make the rich one more attractive. It makes him harder to turn down. You're not teaching me to want him, Gyron. You're teaching me to need him."
 
 This time Victoria barely heard the laughter. Gyron was looking directly at her, his mouth drawn tight.
 
