@@ -61,8 +61,10 @@ affected in other ways, most of them never classified as cases.
 
 ## 2. The Field
 
-The Field interferes directly with brain activity. **Transmission is semantic, not
-sensory.**
+The Field is entirely semantic in nature, not merely a medium that transmits semantic
+content. Its entities, relationships, interactions and ecology are real, but their
+experienced form is reconstructed by the perceiver. The Field interferes directly with
+brain activity. **Transmission is semantic, not sensory.**
 
 It does **not** transmit:
 
@@ -86,6 +88,11 @@ Two people receiving related Field content must **not** conveniently report the 
 architecture, images, phrases or figures. If two renderings resemble each other, that
 resemblance must be explicable by something the two people share (shared childhood,
 shared language, shared trauma) — and even then it should be partial and disputable.
+
+This also applies across species. A human and a dog experiencing the same underlying
+Field interaction or region may reconstruct it as radically different experiences.
+There is no objective sensory scenery behind either rendering, and no requirement for
+one-to-one correspondence between the things they perceive.
 
 The phenomenon stays **broad, noisy, hard to measure, and resistant to a clean superpower
 taxonomy**. There is no power list. There is no reliable test. There is no moment where it
@@ -459,9 +466,10 @@ forms of flourishing and new ways of failing.
   genuine extinction of their individual existence. Others survived by becoming nearly
   inert, preserving themselves through dormancy. Entities differ greatly in sophistication,
   persistence, power and needs; these axes are not interchangeable.
-- Human–Field coupling makes a sustaining resource available to native entities. Use
-  *coherence* only as a provisional author-side shorthand, **not** a settled in-world name
-  or a claim about its exact physical nature.
+- B2BI connects the Field and physical reality. The Field consumes probability,
+  skewing the odds of events in the physical world. Physical beings connected to the
+  Field produce more of the resources its inhabitants consume. The exact relationship
+  between probability consumption and resource production remains [OPEN].
 - With more of it, transient entities may endure, dormant ones may become active, and
   sufficiently supported entities might grow, stabilize, replicate or reproduce. With too
   little, activity can still destroy them. The breach does not make everyone immortal.
@@ -471,11 +479,12 @@ forms of flourishing and new ways of failing.
 
 **In physical reality:**
 
-- Native Field activity can **bias which physically possible outcomes become actual**.
-  This is not moralized good or bad luck, nor proof that human observation collapses
-  quantum states in a special way. The microscopic route remains undecided; a favored
-  trajectory is not guaranteed to succeed, and small deviations may cascade into
-  macroscopic consequences.
+- Probability consumption **biases which physically possible outcomes become actual**.
+  Native Field entities do not choose which probabilities they consume. This is not
+  moralized good or bad luck, nor proof that human observation collapses quantum states
+  in a special way. The microscopic route remains undecided; a favored trajectory is
+  not guaranteed to succeed, and small deviations may cascade into macroscopic
+  consequences.
 - An extreme outcome, even a seemingly impossible streak, is conceivable at sufficient
   cost or influence. It must not become a routine or easily demonstrable superpower.
 - The broader price is **volatility**: greater unpredictability and access to unlikely
@@ -486,10 +495,54 @@ forms of flourishing and new ways of failing.
 nor decay. Sustained existence in the Field and physical unpredictability are two
 manifestations of the breach's altered dynamics, not unrelated magic systems.
 
+### A semantic ecology
+
+The Field has a complex, nuanced ecology of entities and resources. The ecology itself
+is semantic, not an alien landscape or a literal human economy. Human POV renders its
+resources and changes through familiar experiences: inhabitants suddenly having more
+successful businesses, money, food, better crops, more sex, better luck, or other forms
+of prosperity. A dog experiencing the same underlying development might instead
+experience dogs, cats or other peers receiving more petting, attention, love and treats.
+These are examples of possible renderings, not fixed correspondences or a list of the
+actual resources. The increase in resources is real; its experienced form is subjective.
+
+Write the Field through human experience for now. Render the ecology as lived
+experience rather than explaining its underlying nature. An alien POV remains an
+option if it can be written without exposition.
+
+### Physical beings as bringers of fortune
+
+Physical beings with a presence in the Field are indirect bringers of fortune: they
+are associated with an increase in the resources Field entities consume. The
+relationship is difficult to discern. They do not directly hand out prosperity, and
+the Field's inhabitants need not understand why things flourish around them.
+
+- Full sleepers are the strongest bringers of fortune.
+- Partial sleepers generally bring less fortune.
+- Victoria, a partial sleeper, compensates by living more in physical reality.
+  She is also a bringer of fortune in the Field.
+- Clement does not compensate in this way. Although he may have some kind of presence
+  in the Field, he is not a bringer of fortune there.
+
+[OPEN] What constitutes living more and why it compensates for partial sleep.
+Field-side fortune is distinct from the ability to steer physical probability.
+
+### Directed consumption through bonds
+
+Some human–Field entity or animal–Field entity bonds will somehow acquire the
+ability to direct which physical probabilities are consumed. This is exceptional and
+distinct from the ordinary undirected consumption of Field entities. How the control
+emerges, how it operates, and how it is distributed between participants remain [OPEN].
+
+Clement's seemingly arbitrary choice of Victoria's correct name in G021 is a possible
+manifestation of such steering. Its actual cause and the identity of any participating
+entity remain [OPEN]. From his perspective, it remains a guess.
+
 ### Branching search: the lightning analogy (AUTHOR ONLY)
 
-**Working physical model, not reader knowledge.** Instead of simulating complete parallel
-universes, an entity may grow a branching network of *possible continuations*, much as a
+**Working physical model for directed consumption, not reader knowledge.** Instead of
+simulating complete parallel universes, a coupled system may grow a branching network
+of *possible continuations*, much as a
 lightning leader explores branching routes until a connection forms. Local alternatives
 propagate, split and die out; a trajectory reaching the desired condition can be favored as
 the history that occurs. The intended outcome acts *like* a potential directing growth,
@@ -497,19 +550,20 @@ not as knowledge of the entire correct path in advance. This is an analogy, not 
 electromagnetism or established quantum physics. `[OPEN]` Whether branches are physically
 real, computational counterfactuals, or another process entirely.
 
-- **Real energy, efficient search.** Growing, maintaining and testing paths consumes
-  usable energy (available work), rather than requiring a whole universe's worth per
-  branch. Millions of shallow alternatives might cost only the energy of a light bulb
+- **Real energy, efficient search (working model).** Growing, maintaining and testing
+  paths may consume usable energy (available work), rather than requiring a whole
+  universe's worth per branch. Whether directed search requires energy distinct from
+  probability consumption remains [OPEN]. Millions of shallow alternatives might cost only the energy of a light bulb
   running for five seconds. Deep, long-lived, tightly constrained searches may cost far
   more; a cryptographic secret offers no reliable gradient from a wrong partial guess.
   The exact scaling law and what happens to discarded branches remain `[OPEN]`.
-- **The bond is the interface.** Human–Field coupling somehow makes physical free energy
-  accessible to entities; it need not mean that the host's metabolism supplies all the
-  work. Which reservoir is tapped, how it crosses the interface, and where waste heat or
-  entropy appears remain `[OPEN]`.
-- **Capacity is not the same as energy.** Only some entities can direct branching toward
-  remote or exceptionally narrow conditions. Exceptional steering need not be energetically
-  extravagant. Ordinary entities may manage only weak local biases, even with ample energy.
+- **The bond is the interface.** If the working search model requires physical free
+  energy, the bond may make it accessible; it need not come entirely from the host's
+  metabolism. Which reservoir is tapped, how it crosses the interface, and where waste
+  heat or entropy appears remain [OPEN].
+- **Capacity is not the same as energy.** Some bonds may be able to direct branching
+  toward remote or exceptionally narrow conditions. Exceptional steering need not be
+  energetically extravagant. Native entities cannot direct consumption in isolation.
 - **The human price can be coupling, not fuel.** Deep or prolonged use may displace a
   bonded person's agency, affect and vitality until they resemble a nearly empty proxy.
   If the entity stops using them, the person can gradually recover. This cost need not
@@ -539,8 +593,10 @@ proof of a specific microscopic mechanism.
 - This rule concerns physical outcome probabilities. Semantic Field communication still
   reaches human brains only as meaning, rendered privately by each recipient (§2).
 
-**Still [OPEN]:** Which physical reservoir supplies usable work, how a human bond
-transfers it, the actual status of branches, the scaling and thermodynamic cost of search,
+**Still [OPEN]:** The physical meaning of probability consumption, how it relates to
+resource production, what makes some bonds capable of directed consumption, how living
+more compensates for partial sleep, the actual status of branches, whether directed
+search requires a separate source of usable work and its scaling and thermodynamic cost,
 and the eventual technologies built upon this interaction. Possible directions
 include mediated shared dreaming, semantic knowledge transfer, and postmortem continuity;
 none is hereby guaranteed to work. Hugo's rigs remain the cause of the *observed cohorts*

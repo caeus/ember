@@ -54,8 +54,9 @@ gimmick.
 
 ## Sealed mechanics: not on the reader's reveal schedule
 
-**Canon §10 is author-only.** The connection between native Field activity, physical
-probability bias and the sustaining resource is **not** a scheduled reveal. It can remain
+**Canon §10 is author-only.** The connection between physical beings, Field resource
+production, probability consumption and exceptional directed consumption through bonds
+is **not** a scheduled reveal. It can remain
 unexplained forever; introducing it openly, if ever, is a separate very-late-story decision.
 
 What *may* appear earlier are interpretations that are productive but wrong:
