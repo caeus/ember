@@ -260,7 +260,7 @@ She nodded seriously.
 
 "Actually, could you help me choose a husband?"
 
-"Oh, don't," a woman groaned.
+"Oh, don't," a woman groaned. Victoria could feel the exasperation of the women around her. Not her too.
 
 Gyron spread his hands.
 
