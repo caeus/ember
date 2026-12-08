@@ -356,7 +356,7 @@ Gyron raised his voice.
 
 "Okay, but you're assuming that sexual attraction is the only component of female attraction."
 
-"I like both of them. Giving up my job doesn't make the rich one more attractive. It makes him harder to turn down. You're not teaching me to want him, Gyron. You're teaching me to need him."
+"I like both of them. But if I have my own money, you have to make me want you more than the other guy. If I don't, you can just outbid him. Is that your idea of an alpha male, Gyron? The highest fucking bidder?"
 
 This time Victoria barely heard the laughter. Gyron was looking directly at her, his mouth drawn tight.
 
