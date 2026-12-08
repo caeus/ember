@@ -42,8 +42,6 @@ Laughter broke out near the front. The woman in denim lowered her phone and look
 
 "Exactly. You want the benefits of being perceived as more attractive than you actually are. Women understand deception from a very young age. Makeup, push-up bras, heels, filters. Then they get offended when men learn to look past that shit."
 
-Victoria glanced down at her own bra.
-
 The girl attempted to explain the difference between deception and self-expression. Gyron interrupted twice, asked whether she used filters on Instagram and eventually dismissed her with a compliment about her eyelashes.
 
 "Let her finish!" the girl with the tote shouted.

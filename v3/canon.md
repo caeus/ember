@@ -243,6 +243,8 @@ reader has already absorbed**. Do not introduce him early as "the guy behind eve
 Victoria is **genuinely highly sexual and adventurous before B2BI**. The Field does not
 make her sexual. Her sexuality stays **agentic and is never pathologized**.
 
+Victoria does not wear bras; she finds them uncomfortable. This is an ordinary clothing preference.
+
 
 **Early relationship conflict (G003).** Victoria is deeply involved with a possessive,
 conventionally minded boyfriend. **She wants reciprocal monogamy and genuinely wants to be
