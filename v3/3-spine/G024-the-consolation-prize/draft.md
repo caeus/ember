@@ -1,8 +1,10 @@
 Victoria had bought herself a coffee she didn't particularly want and was considering going home. There was nothing waiting for her there, either. She had exhausted her usual distractions, and the prospect of spending another afternoon watching other people have interesting lives on her phone was becoming intolerable.
 
-Then she heard a man explaining why women shouldn't be allowed to make certain decisions.
+A burst of laughter carried across the lawn. A large white tent had been erected on the grass, surrounded by perhaps a hundred people. More were coming over from the path. Phones hovered above the crowd, their screens glinting in the daylight. A man's amplified voice rose above the chatter, followed by a woman's indignant shout and a fresh outbreak of laughter.
 
-A large white tent occupied the lawn, surrounded by perhaps a hundred people. Beneath it, a muscular man sat behind a black table, with a microphone, an enormous bottle of water and the comfortable posture of someone receiving visitors in his own home.
+Victoria wandered over. She rose onto her toes to peer between two shoulders.
+
+Beneath the tent, a muscular man sat behind a black table, with a microphone, an enormous bottle of water and the comfortable posture of someone receiving visitors in his own home.
 
 A red banner hung from the table.
 
@@ -11,8 +13,6 @@ A red banner hung from the table.
 **PROVE ME WRONG.**
 
 "Oh, for fuck's sake."
-
-Victoria stopped.
 
 Two cameras stood on tripods, one trained on the man, the other on a microphone several feet in front of him. A young man wearing a headset managed the queue. Occasionally, someone shouted from the crowd, and the speaker would invite them forward with a gracious extension of his hand.
 
