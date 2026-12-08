@@ -196,7 +196,7 @@ She slipped her phone into her handbag and raised her hand.
 
 Gyron was listening to a man in a polo shirt explaining something about divorce legislation. His eyes wandered across the crowd, settled on Victoria and briefly travelled downwards.
 
-"You. Blonde girl. You got something?"
+"You. Girl in the skirt. You got something?"
 
 She pointed at herself.
 
