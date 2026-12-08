@@ -18,7 +18,11 @@ Two cameras stood on tripods, one trained on the man, the other on a microphone 
 
 Gyron Maines. She recognised him now.
 
-She squeezed between two spectators.
+She squeezed between two spectators. A woman in a denim jacket had her phone raised above her head, filming. Beside her, a girl with a canvas tote was arguing with a man over something Gyron had said before Victoria arrived.
+
+"Then why are you still here?" the man asked.
+
+"Because he's still fucking talking."
 
 "So because she likes makeup, she's deceptive?" a girl at the microphone asked.
 
@@ -32,7 +36,7 @@ The girl frowned.
 
 "Right now. Take it off."
 
-Laughter broke out near the front.
+Laughter broke out near the front. The woman in denim lowered her phone and looked at the men laughing.
 
 "Why would I do that?"
 
@@ -42,9 +46,9 @@ Victoria glanced down at her own bra.
 
 The girl attempted to explain the difference between deception and self-expression. Gyron interrupted twice, asked whether she used filters on Instagram and eventually dismissed her with a compliment about her eyelashes.
 
-She left furious.
+"Let her finish!" the girl with the tote shouted.
 
-He took a drink.
+Gyron was already gesturing for the next person. The girl at the microphone came away furious, and two women made room for her. One put an arm around her shoulders. Gyron took a drink.
 
 The next challenger was a young man in a baseball cap. He seemed reluctant to disagree with Gyron, prefacing his question with an assurance that he'd been watching his content for years.
 
@@ -64,11 +68,15 @@ The young man hesitated.
 
 A few men murmured their approval.
 
+"What the hell does that have to do with a ring?" a woman behind Victoria asked. Her companion shushed her.
+
 The young man tried to explain that his girlfriend was affectionate, that she cooked for him and that he had no reason to doubt her loyalty.
 
 "Bro, I'm not telling you she can't be a good girlfriend. I'm telling you to figure out whether she actually desires you. A woman can do everything a wife is supposed to do and still be with a man for the lifestyle he provides. Meanwhile, there's another dude she'd have fucked in his car."
 
-The young man's ears turned pink.
+"You don't even know her!"
+
+Gyron held up a finger towards the crowd without taking his eyes off the young man, whose ears had turned pink.
 
 "Which guy would you rather be?"
 
@@ -80,7 +88,7 @@ The young man laughed awkwardly and rubbed the back of his neck.
 
 "Exactly. Don't be the consolation prize with a paycheck."
 
-Gyron reached across the table to shake his hand.
+Gyron reached across the table to shake his hand. A woman near the exit called after the young man, telling him not to listen to that shit. He kept walking.
 
 Victoria sucked hard on her straw. Ice rattled against her teeth.
 
@@ -95,6 +103,8 @@ Within a minute they were discussing her future husband.
 "More than your children?"
 
 "I don't have children!"
+
+Several women laughed. The student smiled at them.
 
 "Precisely. You're young. You're reasonably attractive. This is when you should be leveraging that to find a good husband."
 
@@ -114,9 +124,11 @@ The student folded her arms.
 
 Victoria stopped chewing her straw.
 
-The student made the mistake of asking whether Gyron believed women belonged in the kitchen. He answered with a lengthy analogy about soldiers, generals and the impossibility of having two people in command of an army.
+"Oh, fuck off with the sweetheart." The girl with the tote was straining to see past a man who had stepped in front of her.
 
-By the time she left, her original question had disappeared.
+The student made the mistake of asking whether Gyron believed women belonged in the kitchen. A woman near the microphone shouted something about having a degree. Gyron asked the crowd to be respectful, then answered with a lengthy analogy about soldiers, generals and the impossibility of having two people in command of an army.
+
+By the time the student relinquished the microphone, her original question had disappeared. The girl with the tote was at the opening in the barrier, trying to get the man with the headset to let her through. He pointed her towards the back of the queue.
 
 Victoria checked the time.
 
@@ -144,7 +156,7 @@ The man smiled.
 
 "Good luck, bro."
 
-Several people laughed.
+Several people laughed. The woman in denim was shaking her head.
 
 The man smiled again, though less easily this time.
 
@@ -160,7 +172,9 @@ Gyron looked out at the crowd, grinning.
 
 "Get a load of this fucking guy."
 
-The man shrugged. He seemed more disappointed than embarrassed, which Victoria found enormously attractive.
+"He's got a point!" a woman shouted from the other side of the tent. A man told her to go up there and say it herself.
+
+The teacher shrugged. He seemed more disappointed than embarrassed, which Victoria found enormously attractive.
 
 He attempted to speak again, but Gyron had already pointed towards the next challenger.
 
@@ -174,13 +188,13 @@ He smiled back.
 
 Lovely.
 
-She slipped her phone into her handbag and opened the front camera. She loosened another button on her blouse, pulled her skirt a little higher and applied a generous coat of pink lip gloss. She shook out her hair, rearranged it over one shoulder and examined the result.
+She opened the front camera on her phone. She loosened another button on her blouse, pulled her skirt a little higher and applied a generous coat of pink lip gloss. She shook out her hair, rearranged it over one shoulder and examined the result.
 
 A little ridiculous.
 
 Perfect.
 
-She raised her hand.
+She slipped her phone into her handbag and raised her hand.
 
 Gyron was listening to a man in a polo shirt explaining something about divorce legislation. His eyes wandered across the crowd, settled on Victoria and briefly travelled downwards.
 
@@ -190,9 +204,9 @@ She pointed at herself.
 
 "Yeah, you. Come on up."
 
-The man in the polo shirt was still speaking.
+The man in the polo shirt was still speaking. From somewhere in the queue came an indignant "Seriously?"
 
-Victoria made her way towards the opening in the barrier. As she passed the teacher, she handed him her empty coffee cup. He accepted it reflexively, then looked at it and laughed.
+Victoria made her way towards the opening in the barrier. The girl with the tote looked her up and down. As Victoria passed the teacher, she handed him her empty coffee cup. He accepted it reflexively, then looked at it and laughed.
 
 She touched his forearm in thanks.
 
@@ -200,7 +214,7 @@ At the microphone, she adjusted the stand, bent slightly towards it and looked a
 
 "That teacher's got bigger balls than you."
 
-The crowd stirred.
+A woman let out a delighted shriek. Someone near Gyron's table told Victoria to shut up.
 
 Gyron burst out laughing.
 
@@ -208,9 +222,7 @@ Gyron burst out laughing.
 
 "Old enough to know when a man's scared of his girlfriend."
 
-"Ooh!"
-
-Someone clapped.
+The girl with the tote slapped her palm against the barrier. Beside her, the woman in denim had raised her phone again.
 
 "Okay, so let me educate you on something. Understanding female nature and being afraid of women are two entirely different things. You understand that, right?"
 
@@ -250,6 +262,8 @@ She nodded seriously.
 
 "Actually, could you help me choose a husband?"
 
+"Oh, don't," a woman groaned.
+
 Gyron spread his hands.
 
 "Let's hear it."
@@ -276,6 +290,8 @@ Gyron leaned forward.
 
 "Obviously."
 
+The girl with the tote turned to the woman beside her, both hands out in exasperation.
+
 "And I should stop seeing the gorgeous one?"
 
 "If you're serious about finding a husband? Absolutely."
@@ -292,11 +308,13 @@ A few men laughed.
 
 "Good."
 
-She turned towards the spectators.
+The nursing student, still standing just beyond the barrier, was staring at Victoria with her mouth slightly open.
+
+Victoria turned towards the spectators.
 
 "Would you boys like to be the first man?"
 
-A couple of smiles faltered.
+A man who'd been laughing a moment ago looked at his friend. Neither answered.
 
 Gyron raised his microphone.
 
@@ -312,15 +330,9 @@ Victoria turned back to him.
 
 "You're making it sound like she's settling. Women have to make adult decisions. Men make compromises too."
 
-"She is settling."
+"I am settling. You just told me to."
 
-A man's voice from the crowd.
-
-Gyron turned towards it.
-
-"Bro, you're missing the point."
-
-Victoria kept her eyes on him.
+Someone laughed abruptly. Gyron lifted his hand towards the crowd, but Victoria kept her eyes on him.
 
 "Well, I could keep my job. Then I could marry the man I fancy more and still afford the children."
 
@@ -338,8 +350,6 @@ Gyron shifted in his chair.
 
 "Nothing, if you're me."
 
-A ripple passed through the crowd.
-
 Victoria rested her fingertips against the microphone stand.
 
 "But you told that poor boy earlier not to marry a woman who'd rather be fucking somebody else. Even if she's a perfectly good wife."
@@ -352,8 +362,6 @@ She smiled at him.
 
 "And the poor bastard still gets the same deal."
 
-Somebody drew a sharp breath through his teeth.
-
 Gyron started speaking, but Victoria continued.
 
 "You want me to give up my own money, so I have to reject men I want for men who can afford me. Then you tell those men to be suspicious of women who chose them for their money."
@@ -362,9 +370,9 @@ She tilted her head.
 
 "Gyron, I'd make a much better gold digger if I listened to you."
 
-For a moment, she could hear the grass rustling beneath someone's shoes.
+The girl with the tote screamed. Victoria caught a glimpse of her with both hands in the air as the woman beside her doubled over laughing. From further back came a long, gleeful "YES!"
 
-Then came the laughter. Not everywhere. A cluster of men to her left erupted, one slapping his friend on the chest. Others remained quiet. A young man who had been nodding along with Gyron for most of the afternoon stared at the ground, smiling uneasily.
+A cluster of men to Victoria's left erupted, one slapping his friend on the chest. Others started objecting, loudly enough that they could scarcely hear one another. The nursing student was clapping above her head.
 
 Gyron raised his voice.
 
@@ -376,9 +384,7 @@ Gyron raised his voice.
 
 "I'm not. I like both of them. I just have to be a little less picky about which man touches me and a little more picky about which man pays for me."
 
-Someone whistled.
-
-Gyron's expression hardened.
+This time Victoria barely heard the laughter. Gyron was looking directly at her, his mouth drawn tight.
 
 "You know what's funny? You came up here dressed like that, advocating for women to do whatever the fuck they want sexually, and you think you're somehow qualified to give men advice on selecting wives."
 
@@ -388,7 +394,9 @@ She became acutely conscious of the open buttons of her blouse, the shortness of
 
 "You're probably exactly the kind of woman these guys should stay the fuck away from."
 
-She gripped the microphone stand.
+"Answer her!" the girl with the tote shouted.
+
+Victoria gripped the microphone stand.
 
 For an instant, she wanted to tell him about herself. To produce some evidence of her decency, something sufficiently intimate and indisputable to wipe that expression off his face.
 
@@ -406,11 +414,15 @@ Gyron gestured towards the queue.
 
 "Next. Let's get somebody up here who's actually interested in having a serious conversation."
 
-Victoria stepped away from the microphone.
+Victoria stepped away from the microphone. The man with the headset was trying to persuade the girl with the tote to stop shouting across the barrier.
 
 Her hands were trembling.
 
-A girl reached out to touch her shoulder as she passed. Someone congratulated her. Another man attempted to ask her a question, but she slipped past him and returned to the teacher, who held up her empty cup.
+The nursing student caught her by the elbow.
+
+"Thank you. Fucking hell, thank you."
+
+Victoria smiled at her. The woman in denim wanted to know if she could post the video; someone else was already asking Victoria a question about her argument. She slipped past them and returned to the teacher, who held up her empty cup.
 
 "I believe this is yours."
 
