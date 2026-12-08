@@ -292,7 +292,7 @@ The girl with the tote turned to the woman beside her, both hands out in exasper
 
 "And I should stop seeing the funny one?"
 
-"If you're serious about finding a husband? Absolutely."
+"What, you wanna keep the other dude around to fuck on the weekends?" Gyron grinned. "If you're serious about finding a husband, yeah."
 
 Victoria gave a small, regretful sigh.
 
