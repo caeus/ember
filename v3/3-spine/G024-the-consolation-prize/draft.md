@@ -154,7 +154,7 @@ The man smiled.
 
 "Good luck, bro."
 
-Several people laughed. The woman in denim was shaking her head.
+His eyes flicked towards the men at the front of the crowd. Several people laughed. The woman in denim was shaking her head.
 
 The man smiled again, though less easily this time.
 
