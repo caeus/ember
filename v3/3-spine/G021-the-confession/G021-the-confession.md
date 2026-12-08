@@ -30,7 +30,7 @@ cycle:
 
 **Notes**
 
-- The name Victoria is Clement's arbitrary choice, not knowledge of her identity. G003 remains the intended first Victoria POV; exact reader-side placement is open.
+- From Clement's perspective, the name Victoria is an arbitrary choice, not knowledge of her identity. Its underlying cause remains [OPEN]; it may acquire retrospective significance under canon §10. Do not change the prose to signal this. G003 remains the intended first Victoria POV; exact reader-side placement is open.
 - B8 is realized; B18 is only seeded, not completed.
 - The user requested spine placement while explicitly noting that they were not happy with the whole draft. Preserve the prose for further refinement.
 - This is a user-directed out-of-band excerpt spanning multiple weeks rather than a newly generated single-scene pool genome.
