@@ -16,7 +16,7 @@ Victoria stopped.
 
 Two cameras stood on tripods, one trained on the man, the other on a microphone several feet in front of him. A young man wearing a headset managed the queue. Occasionally, someone shouted from the crowd, and the speaker would invite them forward with a gracious extension of his hand.
 
-Gyron Maines. She recognised him now.
+His name was printed in smaller letters at the bottom of the banner. Gyron Maines. It meant nothing to her.
 
 She squeezed between two spectators. A woman in a denim jacket had her phone raised above her head, filming. Beside her, a girl with a canvas tote was arguing with a man over something Gyron had said before Victoria arrived.
 
