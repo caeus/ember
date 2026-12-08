@@ -326,43 +326,19 @@ Victoria turned back to him.
 
 "Even knowing I'd rather have been with the other one?"
 
-"You're making it sound like she's settling. Women have to make adult decisions. Men make compromises too."
+Gyron's eyes flicked towards the men at the barrier. He drew breath and sat forward. Victoria caught the change in his expression.
 
-"I am settling. You just told me to."
+"See, the problem with this hypothetical is..."
 
-Someone laughed abruptly. Gyron lifted his hand towards the crowd, but Victoria kept her eyes on him.
+"If I marry the funny one, I have to keep working. I can't be the kind of wife you want me to be. If I marry the other one, I can. But he gets to be that consolation prize with a paycheck you were talking about earlier."
 
-"Well, I could keep my job. Then I could marry the man I fancy more and still afford the children."
+"There's a difference between a woman selecting for provision and a woman using a man for his resources."
 
-"And now you're back to the same problem of women prioritising their careers over their families."
+"Of course. I'll be faithful. I'll be a wonderful mother. I'll do everything you've asked. But if it wasn't for his money, I'd be marrying someone else."
 
-"I know. I'm trying to be good."
+Gyron opened his mouth. Victoria leaned into the microphone.
 
-She tucked her hair behind her ear.
-
-"I've even picked a man I like. I'm not exploiting him. I'm not cheating on him. I'm doing everything you've asked."
-
-Gyron shifted in his chair.
-
-"Then what the fuck is the problem?"
-
-"Nothing, if you're me."
-
-Victoria rested her fingertips against the microphone stand.
-
-"But you told that poor boy earlier not to marry a woman who'd rather be fucking somebody else. Even if she's a perfectly good wife."
-
-"That's not the same thing. There's a difference between a woman selecting for provision and a woman using a man for his resources."
-
-"I know. You've just helped me do the respectable version."
-
-She smiled at him.
-
-"And the poor bastard still gets the same deal."
-
-Gyron started speaking, but Victoria continued.
-
-"You want me to give up my own money, so I have to reject men I want for men who can afford me. Then you tell those men to be suspicious of women who chose them for their money."
+"You want me to give up my own money, so I have to turn down men I want for men who can afford me. Then you tell those men to be suspicious of women who chose them for their money."
 
 She tilted her head.
 
