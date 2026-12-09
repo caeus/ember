@@ -6,7 +6,7 @@ when: a later run — run 3. `[Renumbered: G007 now holds run 2. These are not t
       scene and must not be collapsed — G007 is relief, G004 is the hope underneath it.]`
 status: pool
 parents: [candidate-4]
-needs: ["Hugo's mundane experimental domain (canon §4)"]
+needs: ["Hugo's mundane experimental domain (history.md)"]
 cycle:
   shape: mixed
   scene:

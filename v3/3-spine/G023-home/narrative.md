@@ -35,4 +35,4 @@ Derived from [approved prose](draft.md) and [genome](G023-home.md). Author-facin
 - [G022](../G022-the-evaluation/narrative.md): Clement's invented welcoming dream imagery has a natural counterpoint in this difficult social world, without implying he received or predicted it.
 
 ## Boundaries
-- Semantic exchanges are independent; sensory forms are recipient-side renderings. No realization that Imogen is sleeping, fixed mapping of grains to resources, or universal customs are established. See [canon](../../canon.md) and [reveal order](../../reveal-order.md).
+- Semantic exchanges are independent; sensory forms are recipient-side renderings. No realization that Imogen is sleeping, fixed mapping of grains to resources, or universal customs are established. See [world](../../world.md), [narrative constraints](../../narrative.md) and [reveal order](../../reveal-order.md).

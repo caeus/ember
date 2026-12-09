@@ -32,4 +32,4 @@ Derived from [approved prose](draft.md) and [genome](G020-three-weeks.md). Autho
 - Her workplace and household can produce unrelated dilemmas: a shift offer can conflict with a meeting; a caregiver's request can become more urgent than collecting another case.
 
 ## Boundaries
-- No useful correlation or fixed geographical distribution yet. Do not equate ward proximity with common causation, infer cohort membership from a small sample, or identify Miriam with the sister in G001. See [canon](../../canon.md) and [reveal order](../../reveal-order.md).
+- No useful correlation or fixed geographical distribution yet. Do not equate ward proximity with common causation, infer cohort membership from a small sample, or identify Miriam with the sister in G001. See [world](../../world.md), [narrative constraints](../../narrative.md) and [reveal order](../../reveal-order.md).

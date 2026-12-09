@@ -5,7 +5,7 @@ pov: Hugo
 when: well after G004. The fourth time he turns the units on.
 status: pool
 parents: [G004]
-needs: ["Hugo's mundane experimental domain (canon §4)", "a name for the events (see Notes)"]
+needs: ["Hugo's mundane experimental domain (history.md)", "a name for the events (see Notes)"]
 cycle:
   shape: mixed
   scene:
@@ -41,8 +41,8 @@ good method requires it, and does not use the word coincidence any more.
    science as penance.
 5. He changes one parameter, deliberately, because method demands variation. The scene must
    let the reader feel that changing a number means changing what happens to strangers,
-   **without Hugo articulating it** (canon §7).
-6. How he learns outcomes: not instruments — reports. `[PROPOSED in canon §4]` He checks
+   **without Hugo articulating it** ([narrative](../narrative.md)).
+6. How he learns outcomes: not instruments — reports. `[PROPOSED in hypotheses.md]` He checks
    what came of run 3 the same way everyone else does, scrolling past it among other news.
    He has become a man who reads his results in strangers' lives.
 7. **Stopping is available.** He considers it in flat practical terms — what he'd do with

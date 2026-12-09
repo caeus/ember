@@ -35,7 +35,7 @@ cycle:
 **Notes**
 
 - **The observer is not Hugo.** This is a sincere, independent attempt to understand apparent onset synchrony from sparse, imperfect records. There is no hidden technical trail to the rig, no invented solution to cohort membership, and no reason to connect the researcher to Hugo later.
-- **The scene is her unanswered question.** A shared time tells people *when*, not *why these people*. See `canon.md` §§1, 3 and 7.
+- **The scene is her unanswered question.** A shared time tells people *when*, not *why these people*. See [world](../world.md) and [narrative constraints](../narrative.md).
 - The preliminary pattern may justify asking questions; it does **not** give the researcher a mechanism, make the original event fully classified, or substitute for later institutional acknowledgment.
 - The family's generosity is not an investigative breakthrough. A stranger has finally treated the caretaker's recollection as worth hearing, even though it cannot give her what she needs.
 - No fixed name, institution, precise times, or geographic distribution is assumed. These remain open.

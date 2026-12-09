@@ -35,7 +35,7 @@ still running, and unplugs them because you unplug things when you move.
    thermal fault. A small technical satisfaction, the only pleasant thing in the scene.
    `[This is the payload. On a reread it is three months of a person under.]`
 5. He handles them — moves them, coils cable, repowers one to check something, sets them
-   down somewhere else. `[Per canon §4, this handling is the first replicas. He notices
+   down somewhere else. `[[PROPOSED in hypotheses.md]: this handling is the first replicas. He notices
    nothing and the prose reports nothing. The reader cannot be given this.]`
 6. He unplugs them. No weight, no line break, no pause before it. You unplug things when
    you move.
@@ -52,17 +52,17 @@ still running, and unplugs them because you unplug things when you move.
   woke, and supplies the detonation unaided.
 - **The external factor is the deadline, not a person.** Nobody in this scene opposes him,
   threatens him, or takes anything from him. His hand does the unplugging; the decision was
-  made by a date he didn't set. Canon §7's rule survives — he is the instrument of the turn,
+  made by a date he didn't set. The rule in [narrative](../narrative.md) survives — he is the instrument of the turn,
   not its author — and the book stays kinder than a confrontation would make it.
 - **Beat 4 is the whole scene.** The one moment of satisfaction in three months of bedside
   vigil is pride in the thing that caused it. It must be written small and genuinely
   pleasant. Any shading toward dread cashes the scene early.
-- **Beat 1 carries the reveal** (canon §6a). It only works if the book has been sparing
+- **Beat 1 carries the reveal** ([reveal order](../reveal-order.md)). It only works if the book has been sparing
   with explicit dates everywhere else, so the vacate-by line is one of very few printed
   dates in the novel. That is a constraint on every other scene, not on this one.
 - **Beat 8 is why there is a book.** He packs them. He could have binned them with the rest
   of the dead electronics and been an innocent man for the rest of his life.
-- No suspicion here, and nothing resembling a theory (canon §7). The correlation only
+- No suspicion here, and nothing resembling a theory ([narrative](../narrative.md)). The correlation only
   becomes available to him afterwards, when the waking is in the news and the date is one he
   can match.
 - Pairs against G007: there he watches one person intently and concludes nothing. Here he

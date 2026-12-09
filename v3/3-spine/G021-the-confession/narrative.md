@@ -33,4 +33,4 @@ Derived from [approved prose](draft.md) and [genome](G021-the-confession.md). Au
 - Jess may offer ordinary companionship without endorsing his account or competing with Victoria. Do not assume she knows about the encounter, is romantically interested, or has changed her own behavior.
 
 ## Boundaries
-- Clement does not know the woman's actual name. Do not confirm a mechanism for his guess or convert it into evidence. No successful search is established. See [canon](../../canon.md) and [reveal order](../../reveal-order.md).
+- Clement does not know the woman's actual name. Do not confirm a mechanism for his guess or convert it into evidence. No successful search is established. See [world](../../world.md), [narrative constraints](../../narrative.md) and [reveal order](../../reveal-order.md).

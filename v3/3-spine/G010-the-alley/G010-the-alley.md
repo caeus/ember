@@ -63,7 +63,7 @@ and it is the best thing that has ever happened to him.
   doesn't have. The reader learns whom he seeks relatively soon, but Clement remains
   ignorant; the lasting tension is in his interpretations, decisions and their costs.
   The hunt remains a sequence of scenes — see the backlog.
-- **The worldview is stressed, not refuted** (canon §4). Beat 7 is the point: the encounter
+- **The worldview is stressed, not refuted** ([Clement's narrative trajectory](../../narrative.md)). Beat 7 is the point: the encounter
   should have broken his model and instead it *fed* it. The breaking comes much later and
   costs much more. Any version where he softens here is wrong.
 - **Victoria's agency is protected.** She chooses, acts, and leaves. Nothing in this scene

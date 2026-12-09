@@ -12,17 +12,17 @@ without a position here is just a loose fact, and loose facts leak early.
 
 | # | position | the reader learns | source | status |
 |---|---|---|---|---|
-| 1 | opening | people are entering months-long stupors; their brains are busy | canon §1 | fixed |
-| 2 | early | the medical categories don't fit, and nobody has a better one | canon §3 | fixed |
-| 3 | during | sleepers experience *something*, incommunicable and unshared | canon §2, G019, G002 | fixed |
-| 4 | — | the sleepers wake, nearly together, on **26 October 2031** | canon §1, §6a | fixed |
-| 5 | — | replicas — further events, each a synchronous cohort | canon §1 | fixed |
-| 5a | — | the synchrony is undeniable; the phenomenon becomes countable, and official | canon §1, §5 | fixed |
-| 5b | — | the sleepers become crude, unreliable detectors | canon §1 | fixed |
+| 1 | opening | people are entering months-long stupors; their brains are busy | [world](world.md) | fixed |
+| 2 | early | the medical categories don't fit, and nobody has a better one | [narrative](narrative.md) | fixed |
+| 3 | during | sleepers experience *something*, incommunicable and unshared | [world](world.md), G019, G002 | fixed |
+| 4 | — | the sleepers wake, nearly together, on **26 October 2031** | [world](world.md), [history](history.md) | fixed |
+| 5 | — | replicas — further events, each a synchronous cohort | [world](world.md) | fixed |
+| 5a | — | the synchrony is undeniable; the phenomenon becomes countable, and official | [world](world.md), [society](society.md) | fixed |
+| 5b | — | the sleepers become crude, unreliable detectors | [world](world.md) | fixed |
 | 6 | — | `[OPEN]` the world names it B2BI, possibly wrongly | B9 (backlog) | open |
 | 7 | — | `[OPEN]` sexual contact with Victoria primes people | backlog | open |
-| 8 | late | **Hugo caused the original event, and the replicas** | canon §4 | fixed |
-| 8a | with or just after 8 | **26 October 2031 was the deadline on an eviction notice** | G008, canon §6a | stashed |
+| 8 | late | **Hugo caused the original event, and the replicas** | [history](history.md) | fixed |
+| 8a | with or just after 8 | **26 October 2031 was the deadline on an eviction notice** | G008, [history](history.md) | stashed |
 | 9 | after 8 | **Victoria and Hugo know each other** | G005 | pool |
 
 Rows 6 and 7 are unplaced on purpose. 7 in particular changes the book depending on whether
@@ -42,7 +42,9 @@ there are two causes; after, and Hugo's reveal gets to feel total before G005 un
   needs enough accumulated scene behind it to be worth reversing — this is why row 8 is
   late and row 9 later still.
 - Characters may be wrong about any row indefinitely. The reader's schedule is not theirs.
-- No row may be arrived at by deduction from a small sample. See canon §3.
+- No row may be arrived at by deduction from a small sample. See [narrative](narrative.md).
+
+The eviction notice is shown in G008 after row 8. No commentary, no character noticing, nothing after it. The reader has spent the book with that date and meets it here as a line of administrative boilerplate. See [calendar discipline](narrative.md#calendar-discipline).
 
 ## Second-order turns
 
@@ -54,7 +56,7 @@ gimmick.
 
 ## Sealed mechanics: not on the reader's reveal schedule
 
-**Canon §10 is author-only.** The connection between physical beings, Field resource
+**The [hidden substrate](world.md#hidden-substrate-persistence-and-possibility-author-only) is author-only.** The connection between physical beings, Field resource
 production, probability consumption and exceptional directed consumption through bonds
 is **not** a scheduled reveal. It can remain
 unexplained forever; introducing it openly, if ever, is a separate very-late-story decision.

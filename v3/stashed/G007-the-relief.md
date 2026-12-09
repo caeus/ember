@@ -59,7 +59,7 @@ report that reaches him later is about other people.
 - **Contrasts with G001.** An independent researcher can notice that cases share
   onset times without knowing the cause. Hugo has a private apparatus and a personal
   reason to watch one sleeper, yet interprets the second run around that one person.
-- POV discipline: no theory (canon §7). He concludes *coincidence*, which is a verdict, not
+- POV discipline: no theory ([narrative](../narrative.md)). He concludes *coincidence*, which is a verdict, not
   a model.
 - `[OPEN — the chronology this scene depends on]` Whether the related sleeper is under or
   awake during run 2 changes what beat 4 means: either they fail to be taken *again*, or

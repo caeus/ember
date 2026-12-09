@@ -13,7 +13,12 @@ lives in.
 
 ```
 v3/
-├── canon.md            binding world rules
+├── world.md            objective world mechanics and ecology
+├── history.md          established events and chronology
+├── characters/         character identities, relationships and psychology
+├── society.md          social context and terminology
+├── narrative.md        binding narrative constraints
+├── hypotheses.md       nonbinding author-side models and proposals
 ├── protocol.md         this file
 ├── events.md           candidates for consequential canonical events (NOT canon)
 ├── reveal-order.md     what the reader learns, and in what order
@@ -103,7 +108,7 @@ choice or reversal; it must not summarize the entire event chain. Put broader co
 in its Notes, and any assumed unclosed facts in `needs`. Genomes continue to require user
 scoring and promotion through the existing ladder.
 
-An explicitly accepted event belongs in `canon.md` as a binding history fact, and gets a
+An explicitly accepted event belongs in `history.md` as a binding history fact, and gets a
 `reveal-order.md` row only if the reader must learn it at a particular point. Accepting an
 event does **not** automatically promote its scene genomes.
 
@@ -117,7 +122,7 @@ scenes, as a possible change in story history, and is nonbinding until the user 
 It is not a substitute for a scene and cannot be used as evidence of canon.
 
 Outside those event-shock candidates, an idea worth keeping becomes **a scene**, **a rule
-in `canon.md`**, or **a row in `reveal-order.md`**.
+in the relevant source-of-truth file (`world.md`, `history.md`, `characters/`, `society.md`, or `narrative.md`)**, or **a row in `reveal-order.md`**.
 
 Unwritten scenes wait in the **backlog** at the top of `ledger.md`, one line each. A
 backlog line is not an asset. It becomes real when a generation picks it up and it survives
@@ -170,12 +175,12 @@ This guide does not apply to genome beats.
 
 ## Hard constraints on generation
 
-Carried from `canon.md`, repeated because they are the ones most easily broken:
+Carried from `world.md` and `narrative.md`, repeated because they are the ones most easily broken:
 
 1. **Semantic, not sensory.** No transmitted scenery. All imagery is the recipient's
    rendering.
 2. **No convergent renderings.** Two characters never describe the same dream place.
-3. **No cheap discovery.** See `canon.md` §3 for the banned-moves list.
+3. **No cheap discovery.** See [narrative.md](narrative.md#-mystery-discipline-hard-rules) for the banned-moves list.
 4. **No puppeteering.** Victoria, Clement and Hugo's actions and interiors are off-limits
    outside their own POV scenes. In another POV they may only be *observed*.
 5. **Don't close an `[OPEN]`.** If a genome needs one closed, it says so in its

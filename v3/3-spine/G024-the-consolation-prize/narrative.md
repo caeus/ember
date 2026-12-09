@@ -36,4 +36,4 @@ Derived from [approved prose](draft.md) and [genome](G024-the-consolation-prize.
 - A spectator who admired the argument might approach Victoria for reasons independent of either Clement or the Field.
 
 ## Boundaries
-- Do not establish the teacher's subsequent actions, a viral clip, Clement's viewing, Victoria's next sexual decision or a Field effect without a separate decision. Preserve the embargo on links to Hugo. See [canon](../../canon.md) and [reveal order](../../reveal-order.md).
+- Do not establish the teacher's subsequent actions, a viral clip, Clement's viewing, Victoria's next sexual decision or a Field effect without a separate decision. Preserve the embargo on links to Hugo. See [world](../../world.md), [narrative constraints](../../narrative.md) and [reveal order](../../reveal-order.md).

@@ -30,7 +30,7 @@ cycle:
 
 **Notes**
 
-- From Clement's perspective, the name Victoria is an arbitrary choice, not knowledge of her identity. Whether the guess is a manifestation of directed probability consumption remains [OPEN] (canon §10). The prose must not confirm this. G003 remains the intended first Victoria POV; exact reader-side placement is open.
+- From Clement's perspective, the name Victoria is an arbitrary choice, not knowledge of her identity. Whether the guess is a manifestation of directed probability consumption remains [OPEN] ([hypotheses](../../hypotheses.md)). The prose must not confirm this. G003 remains the intended first Victoria POV; exact reader-side placement is open.
 - B8 is realized; B18 is only seeded, not completed.
 - The user requested spine placement while explicitly noting that they were not happy with the whole draft. Preserve the prose for further refinement.
 - This is a user-directed out-of-band excerpt spanning multiple weeks rather than a newly generated single-scene pool genome.

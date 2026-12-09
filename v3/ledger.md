@@ -38,7 +38,7 @@ B11 is now sharper than when I wrote it: against a hard synchrony rule, a sleepe
 doesn't wake with their cohort is a genuine anomaly rather than a loose end. B11 and B12
 still invent rather than harvest — the two most likely to be wrong about your book.
 
-**Absorbed into `canon.md` §7–8 instead of becoming scenes**, because they were rules, not
+**Absorbed into [world.md](world.md) and [narrative.md](narrative.md) instead of becoming scenes**, because they were rules, not
 scenes: rendering is autobiographical · detection is somatic · the Field is not only human ·
 replica duration resists rules · clusters are bureaucratic · Hugo never theorizes ·
 interference in the wave sense · the compound-word register.
@@ -62,7 +62,7 @@ Carried over from the four unscored candidates. Written as beat scaffolds, all i
 sleeper, Victoria twice, Clement once. Better. Still missing anything institutional, public,
 or at population scale — see B1, B5, B9, B13, B14.
 
-The stash was the right call for the reason canon §4 gives: Hugo recontextualizes material
+The stash was the right call for the reason [narrative.md](narrative.md) gives: Hugo recontextualizes material
 the reader has lived through, and that material has to exist first.
 
 **Verdict vocabulary.** `keep` · `kill` · `keep, not like this` · `promote`
@@ -71,19 +71,19 @@ the reader has lived through, and that material has to exist first.
 
 ## Continuity and assimilation queue
 
-**Editorial debts, not verdicts.** Keep unresolved questions visible rather than resolving them through prose. Binding statements live in `canon.md`; unaccepted event candidates live in `events.md`. The remaining pool genomes are unscored; G010 has been promoted.
+**Editorial debts, not verdicts.** Keep unresolved questions visible rather than resolving them through prose. Binding statements live in the relevant source-of-truth files listed in the [README](../README.md); unaccepted event candidates live in `events.md`. The remaining pool genomes are unscored; G010 has been promoted.
 
-**Established:** event duration equals rig uptime (§4); the first cohort wakes when Hugo unplugs while clearing his flat on 26 October 2031 (§6a). These are no longer proposals.
+**Established:** event duration equals rig uptime ([world.md](world.md)); the first cohort wakes when Hugo unplugs while clearing his flat on 26 October 2031 ([history.md](history.md)). These are no longer proposals.
 
 **Resolved by user direction:** G001 is now `The Same Hour`, a caretaker meeting a researcher curious about apparently synchronous cases; **it is not Hugo**, and the questions do not imply a causal discovery. G010 is Clement's encounter with an unnamed woman; G003 provides the **first Victoria POV**, revealing her identity **relatively soon, but not immediately**. Some intervening material is intended; exact placement is open. Her identity is not a major mystery, and Clement still lacks her name. G003 remains unscored; G010 is committed to the spine.
 
 | material | outstanding collision / consolidation task |
 |---|---|
-| **First replicas ↔ G007/G008** | §1 fixes replicas beginning 1–2 weeks before the original waking. The explanation that handling units while packing triggered accidental replicas is still `[PROPOSED]` in §4. Do not write the deliberate second run as an early replica until the chronology is chosen. |
+| **First replicas ↔ G007/G008** | [world.md](world.md) fixes replicas beginning 1–2 weeks before the original waking. The explanation that handling units while packing triggered accidental replicas is still `[PROPOSED]` in [hypotheses.md](hypotheses.md). Do not write the deliberate second run as an early replica until the chronology is chosen. |
 | **G007/G009** | Clarify the closest sleeper's relation to Hugo and whether they are awake during the second run. G009 depends on the second taking of the same person; do not fabricate that relationship. |
 | **G002 ↔ G014 / E004** | Both may make Near thin or withdraw. Separate the emotional function of the scenes and decide their order; G014 also requires an undecided premise about containment/release, not a confirmed monster. |
 | **G004 ↔ G006** | Both dramatize procedural repetition. Preserve their different pressure (hope vs. method/penance), or consolidate them; avoid two equivalent setup scenes. Both remain stashed. |
-| **E005/E006 ↔ canon §4** | Deaths attributed to runs, the specificity of released blueprints, and any independent replication are unaccepted. Publication or public blame cannot quietly create a second source of cohorts. |
+| **E005/E006 ↔ history.md** | Deaths attributed to runs, the specificity of released blueprints, and any independent replication are unaccepted. Publication or public blame cannot quietly create a second source of cohorts. |
 | **E007 / G016/G018** | Separate the two whistleblower POVs by consequence rather than merely repeating the vacant-source clue. Jurisdiction, political scope, and means of succession remain open. |
 | **Reveal rows 6–7** | B2BI's naming origin and the placement of Victoria's priming reveal remain open. Keep these unplaced rather than allowing a scene to decide them accidentally. |
 
@@ -97,7 +97,7 @@ Different speakers need not call the same phenomenon the same thing. Candidates 
 | Clinical | *synchronous dormancy* (SDE), *concurrence*, eventually B2BI | precise-sounding, potentially wrong categorization |
 | Hugo's private register | *runs* | procedural language revealed only after his late arrival |
 
-This is a terminology decision, not another scene. See `canon.md` §6 and reveal row 6.
+This is a terminology decision, not another scene. See [society.md](society.md) and reveal row 6.
 
 ---
 
@@ -132,10 +132,10 @@ and anonymous political whistleblowing **need not have a common cause**.
 
 **Canon guardrails:** Hugo's operational blueprints are not a theory of the Field.
 Any successful reproduction of sleeper cohorts by someone else conflicts with
-`canon.md` §4 (Hugo is the sole cause) and requires an explicit change. Deaths
+[history.md](history.md) (Hugo is the sole cause) and requires an explicit change. Deaths
 attributable to his runs, the mechanism for freeing an entity, and the whistleblower
 handoff remain unconfirmed premises. The political dossier is **not** evidence for
-the author-only physics in §10.
+the author-only physics in [world.md](world.md).
 
 **Deferred, not seeded as a genome:** E008, Victoria taking custody of an abandoned
 child. The emotional appeal is strong; the legal and long-term story obligations are

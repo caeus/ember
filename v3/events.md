@@ -1,7 +1,7 @@
 # Candidate canonical events
 
 **None of these is canon.** These are possible *story-history* disruptions, not scene
-assets or new world rules. The user alone can accept a candidate into `canon.md`.
+assets or new world rules. The user alone can accept a candidate into [history.md](history.md).
 `favored` records enthusiasm, not a binding decision; `deferred` means do not develop
 further without renewed interest. Each candidate names its causal pressure and the
 first single-scene genome that tests it.
@@ -25,7 +25,7 @@ first single-scene genome that tests it.
   Searching for a source must not shortcut Hugo's late reveal.
 - **E004:** Neither a containment mechanism nor the entity's dangerousness is settled.
   The scene can show a desperate choice, not verify a monster.
-- **E005/E006:** The number and causes of deaths remain uncommitted; `canon.md` §4 still
+- **E005/E006:** The number and causes of deaths remain uncommitted; [history.md](history.md) still
   assigns every sleeper cohort to Hugo alone. A publicly reproducible machine would
   require changing that rule, not slipping in a second source.
 - **E007:** The source's apparent hollowness and succession are observations, not a

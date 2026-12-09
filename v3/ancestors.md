@@ -1,7 +1,7 @@
 # Ancestors — pre-reset genetic material
 
 **Not canon.** These predate the reset. They are useful genes, not commitments. Anything
-drawn from here must be mutated to obey `canon.md` — semantic-not-sensory transmission, the
+drawn from here must be mutated to obey [world.md](world.md) and [narrative.md](narrative.md) — semantic-not-sensory transmission, the
 rendering rule, and the stricter ban on cheap discovery. Several of these originally relied
 on exactly the shared-experience shortcuts that are now forbidden.
 
@@ -21,7 +21,7 @@ on exactly the shared-experience shortcuts that are now forbidden.
 | **Murmuration** | manifestations coupling nonhuman/animal | Strong — nothing about canon restricts the Field to humans, and animals produce observations no one can interpret. Keep it uninterpretable. |
 | **The Borrowed Day** | missing consciousness, replica-related phenomena | Fits the replicas directly. Durations vary by person; the variance should frustrate classification rather than hint at a rule. |
 | **Dead Signal** | semantic leakage involving absent or dead people; severing | Dangerous. Under the rendering rule, a "dead person" in the Field is a rendering, and the scene must never confirm otherwise. Best used as a **wrong model** institutions or families adopt. |
-| **The Choir Treaty** | Victoria-related social and relationship consequences | Must survive the §4 guardrail: consequences for people around her, never a verdict on her sexuality. |
+| **The Choir Treaty** | Victoria-related social and relationship consequences | Must survive the [narrative guardrail](narrative.md): consequences for people around her, never a verdict on her sexuality. |
 
 ## Discarded lineage
 

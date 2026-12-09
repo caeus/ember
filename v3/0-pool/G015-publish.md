@@ -28,4 +28,4 @@ cycle:
 3. He tells himself others will scrutinize it, prevent mistakes, or share the burden; he cannot bear to sign his name.
 4. He posts the archive. Its availability is irreversible even if nobody ever succeeds in using it.
 
-**Notes.** Operational documentation is not a theory of the Field: Hugo never explains the mechanism. No copycat cohort is established. Reproduction by others would require a user-approved change to canon §4.
+**Notes.** Operational documentation is not a theory of the Field: Hugo never explains the mechanism. No copycat cohort is established. Reproduction by others would require a user-approved change to [history](../history.md).

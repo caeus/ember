@@ -31,4 +31,4 @@ Derived from [approved prose](draft.md) and [genome](G010-the-alley.md). Author-
 - The alley can remain an ordinary site of failed searches rather than a clue-producing location. A new acquaintance need not know anything about Victoria to affect his decision to return.
 
 ## Boundaries
-- Do not reveal or explain any connection between the encounter and the Field. Whether contact primes Clement is open; see [canon](../../canon.md) and [reveal order](../../reveal-order.md).
+- Do not reveal or explain any connection between the encounter and the Field. Whether contact primes Clement is open; see [world](../../world.md), [narrative constraints](../../narrative.md) and [reveal order](../../reveal-order.md).

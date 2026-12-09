@@ -36,4 +36,4 @@ Derived from [approved prose](draft.md) and [genome](G022-the-evaluation.md). Au
 - Jess and the friends can complicate any new commitment through schedules, competing loyalties, or unchanged habits he now experiences differently, not merely by supplying commentary.
 
 ## Boundaries
-- No reply, new research goal, connection to Miriam or professor's motive beyond her disclosed account is established. Do not identify the professor with the male teacher in G024. Follow [canon](../../canon.md) and [reveal order](../../reveal-order.md).
+- No reply, new research goal, connection to Miriam or professor's motive beyond her disclosed account is established. Do not identify the professor with the male teacher in G024. Follow [world](../../world.md), [narrative constraints](../../narrative.md) and [reveal order](../../reveal-order.md).

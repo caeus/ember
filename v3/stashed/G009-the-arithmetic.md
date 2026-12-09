@@ -27,7 +27,7 @@ cycle:
 3. The news reaches him through the ordinary channel, because he is still the contact —
    the administrative intimacy from G007 beat 1, doing its work. Someone phones him about
    a person he had stopped thinking of as at risk.
-4. He does the arithmetic without wanting to. It matches. `[No theory, no model — canon §7.
+4. He does the arithmetic without wanting to. It matches. `[No theory, no model — narrative.md.
    Two timestamps and a subtraction. That's all he is ever allowed.]`
 5. **What breaks is the argument, not the conscience.** Precision matters here: he does not
    discover he is guilty — he has suspected that for a long time. He loses the only
@@ -40,7 +40,7 @@ cycle:
 
 **Notes**
 
-- Closes the loop canon §4 now carries: the first event took them, caretaking them is what
+- Closes the loop [history](../history.md) carries: the first event took them, caretaking them is what
   left the rig running for three months, and here the thing he restarted takes them a
   second time. He is the only person who could have protected them and the only reason
   they need protecting.

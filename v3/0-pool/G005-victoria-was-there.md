@@ -6,7 +6,7 @@ when: flashback. Hours before Hugo first runs the experiment — the original sl
       Positioned for the reader *after* Hugo's reveal.
 status: pool
 parents: []          # user-supplied, out of band
-needs: ["Hugo's mundane experimental domain (canon §4)", "what Victoria and Hugo were to each other"]
+needs: ["Hugo's mundane experimental domain (history.md)", "what Victoria and Hugo were to each other"]
 cycle:
   shape: outside
   note: "An ordinary visit and departure without a dramatized goal, conflict or disaster. Its function is reader-side retrospective recontextualization; causal significance remains open."
@@ -47,14 +47,14 @@ annoying, and leaves. He has not started yet.
   All four readings stay open after the last line. If the scene answers, it has failed.
 - **POV decides the meaning.** Victoria's POV makes it a scene about how little it
   registered — the reveal lands through her indifference, and her agency survives. Hugo's
-  makes it a scene about concealment and hands him exposition he isn't allowed (canon §7, Hugo never theorizes). A
+  makes it a scene about concealment and hands him exposition he isn't allowed (narrative.md, Hugo never theorizes). A
   third party who knew them both is the coldest option and the only one where neither of
   them gets to frame it. **Recommend Victoria**, and the ID keeps that unless you say
   otherwise.
 - **Planting debt.** For this to reverse rather than confirm, nothing earlier in the book
   may let the reader put them in the same room — no shared acquaintance, no near-miss. That
   constraint is now load-bearing for every Victoria and every Hugo scene preceding it.
-- **The first run was an accident** (canon §4 / G006). That raises the stakes on beat 3
+- **The first run was an accident** (history.md / G006). That raises the stakes on beat 3
   enormously: if nobody decided to start it, something did. Her hand is now one of the
   available answers, alongside a timer, a fault, a cat, nothing at all. The scene must not
   settle it and must not wink at it.

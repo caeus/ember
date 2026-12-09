@@ -31,4 +31,4 @@ Derived from [approved prose](draft.md) and [genome](G019-someone-who-stays.md).
 - Sam is a latent waking-world relationship, not an already established participant in the investigation. A later scene could exploit asymmetry between his knowledge and hers without requiring contact.
 
 ## Boundaries
-- No recognition of sleep, literal shared sensory dream, universal memory rule or deliberate investigation is established. Follow [canon](../../canon.md) and [reveal order](../../reveal-order.md).
+- No recognition of sleep, literal shared sensory dream, universal memory rule or deliberate investigation is established. Follow [world](../../world.md), [narrative constraints](../../narrative.md) and [reveal order](../../reveal-order.md).
