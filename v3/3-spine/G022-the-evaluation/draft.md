@@ -82,7 +82,7 @@ He'd submitted his preferred version anyway.
 
 "Great work, Clement."
 
-His teacher gave him a little smile and moved on to the next presentation.
+Alba gave him a little smile and moved on to the next presentation.
 
 He still had the evaluation results open in another tab.
 
@@ -154,9 +154,11 @@ He hadn't known she had a daughter.
 
 *I've amended your grade to a ninety-four. For what it's worth, yours was already the highest grade in the group.*
 
+*I also showed your video to a few people at the hospital. One of the nurses, Miriam, has been gathering information from other families in our situation. She was particularly interested in your approach and asked if she could speak to you. Would you mind if I put you in touch? If you decide to do any further work on this, we could discuss counting it towards your final grade.*
+
 *Well done.*
 
-He read the last paragraph again.
+He read the paragraph about the grade again.
 
 Already the highest.
 
