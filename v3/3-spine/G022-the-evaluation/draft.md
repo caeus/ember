@@ -154,7 +154,9 @@ He hadn't known she had a daughter.
 
 *I've amended your grade to a ninety-four. For what it's worth, yours was already the highest grade in the group.*
 
-*I also showed your video to a few people at the hospital. One of the nurses, Miriam, has been gathering information from other families in our situation. She was particularly interested in your approach and asked if she could speak to you. Would you mind if I put you in touch? If you decide to do any further work on this, we could discuss counting it towards your final grade.*
+*I showed your video to a few other families in our situation and they liked it too. One of the women asked if she could speak to you. Would you mind if I put you in touch? I'd be very grateful if you could spare her some time.*
+
+*I do take initiative outside the coursework into account when determining final grades.*
 
 *Well done.*
 
@@ -167,6 +169,8 @@ He opened the university portal. The new grade was there.
 He grinned. He took a screenshot and sent it to his mother.
 
 Then he remembered the rest of the email.
+
+He read the part about the final grades again. He wondered how much discretion she had.
 
 *Dear Professor,*
 
@@ -199,6 +203,8 @@ He tried composing another response to his teacher as he walked.
 He hadn't set out to reassure anybody. He'd wanted people to stop scrolling. And he'd thought it might be more effective to give them something they hadn't already seen a thousand times.
 
 Would she have liked it as much if her daughter wasn't asleep?
+
+And what did the other woman want to talk to him about? He hoped she wasn't expecting him to make another video.
 
 He passed the pharmacy and crossed the road without having to look at the street signs. He could have made his way home from here with his eyes closed.
 

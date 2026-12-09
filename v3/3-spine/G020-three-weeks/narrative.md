@@ -25,7 +25,7 @@ Derived from [approved prose](draft.md) and [genome](G020-three-weeks.md). Autho
 - Her observations cannot be generalized to all sleepers. Missing data and recall errors matter.
 
 ## Latent connections (nonbinding)
-- [G022](../G022-the-evaluation/narrative.md): Alba is another affected parent who knows Miriam through the hospital. In G022, Alba shows Miriam Clement's video, Miriam asks to speak with him, and Alba offers an introduction. Academic resources and Miriam's lack of time are complementary; the meeting and any resulting work remain future events.
+- [G022](../G022-the-evaluation/narrative.md): Alba is another affected parent who knows Miriam through the hospital. Author-side: Alba shows Miriam Clement's video, Miriam asks to speak with him, and Alba offers an introduction in G022 without naming her or disclosing the hospital connection. Academic resources and Miriam's lack of time are complementary; the meeting and any resulting work remain future events.
 - Clement's audience research and content production might help with recruitment, communication or organizing accounts without making him a clinician or an intellectually motivated researcher. A mismatch between what Miriam needs and what he wants could create friction.
 - [G019](../G019-someone-who-stays/narrative.md) and [G023](../G023-home/narrative.md): external caregiving and interior experience can develop independently; an apparent correspondence is not reliable proof.
 - Other families have their own resources, interests and fears. A meeting could generate childcare reciprocity, disagreements over publicity, pressure to endorse a theory, or access to a useful contact independently of any discovery.
