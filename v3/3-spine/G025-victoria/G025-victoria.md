@@ -24,7 +24,7 @@ cycle:
 **Beats**
 
 1. Clement helps Miriam organize case reports and build a queryable collection; spatial inference remains weak.
-2. Victoria's confrontation with Gyron circulates among his friends. Clement recognizes her and learns that the name he invented is correct, interpreting this as a romantic coincidence. He tells his friends it is her and uses the name to support his story without revealing that he guessed it. Their reaction makes him regret the disclosure.
+2. Victoria's confrontation with Gyron circulates among his friends. Clement recognizes her and learns that the name he invented is correct, interpreting this as a romantic coincidence. He tells his friends it is her and uses the name to support his story without revealing that he guessed it. Their reaction makes him regret the disclosure. The viral clip gives his existing hunt new impetus: he contacts witnesses and uploaders, returns to the park and McDonald's, and sacrifices time he intended to spend studying. He still has no way to reach her.
 3. He proposes lucid dreaming, procrastinates, then studies and attempts induction under Miriam's pressure.
 4. Across several nights, he retains lucidity but cannot reliably control his surroundings or the entities he encounters.
 5. His conversations with Miriam become personal, including his encounter with Victoria and her relationship with Gabriel's father.

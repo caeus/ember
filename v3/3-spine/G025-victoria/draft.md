@@ -196,6 +196,8 @@ He wondered whether she'd felt anything unusual that evening too. Perhaps there 
 
 He watched her turn towards someone beyond the edge of the recording and smile. He'd have given practically anything to be standing there.
 
+He went back to the woman who'd commented that she'd spoken to Victoria and composed a message. He explained that he'd met her at McDonald's a few weeks ago and would love to see her again. He asked whether the woman could put them in touch. He read it several times, removed a sentence about having been unable to stop thinking about her, and sent it.
+
 ***
 
 "Mate, she's not even making an argument."
@@ -271,6 +273,16 @@ Martin laughed. "Well, mate, you dodged a bullet not getting her number."
 "Poor bastard."
 
 Clement laughed with them. He'd spent weeks wanting them to believe him, and for a moment he'd actually enjoyed hearing Alex come to his defence. Now he wished he'd let them carry on talking about her as if he'd never met her.
+
+***
+
+The next afternoon, Clement took his laptop to the park. He had some reading to do for the following morning and figured he might as well do it outside. He bought a coffee and sat on a bench overlooking the lawn where Gyron's tent had been. The only people on it were a family having lunch and a group of boys kicking a ball around.
+
+He got through about two pages before his attention began to wander. Every time somebody passed along the path behind him, he found himself turning around. Once, he was so convinced that he'd recognized her that he'd already closed his laptop by the time the woman came close enough for him to see her face. He pretended he'd been about to get up anyway and went to buy another coffee.
+
+There was a reply to his message. The woman had only met Victoria at the event and hadn't thought to ask for her contact details. Clement thanked her, then wrote to the account that had posted the original video. He asked if they could forward a message from him if they happened to know Victoria.
+
+He was getting cold by the time he packed his things. On the way home, he stopped at McDonald's. He wasn't particularly hungry, but he bought something to eat and found a table facing the entrance. It was nearly eight when he finally got home and opened the reading he'd been supposed to finish.
 
 ***
 
@@ -370,7 +382,7 @@ She began writing. Clement minimized the call and opened a new browser tab.
 
 "Did you have any luck?"
 
-"Not yet. I'm still researching induction techniques." He was eating crisps.
+"Not yet. I'm still researching induction techniques." He was eating crisps, with a video of the debate open on his computer. He'd just discovered another recording of it and was considerably more interested in that than in any of the tabs he'd opened about lucid dreaming.
 
 "Okay. Let me know."
 
@@ -536,9 +548,13 @@ She took another look at Victoria. "Can't you contact her through this?"
 
 "Somebody must know her."
 
-"Yeah. I've been looking."
+"I've asked a couple of people who were there. And I went to the park on Sunday. I must have sat there for three hours."
 
-"Well, there you go. You're good at finding things."
+"Three hours?"
+
+"Well, I had other things to do." He smiled. "I didn't actually do them."
+
+She laughed. "You're good at finding things. I'm sure you'll think of something."
 
 He laughed. "I appreciate your confidence in my abilities."
 
@@ -864,7 +880,7 @@ He grinned. "No."
 
 "Mm-hmm."
 
-He'd spent an hour that afternoon going through comments on the original video.
+Somebody had tagged a Victoria beneath one of the videos that afternoon. He'd opened the profile with such a surge of excitement that it had taken him a moment to register the photograph of a completely different woman. He'd spent the rest of his lunch break looking at new comments and had eaten half his sandwich on the way back to class.
 
 "Can I tell you something?"
 
@@ -1346,7 +1362,9 @@ He looked down at his dinner. The kitchen was quiet for a while. Then Miriam rea
 
 "So you really were just sitting at home playing games?"
 
-He laughed. "Pretty much."
+He laughed. "Playing games. Looking for Victoria."
+
+"Oh, for God's sake."
 
 "Unbelievable."
 
@@ -1476,7 +1494,7 @@ Clement checked the time. He'd spent the afternoon waiting for it to get late en
 
 "Suit yourself."
 
-Alex was saying something about a girl he'd matched with. Clement listened for another few minutes, offered his opinion on the message Alex was considering sending her, and took off his headphones. He brushed his teeth. He set out his notebook, plugged in his phone and checked whether Miriam had sent anything.
+Alex was saying something about a girl he'd matched with. Clement listened for another few minutes, offered his opinion on the message Alex was considering sending her, and took off his headphones. He brushed his teeth. He set out his notebook and plugged in his phone. There were no replies to his more recent messages about Victoria. He'd thought of going to the park again at the weekend, weather permitting. He checked whether Miriam had sent anything.
 
 She had. A photograph of the new curtains.
 
