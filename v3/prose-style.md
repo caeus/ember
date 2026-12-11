@@ -5,7 +5,7 @@ Apply this prompt when drafting or revising prose, rather than when generating g
 Write prose with the following stylistic characteristics:
 
 - **Visceral immediacy:** Experience events through the character's body, instincts, emotions, and immediate perceptions.
-- **Dynamic cadence:** Alternate short, incisive sentences with longer, flowing passages. Use fragments deliberately to convey shock, realization, or resolve.
+- **Dynamic cadence:** Alternate short, incisive sentences with longer, flowing passages. Vary sentence length within paragraphs; do not manufacture rhythm by giving every sentence its own paragraph. Use fragments sparingly to convey shock, realization, or resolve.
 - **Controlled lyricism:** Employ evocative metaphors and poetic imagery without sacrificing clarity or momentum.
 - **Emotional intensity:** Give emotions physical weight. Favor raw, conflicting feelings over clinical introspection.
 - **Mythic undertones:** Allow moments of intimacy, violence, sacrifice, and ambition to carry a sense of ancient, almost legendary significance.
@@ -17,6 +17,16 @@ Write prose with the following stylistic characteristics:
 The prose should feel muscular yet lyrical, intimate yet monumental, emotionally raw yet disciplined.
 
 Avoid purple prose, excessive metaphors, melodrama, manufactured profundity, repetitive sentence fragments, and generic cinematic descriptions. Let powerful moments earn their intensity rather than forcing every paragraph to sound profound.
+
+## Paragraph discipline (mandatory)
+
+A paragraph is a unit of thought, action, perception or emotional development, not a unit of sentence length. Group closely related narrative sentences into coherent paragraphs that let a moment accumulate and develop. Start a new paragraph when the focus, action, emotional direction or temporal beat genuinely shifts.
+
+Avoid consecutive single-sentence narrative paragraphs, including isolated reactions, gestures, observations and internal questions that belong to the surrounding moment. Repeated paragraph breaks manufacture emphasis, fragment the reading experience and flatten the distinction between ordinary action and genuinely significant moments. Do not mistake white space for pacing, intensity or intimacy.
+
+A short standalone narrative paragraph can earn its place through a real reversal, revelation, shock or decisive change of rhythm. It should be exceptional, not the default. Preserve conventional paragraph breaks for changes of dialogue speaker, and retain dialogue and accompanying action in the same paragraph when appropriate.
+
+During revision, inspect runs of short narrative paragraphs. Consolidate related material according to meaning and cadence, not a mechanical minimum sentence count. Preserve deliberate pauses and meaningful shifts. Do not compensate by creating oversized blocks of prose.
 
 ## Holistic revision (mandatory)
 
