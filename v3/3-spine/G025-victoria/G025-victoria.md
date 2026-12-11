@@ -24,7 +24,7 @@ cycle:
 **Beats**
 
 1. Clement helps Miriam organize case reports and build a queryable collection; spatial inference remains weak.
-2. Victoria's confrontation with Gyron circulates among his friends. Clement recognizes her and learns that the name he invented is correct, interpreting this as a romantic coincidence.
+2. Victoria's confrontation with Gyron circulates among his friends. Clement recognizes her and learns that the name he invented is correct, interpreting this as a romantic coincidence. He tells his friends it is her and uses the name to support his story without revealing that he guessed it. Their reaction makes him regret the disclosure.
 3. He proposes lucid dreaming, procrastinates, then studies and attempts induction under Miriam's pressure.
 4. Across several nights, he retains lucidity but cannot reliably control his surroundings or the entities he encounters.
 5. His conversations with Miriam become personal, including his encounter with Victoria and her relationship with Gabriel's father.
@@ -34,6 +34,6 @@ cycle:
 **Notes**
 
 - User explicitly requested spine commitment of the original draft with substantial feedback pending.
-- The paragraph-level stylistic feedback has not been applied.
+- The paragraph-level stylistic revision is complete. Further feedback remains pending.
 - The underlying cause of Clement's sensitivity is sealed. Lucid dreaming retains awareness rather than causing access.
 - The map describes collected reports, not the actual distribution of the cohort.

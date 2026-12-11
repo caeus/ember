@@ -150,7 +150,7 @@ He opened the conversation with Alex.
 
 **Clement:** that's literally her
 
-He stared at the message, then deleted it.
+He erased the second message before sending it. Alex was going to ask him a hundred questions, and he hadn't even seen the rest of the video yet.
 
 **Clement:** where's the full video?
 
@@ -186,7 +186,7 @@ He sat down on the edge of the bed. Victoria. He'd called her that before he'd e
 
 He opened Discord and searched through his own messages until he found the conversation from that Friday. There it was. He'd been telling Alex about a woman whose name he hadn't known, trying to explain what she'd been like. He'd picked a name. Of all the fucking names in the world.
 
-He read the old conversation from beginning to end, then went back to the video.
+He read the old conversation from beginning to end. He'd never told the guys he'd invented her name. They'd spent weeks implying he'd made the whole evening up. He certainly wasn't going to tell them now, of all times. But he couldn't wait to see what they'd say when they found out it was her. He went back to the video.
 
 Something about watching her now felt different. He'd spent weeks attempting to reconstruct a woman from a handful of memories, occasionally finding himself unable to remember her face properly. And here she was, moving, laughing, saying things he'd never heard her say before.
 
@@ -248,19 +248,29 @@ Clement looked at Victoria's face. He'd wondered what she'd been doing after she
 
 "Can we play?"
 
-Alex had been quiet for a while. "Hang on. Isn't that your McDonald's girl?"
+Alex had been quiet for a while. "Hang on. Didn't you say your McDonald's girl was called Victoria?"
 
-Clement's stomach tightened. "What?"
+Clement's stomach tightened. "Yeah. That's her, actually."
 
-"Didn't you say she looked a bit like that?"
+"Oh, fuck off."
 
-"I don't know. Maybe."
+"I'm serious. That's her."
 
-"Imagine." Alex laughed. "Imagine some guy watching this and going, oh, that's my girlfriend."
+"Of course it is," Martin said.
 
-"Poor bastard," Martin said.
+"Look at the fucking caption. What did I tell you her name was? Weeks ago."
 
-Clement laughed with them. He didn't tell them her name was Victoria.
+Alex was quiet for a moment. "He did say Victoria."
+
+"Thank you."
+
+Martin laughed. "Well, mate, you dodged a bullet not getting her number."
+
+"Imagine some guy watching this and going, oh, that's my girlfriend," Alex said.
+
+"Poor bastard."
+
+Clement laughed with them. He'd spent weeks wanting them to believe him, and for a moment he'd actually enjoyed hearing Alex come to his defence. Now he wished he'd let them carry on talking about her as if he'd never met her.
 
 ***
 
@@ -542,7 +552,7 @@ He shrugged. He could feel himself smiling. "Her name's Victoria."
 
 "What?"
 
-"Before I knew it. I told my friends her name was Victoria because I didn't know what else to call her. And then I found this video."
+"Before I knew it. I told my friends her name was Victoria because I didn't know what else to call her. And then I found this video. They know it's her now, but I haven't told them that bit."
 
 Miriam raised her eyebrows. "Really?"
 
@@ -912,7 +922,7 @@ Miriam laughed again. He'd never managed to have a conversation about this witho
 
 "That's nice."
 
-"Yeah." He rubbed his cheek. "And then when I see what people are saying about her online..." He stopped.
+"Yeah." He rubbed his cheek. "And then when I see what people are saying about her online... The guys are no better. They're practically congratulating me for not getting her number."
 
 "What are they saying?"
 
