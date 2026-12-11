@@ -17,6 +17,10 @@ Derived from the current draft, committed at the user's request with feedback pe
 - His newfound curiosity competes with his old routine. The relationship with Miriam does not establish a romantic trajectory.
 - The apparent independence of dream inhabitants challenges Clement's expectations, not the limits of established knowledge.
 
+## Latent connection (author-facing)
+
+Clement's bond entity begins to appear within his autobiographical rendering as his own shadow. Its first appearances pass as ordinary scenery; comfort associated with it and a subtle discrepancy accumulate without him identifying a companion. The unnamed small presence he helps is a separate encounter. His enjoyment of quiet stretches of sleep can acquire retrospective meaning. No recognition, communication test, permanent visual form, or mechanism is established.
+
 ## Boundaries
 
 - The recorded cases span roughly 100 km; ascertainment bias and uneven population density prevent locating a source. The actual geographic distribution remains open.

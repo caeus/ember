@@ -35,5 +35,6 @@ cycle:
 
 - User explicitly requested spine commitment of the original draft with substantial feedback pending.
 - The paragraph-level stylistic revision is complete. Further feedback remains pending.
+- Author-side: Clement's developing bond is rendered inconspicuously as his own shadow. He does not recognize it as an entity. Its presence is suggested by ordinary scenery, a minor discrepancy, and comfort he cannot account for; the small presence he helps is a separate encounter.
 - The underlying cause of Clement's sensitivity is sealed. Lucid dreaming retains awareness rather than causing access.
 - The map describes collected reports, not the actual distribution of the cohort.

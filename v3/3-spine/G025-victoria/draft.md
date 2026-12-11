@@ -636,7 +636,7 @@ The guy beside the railing had gone. Clement tried imagining himself floating. H
 
 "Okay." Perhaps he needed something less ambitious.
 
-There was a broad, ugly stretch of concrete in front of him. He decided there was going to be a tree in the middle of it. He looked away, convinced himself as thoroughly as he could that the tree was already there, and looked back. Concrete.
+There was a broad, ugly stretch of concrete in front of him, with nothing on it but his own shadow. He decided there was going to be a tree in the middle of it. He looked away, convinced himself as thoroughly as he could that the tree was already there, and looked back. Concrete.
 
 Beyond it, something was happening. There were several people gathered around a woman sitting on the ground. Clement could see the back of her head between them. She appeared to be holding something in her lap. He walked over.
 
@@ -766,7 +766,7 @@ He tried to imagine Victoria. He pictured her sitting across from him at McDonal
 
 Someone drew near. He felt an immediate, ridiculous surge of happiness. "Victoria?"
 
-The figure continued past him. He stood there for a while. Then he tried to find the busy place again. He couldn't.
+The figure continued past him. He found a step to sit on, where his shadow fell across the floor beside him. He felt a little better after sitting there for a while, although nothing particularly interesting happened. Eventually he got up and tried to find the busy place again. He couldn't.
 
 ***
 
@@ -1160,7 +1160,7 @@ He had begun encountering things he couldn't adequately remember. Sometimes he c
 
 He began making distinctions in his notes.
 
-Things he'd seen. Things he'd thought. Things he'd felt. The third category was considerably longer than the first.
+Things he'd seen. Things he'd thought. Things he'd felt. The third category was considerably longer than the first. Occasionally he'd been perfectly content for what seemed like a long time and couldn't remember having done anything at all.
 
 One night, he found himself helping somebody. He couldn't remember how it had started. He was conscious of having agreed to something. There was a small, rather irritating presence beside him that kept drawing his attention towards other people. Occasionally, it would become very interested in somebody, and Clement would stop and wait. He was reminded of going shopping with his mother.
 
@@ -1196,7 +1196,7 @@ Eventually, Clement stopped. "Fuck." He was doing exactly what Miriam did to him
 
 He watched the man disappear among the others. He'd wanted so badly for him to answer that he'd barely paid attention to the little he'd managed to understand before he'd started asking about Gabriel.
 
-He tried to recall it: the waiting, the woman, the rather touching certainty that whoever the man was waiting for would eventually come.
+He sat down and tried to recall it: the waiting, the woman, the rather touching certainty that whoever the man was waiting for would eventually come. He rested his chin on his knees. His shadow fell beside him as though he were sitting upright, but he was looking past it at the people coming and going.
 
 Clement found himself thinking about Miriam sitting beside her son's bed. Somebody ought to have been waiting for that man too.
 
@@ -1498,7 +1498,7 @@ He put his phone down. A moment later, he picked it up again.
 
 He turned off the light. For several minutes, he lay thinking about Victoria. He still liked to imagine meeting her again. Sometimes they'd go for coffee. Sometimes she'd come over to his apartment and he'd show her the project they'd discussed at McDonald's. He thought she'd probably enjoy hearing about the dreams. He'd tell her about the name, too.
 
-Eventually, his thoughts drifted towards the people he'd encountered the previous night. He wondered whether their disagreement had been resolved. Whether any of them would recognize him if he returned. He wondered what they'd been doing throughout the day, while he'd been attending lectures and eating lunch and sitting at his computer. He found it surprisingly difficult to imagine them having ceased to exist.
+Eventually, his thoughts drifted towards the people he'd encountered the previous night. He wondered whether their disagreement had been resolved. Whether any of them would recognize him if he returned. He wondered what they'd been doing throughout the day, while he'd been attending lectures and eating lunch and sitting at his computer. He found it surprisingly difficult to imagine them having ceased to exist. Even the stretches of time he'd spent doing very little seemed worth returning to.
 
 He turned onto his side. There was still so much he wanted to see.
 
