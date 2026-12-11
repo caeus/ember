@@ -28,7 +28,7 @@ The active continuity is **v3**. Use the source-of-truth files below; the root [
 - 12 active pool genomes (G001–G003, G005, G011–G018); no verdicts or promotions recorded for the active pool.
 - 5 paused Hugo genomes (G004, G006–G009); all still at pool status.
 - 8 event candidates (E001–E008), none canonically accepted.
-- 7 committed spine scenes in [3-spine/](v3/3-spine/); no `1-kept/` or `2-developed/` scenes yet.
+- 8 committed spine scenes in [3-spine/](v3/3-spine/); no `1-kept/` or `2-developed/` scenes yet.
 
 **Next pass:** score and develop the existing pool material; the committed drafts have no fixed chapter positions yet. The [continuity and assimilation queue](v3/ledger.md#continuity-and-assimilation-queue) distinguishes unresolved debts from the recently resolved G001 and G003/G010 collisions. The queue is editorial analysis, **not** a verdict.
 

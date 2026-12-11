@@ -186,3 +186,9 @@ Clement's field of study is now established as marketing (superseding the open p
 | id | title | pov | when | verdict | notes |
 |---|---|---|---|---|---|
 | G024 | [The Consolation Prize](3-spine/G024-the-consolation-prize/draft.md) | Victoria | chronology and chapter placement open | spine (user request) | approved for placement; feedback pending; Victoria exposes Gyron's contradictory advice on provision and desire without resolving her own shame |
+
+## Out-of-band spine commitment — G025
+
+| id | title | pov | when | verdict | notes |
+|---|---|---|---|---|---|
+| G025 | [Victoria](3-spine/G025-victoria/draft.md) | Clement | after G022 and G024, during the original sleep; exact chapter placement open | spine (user request) | original multi-scene draft committed explicitly for feedback; Miriam relationship, Victoria's name and viral clip, first conscious Field explorations; paragraph revision pending |
