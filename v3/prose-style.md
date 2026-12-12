@@ -18,6 +18,14 @@ The prose should feel muscular yet lyrical, intimate yet monumental, emotionally
 
 Avoid purple prose, excessive metaphors, melodrama, manufactured profundity, repetitive sentence fragments, and generic cinematic descriptions. Let powerful moments earn their intensity rather than forcing every paragraph to sound profound.
 
+## Physical and sexual actions (mandatory)
+
+Describe physical actions through concrete, natural gestures and movements. Make what happens clear without unnecessarily naming the anatomy involved. Avoid vague euphemisms, coy innuendo, clinical inventories of body parts, and pornographic or gratuitously sensual embellishment.
+
+Apply the same matter-of-fact narrative register to sexual actions as to other physical actions. Give the reader enough information to understand what happened, without dwelling on sexual mechanics. Let the characters' intentions, uncertainty, vulnerability, perceptions and reactions carry the emotional weight. Preserve the established point of view; do not state another character's unobservable feelings as fact.
+
+During revision, inspect the entire scene for artificial shifts in register, evasive descriptions and unnecessary physical detail. Revise the surrounding staging and emotional progression as needed, without changing the events themselves.
+
 ## Paragraph discipline (mandatory)
 
 A paragraph is a unit of thought, action, perception or emotional development, not a unit of sentence length. Group closely related narrative sentences into coherent paragraphs that let a moment accumulate and develop. Start a new paragraph when the focus, action, emotional direction or temporal beat genuinely shifts.
