@@ -10,31 +10,28 @@ cycle:
   shape: mixed
   scene:
     goal: "Appease Miriam without taking on responsibility for the sleepers."
-    conflict: "Miriam persists; Clement's own experiments yield experiences he cannot dismiss or control."
-    disaster: "Yes, but: he gains conscious access to an experience he cannot adequately explain or use to locate Gabriel."
+    conflict: "Miriam persists; Clement's search for Victoria competes with the work and his attempts at lucid dreaming."
+    disaster: "Yes, but: he achieves lucidity without being able to control or adequately explain what he encounters."
   sequel:
-    reaction: "Fascination, unease, growing attachment to Miriam, and pleasure in his apparent aptitude."
+    reaction: "Excitement and unease at the convincing independence of the experience."
     dilemma: null
-    decision: "Admit his initial dishonesty and continue exploring for his own reasons."
-  note: "Chapter-scale scaffold for the user-requested multi-scene draft, not a new pool genome."
+    decision: null
+  note: "Chapter-scale scaffold for the first part of the user-requested split of G025."
 ---
 
-**Logline.** Clement's reluctant involvement with Miriam, recognition of Victoria and attempts at lucid dreaming lead him into an experience that overturns his indifference.
+**Logline.** Clement's reluctant involvement with Miriam, recognition of Victoria and attempts at lucid dreaming lead him into his first consciously retained Field experience.
 
 **Beats**
 
 1. Clement helps Miriam organize case reports and build a queryable collection; spatial inference remains weak.
 2. Victoria's confrontation with Gyron circulates among his friends. Clement recognizes her and learns that the name he invented is correct, interpreting this as a romantic coincidence. He tells his friends it is her and uses the name to support his story without revealing that he guessed it. Their reaction makes him regret the disclosure. The viral clip gives his existing hunt new impetus: he contacts witnesses and uploaders, returns to the park and McDonald's, and sacrifices time he intended to spend studying. He still has no way to reach her.
 3. He proposes lucid dreaming, procrastinates, then studies and attempts induction under Miriam's pressure.
-4. Across several nights, he retains lucidity but cannot reliably control his surroundings or the entities he encounters.
-5. His conversations with Miriam become personal, including his encounter with Victoria and her relationship with Gabriel's father.
-6. Clement comes to suspect the sleepers are present, without identifying any. He admits his original dishonesty to Miriam and continues exploring out of curiosity.
-7. Miriam remains unable to achieve lucidity. Clement feels both sympathy and satisfaction at his apparent advantage.
+4. He becomes lucid for the first time, fails to control the environment, and encounters apparently independent inhabitants. After waking, he records the experience in his notebook.
 
 **Notes**
 
-- User explicitly requested spine commitment of the original draft with substantial feedback pending.
+- User explicitly requested spine commitment of the original draft with substantial feedback pending; the user subsequently requested a structural split. The continuation is G026.
 - The paragraph-level stylistic revision is complete. Further feedback remains pending.
-- Author-side: Clement's developing bond is rendered inconspicuously as his own shadow. He does not recognize it as an entity. Its presence is suggested by ordinary scenery, a minor discrepancy, and comfort he cannot account for; the small presence he helps is a separate encounter.
+- Author-side: Clement's developing bond first appears inconspicuously as his own shadow, passing for ordinary scenery.
 - The underlying cause of Clement's sensitivity is sealed. Lucid dreaming retains awareness rather than causing access.
 - The map describes collected reports, not the actual distribution of the cohort.

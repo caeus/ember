@@ -22,7 +22,7 @@ generated; it is not a score or a commitment.
 | B6 | An animal does something undeniable and uninterpretable, witnessed by someone with no framework | adjacent |
 | B7 | A woken sleeper has a bad day and cannot tell whether it means anything | sleeper, post-waking |
 | B8 | Clement tells people about the alley and is not believed (realized in G021) | Clement |
-| B18 | The hunt: Clement goes back, repeatedly, and builds a method out of it (seeded in G021, developed in G025; ongoing) | Clement |
+| B18 | The hunt: Clement goes back, repeatedly, and builds a method out of it (seeded in G021, developed in G025 and G026; ongoing) | Clement |
 | B19 | Clement finds her, and she does not remember him | Clement |
 | B20 | What the hunt costs him — the circle he loses, or keeps, for her sake | Clement |
 | B9 | Someone coins "brain to brain interference" in a sceptical brush-off that outlives them (reveal row 6) | institutional |
@@ -191,4 +191,10 @@ Clement's field of study is now established as marketing (superseding the open p
 
 | id | title | pov | when | verdict | notes |
 |---|---|---|---|---|---|
-| G025 | [Victoria](3-spine/G025-victoria/draft.md) | Clement | after G022 and G024, during the original sleep; exact chapter placement open | spine (user request) | original multi-scene draft committed explicitly for feedback; Miriam relationship, Victoria's name and viral clip, first conscious Field explorations; paragraph revision completed; friends learn her identity, not the name guess; active hunt continues without finding her; further feedback pending |
+| G025 | [Victoria](3-spine/G025-victoria/draft.md) | Clement | after G022 and G024, during the original sleep; exact chapter placement open | spine (user request) | Miriam investigation, Victoria's name and viral clip, active hunt, first lucid dream and waking notes; friends learn her identity, not the name guess; further feedback pending; continued in G026 |
+
+## Out-of-band spine split — G026
+
+| id | title | pov | when | verdict | notes |
+|---|---|---|---|---|---|
+| G026 | [Gabriel](3-spine/G026-gabriel/draft.md) | Clement | after G025; during the original sleep; exact chapter placement open | spine (user-requested split) | existing G025 continuation, starting with Miriam's response to his first lucid dream; further explorations, ongoing hunt for Victoria, meeting Gabriel, and Clement's confession; no prose changes; further feedback pending |
