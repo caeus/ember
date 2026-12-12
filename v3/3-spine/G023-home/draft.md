@@ -26,66 +26,68 @@ At the next crossing, she stopped to examine the buildings on either side. Fig s
 
 *There were many when I left. I don't know how many there are now.*
 
+"Did you all live together?"
+
+*Mostly. There was always someone to be with.*
+
+"Sounds lovely. Do you miss them?"
+
+*Very much.*
+
 He was watching the people emerging from a narrow pedestrian street, his attention shifting from one to another. Imogen hadn't seen him sit so still for this long.
 
 "Are you lost, sweetheart?"
 
-*Yes. But I've found some who remember home. There should be more here.*
+*Yes. But some of the people here might know how to get home.*
 
-She felt a little guilty. It hadn't occurred to her that somebody might be desperately looking for him. She followed him into the pedestrian street, where he approached an elderly woman sitting outside a shop. He waited beside her without attempting to attract her attention. Several people passed before the woman acknowledged him, and when she finally did, her expression softened considerably.
+She felt a little guilty. It hadn't occurred to her that somebody might be desperately looking for him. She followed him into the pedestrian street, where he approached an elderly woman sitting outside a shop. The woman greeted him with considerable affection, taking his face between her hands. Fig seemed delighted to see her.
 
-Imogen crouched beside them, trying to follow their exchange. There was an unmistakable affection in it, although she couldn't establish who or what it concerned. She reached out to stroke Fig and immediately felt embarrassed, as though she'd interrupted someone in the middle of saying grace.
+Imogen crouched beside them, smiling politely as she tried to follow their conversation. The woman turned towards her several times, and on each occasion Imogen felt obliged to nod or make some appreciative little noise.
 
-*She remembers us,* Fig explained afterwards. *But she remembers us differently.*
+*She used to live with us,* Fig told her afterwards.
 
-"What do you mean?"
+"Oh! Is she going back?"
 
-*She was welcome before I was. She knows some who wouldn't know me.*
+*She has friends here now.*
 
-He seemed pleased about this, so Imogen took it as good news. She took his hand, and together they made their way through the increasingly crowded street.
+The woman gave Fig something to eat before they left. He offered Imogen half, and she accepted it, although she'd scarcely recovered her appetite since lunch. It was sweet and rather sticky, with a consistency that reminded her of dried apricots. Fig finished his portion long before she did.
 
-Further along, they came upon a gathering beneath a covered walkway. Fig recognised someone among them and hurried forward, only to stop short when a tall woman turned towards him. Imogen watched him attempt to explain something. The woman remained stern, and by the time Fig returned, he was visibly embarrassed.
+Further along, they came upon a small crowd gathered beneath a covered walkway. Fig caught sight of someone and hurried forward, pulling Imogen by the hand. A tall woman stepped in front of him and said something which made him retreat almost immediately.
 
 "What's wrong?"
 
-*I should have greeted her first.*
+*He was talking to someone else.*
 
-"Well, go and apologise."
+"Well, we can wait."
 
-*I did. She said I was young.*
+She found them somewhere to sit. Fig swung his legs impatiently, watching the people come and go, and she amused herself by trying to guess which of them he was waiting for. Eventually, an enormous, elderly hare emerged from the crowd. It wore several layers of finely embroidered fabric, which Imogen thought rather beautiful.
 
-Imogen suppressed a laugh. Fig explained that the woman was responsible for those who had been welcomed there, although not for those who had welcomed them. She tried to make sense of the distinction, but Fig seemed genuinely unable to understand what she found confusing.
+Fig hurried over and brought him back to where she was sitting.
 
-A creature resembling an enormous, elderly hare eventually came to receive them. It wore several layers of finely embroidered fabric, which Imogen thought rather beautiful. Fig introduced himself and gestured towards her. She smiled and offered her hand.
+"Hello. I'm Imogen."
 
-"I'm Imogen."
+The hare acknowledged her kindly and sat beside them. Fig began explaining something, and Imogen made a brief effort to listen before resigning herself to watching the people across the street. A little boy was trying to persuade his mother to buy him something from a shop window. Judging by the increasingly elaborate nature of his gestures, he was making a compelling case.
 
-The creature looked at Fig.
+*He hasn't been home for a long time either,* Fig told her.
 
-*She gave me her name earlier.*
+"Does he know how to get there?"
 
-Whatever followed appeared to settle something between them. The creature made room beside itself and invited her to sit. Imogen thanked it, hoping she hadn't misunderstood the invitation.
+*He knows someone who might.*
 
-There was some disagreement about whom they ought to approach next. Imogen followed the discussion with the same mounting frustration she'd experienced at the office. Every so often she felt on the verge of understanding something, only for it to slip away. She leaned towards Fig.
+They accompanied the old hare to a nearby square, where several buses were waiting. Imogen had never seen buses quite like these, but she was relieved at the prospect of sitting down for a while. The hare introduced them to a woman who was apparently travelling in the same direction.
 
-"What's the problem?"
+Fig opened his hand to reveal three little green stones, like the glass pebbles people put in the bottom of vases. The woman took two and gently closed his fingers over the third.
 
-*He remembers home, but he doesn't remember us. He doesn't want to welcome someone he might have refused before.*
+"Do we have enough?" Imogen asked as they followed her.
 
-"Can't you explain?"
+*For this part.*
 
-*It wouldn't be right for me to.*
+"Well, I've got some money if we need it."
 
-She wasn't sure why, but Fig looked so uncomfortable at the suggestion that she didn't pursue it. Instead, she straightened his collar and waited with him until the matter was resolved. Eventually, a woman agreed to accompany them. Fig opened his hand to reveal three little green stones, like the glass pebbles people put in the bottom of vases. The woman took two and gently closed his fingers over the third.
+Fig squeezed her hand.
 
-"Do we have enough?" Imogen asked.
+*I'm glad you came with me.*
 
-*Two grains to take us to the next guide. I don't know what he'll ask.*
-
-"Are we nearly home, then?"
-
-*I think so.*
-
-She squeezed his hand. She was tired of walking, and the prospect of spending the rest of the afternoon somewhere familiar was immensely appealing.
+She smiled and helped him aboard. They found two seats together by the window, and Fig leaned against her as she settled into her seat. She was tired of walking, and the prospect of spending the rest of the afternoon somewhere familiar was immensely appealing.
 
 She wondered if Sam would be waiting for her there.
