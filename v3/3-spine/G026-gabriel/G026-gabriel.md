@@ -23,8 +23,8 @@ cycle:
 
 **Beats**
 
-1. Clement tells Miriam about his first lucid dream; she asks whether he encountered any sleepers.
-2. Across several nights, he retains lucidity but cannot reliably control his surroundings or the entities he encounters.
+1. Clement tells Miriam about his first lucid dream and its starting point; she asks him to look for Gabriel.
+2. Across several nights, his Field experiences begin in the alley, though its details vary. He retains lucidity but cannot reliably control his surroundings, return to the alley at will, or control the entities he encounters. His thoughts increasingly turn to Victoria there.
 3. His conversations with Miriam become personal, including his encounter with Victoria and her relationship with Gabriel's father.
 4. Clement comes to suspect the sleepers are present, without identifying any. He visits Miriam, meets Gabriel, admits his original dishonesty and continues exploring out of curiosity.
 5. Miriam remains unable to achieve lucidity. Clement feels both sympathy and satisfaction at his apparent advantage. His search for Victoria continues.
@@ -33,4 +33,5 @@ cycle:
 
 - This is existing committed prose moved from G025 at the user's request; further feedback remains pending.
 - Author-side: Clement's developing bond is rendered inconspicuously as his own shadow. He does not recognize it as an entity. Its presence is suggested by ordinary scenery, a minor discrepancy, and comfort he cannot account for; the small presence he helps is a separate encounter.
+- The recurring alley and its vague emotional associations are private renderings; no stable Field location, route, or repeatable access procedure is established.
 - The underlying cause of Clement's sensitivity is sealed. Lucid dreaming retains awareness rather than causing access.

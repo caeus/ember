@@ -4,8 +4,8 @@ Derived from the second part of the original G025 draft, split at the user's req
 
 ## State changes
 
-- Clement reports his first lucid dream to Miriam and pursues further lucid experiences for his own reasons.
-- His search for Victoria continues alongside his interest in the Field; he still has no way to reach her.
+- Clement reports his first lucid dream to Miriam, agrees to look for Gabriel, and pursues further lucid experiences for his own reasons. They repeatedly begin in his rendering of the alley, which he cannot deliberately return to once he leaves.
+- His search for Victoria continues alongside his interest in the Field. He begins associating the recurring alley with her and attempts to imagine her, but still has no way to reach her.
 - Miriam and Clement develop a familiar, increasingly candid relationship. He visits her home and meets Gabriel.
 - Clement suspects that some encountered entities may be sleepers, but cannot identify Gabriel or any other person. Miriam has not achieved lucidity.
 
@@ -22,6 +22,6 @@ Clement's bond entity continues to appear within his autobiographical rendering 
 
 ## Boundaries
 
-- No shared sensory geography, identifiable sleeper, repeatable access test, or explanation of the Field is established.
+- No shared sensory geography, identifiable sleeper, repeatable access test, or explanation of the Field is established. The recurring alley is Clement's autobiographical rendering, not a common entry point or navigable landmark.
 - Victoria's priming effect and the link to Hugo remain sealed. The name coincidence is romanticized, not investigated.
 - Exact chapter placement and revisions remain pending. Further feedback remains pending; prior drafts are preserved in Git history.

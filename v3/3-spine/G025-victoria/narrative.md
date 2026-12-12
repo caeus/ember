@@ -7,7 +7,7 @@ Derived from the current draft, committed at the user's request with feedback pe
 - Clement agrees to be a point of contact through Miriam and assists her in organizing public and family reports.
 - He sees Victoria's confrontation with Gyron circulate, learns her name and privately romanticizes the coincidence. He identifies her to Alex and Martin and uses the matching name as evidence, without disclosing that he guessed it. Their reaction makes him regret telling them. He shares the coincidence with Miriam instead.
 - The viral clip gives Clement a new avenue for his existing search. He messages a witness and uploaders, revisits the park and McDonald's, and neglects work while pursuing possible leads. None gives him contact with Victoria.
-- His proposed lucid-dream investigation changes from an excuse to a first conscious experience, recorded in his notebook after waking.
+- His proposed lucid-dream investigation changes from an excuse to a first conscious experience, beginning in the alley where he met Victoria and recorded in his notebook after waking.
 
 ## Open tensions
 
@@ -17,7 +17,7 @@ Derived from the current draft, committed at the user's request with feedback pe
 
 ## Latent connection (author-facing)
 
-Clement's bond entity first appears within his autobiographical rendering as his own shadow, passing as ordinary scenery. No recognition, communication test, permanent visual form, or mechanism is established.
+Clement's bond entity first appears within his autobiographical rendering as his own shadow, passing as ordinary scenery. The alley is personally familiar and carries a pleasurable but unexplained association; it is not an objective location. No recognition, communication test, permanent visual form, or mechanism is established.
 
 ## Boundaries
 

@@ -26,12 +26,12 @@ cycle:
 1. Clement helps Miriam organize case reports and build a queryable collection; spatial inference remains weak.
 2. Victoria's confrontation with Gyron circulates among his friends. Clement recognizes her and learns that the name he invented is correct, interpreting this as a romantic coincidence. He tells his friends it is her and uses the name to support his story without revealing that he guessed it. Their reaction makes him regret the disclosure. The viral clip gives his existing hunt new impetus: he contacts witnesses and uploaders, returns to the park and McDonald's, and sacrifices time he intended to spend studying. He still has no way to reach her.
 3. He proposes lucid dreaming, procrastinates, then studies and attempts induction under Miriam's pressure.
-4. He becomes lucid for the first time, fails to control the environment, and encounters apparently independent inhabitants. After waking, he records the experience in his notebook.
+4. His first lucid experience begins in his rendering of the alley where he met Victoria. He recognizes a discrepancy, fails to control the environment, and encounters apparently independent inhabitants after leaving it. After waking, he records the experience in his notebook.
 
 **Notes**
 
 - User explicitly requested spine commitment of the original draft with substantial feedback pending; the user subsequently requested a structural split. The continuation is G026.
 - The paragraph-level stylistic revision is complete. Further feedback remains pending.
-- Author-side: Clement's developing bond first appears inconspicuously as his own shadow, passing for ordinary scenery.
+- Author-side: Clement's developing bond first appears inconspicuously as his own shadow, passing for ordinary scenery. The alley is Clement's autobiographical rendering, not objective Field geography; the feeling associated with it remains unexplained.
 - The underlying cause of Clement's sensitivity is sealed. Lucid dreaming retains awareness rather than causing access.
 - The map describes collected reports, not the actual distribution of the cohort.

@@ -12,6 +12,18 @@
 
 "No."
 
+"Where were you?"
+
+"Near that McDonald's, actually."
+
+"Which McDonald's?"
+
+"The one where I met Victoria."
+
+"Oh, God." She laughed. "Of course you were."
+
+"Yeah, I know. But then I was somewhere else."
+
 "Did they speak to you?"
 
 "Sort of."
@@ -40,11 +52,17 @@ She looked exasperated. "Did you at least ask his name?"
 
 "What? I was having a lucid dream, not conducting a fucking census."
 
-She burst out laughing. He laughed too. Then she began asking about the breathing test.
+She burst out laughing. He laughed too. Then she began asking about the breathing test. Before they hung up, she asked him to try to find Gabriel if he managed it again.
+
+"How?"
+
+"I don't know. You've seen his photograph."
+
+"Yeah." He glanced at his notebook. "I'll try."
 
 ***
 
-Two nights later, Clement became lucid in the middle of an argument. He'd been explaining something to a group of people and was becoming increasingly irritated with their inability to understand him. The moment he realized that he was dreaming, he stopped.
+Two nights later, he was back in the alley, arguing with a group of people near the entrance. He'd been explaining something to them and was becoming increasingly irritated with their inability to understand him. He glanced down the alley, briefly distracted by the thought that somebody had just left. Then he remembered where he'd last been when he had a lucid dream.
 
 He pinched his nose. Perfect. "Right." He rubbed his hands together.
 
@@ -58,7 +76,7 @@ He tried a different approach. Perhaps dream control depended on expectation rat
 
 For a moment, he thought it had worked. Then the person did something which was so unlike Alex that the resemblance disappeared entirely. Clement couldn't have explained what that something was. There hadn't been a gesture, exactly. It was more that an expectation he had about the person had been abruptly disappointed.
 
-"Interesting." He walked away.
+"Interesting." He remembered promising Miriam he'd look for Gabriel. He thought about asking the four people, but he wasn't particularly confident they'd understand the question. He left the alley, hoping to find somebody more approachable.
 
 He found himself moving through what resembled a crowded indoor market, although the resemblance grew weaker whenever he examined a particular part of it. Nobody appeared to be buying anything. There were places people returned to, others they avoided, and some in which they seemed to be waiting for something to become available. One particularly busy area made Clement think of the library at the university during exams. He felt vaguely embarrassed to be wandering around without anything to do.
 
@@ -78,7 +96,7 @@ A little further on, he found himself laughing. There was an immense appeal to s
 
 Then the attention of whatever he'd approached shifted elsewhere, and he was left standing there, grinning foolishly. He began to feel rather lonely. That surprised him. There were people everywhere.
 
-He tried to imagine Victoria. He pictured her sitting across from him at McDonald's, her elbows on the table, asking about his project. He could remember the conversation reasonably well. He concentrated on the warmth of her attention, the way she'd looked at him while he spoke.
+He thought of the alley. He'd been back there twice now, and the only person he'd actually wanted to see there hadn't appeared. Perhaps he'd have more luck imagining somebody he was genuinely excited to see than he had with Alex. He pictured Victoria sitting across from him at McDonald's, her elbows on the table, asking about his project. He concentrated on the warmth of her attention, the way she'd looked at him while he spoke.
 
 Someone drew near. He felt an immediate, ridiculous surge of happiness. "Victoria?"
 
@@ -226,7 +244,7 @@ She shook her head, smiling. "Did she say anything afterwards?"
 
 "For what?"
 
-"I don't know!"
+"I don't know!" He'd gone over it so often that he'd occasionally caught himself saying the words aloud in his apartment, attempting to get the inflection right. None of the variations made it any clearer.
 
 Miriam laughed again. He'd never managed to have a conversation about this without somebody laughing at him. He found that he didn't particularly mind when she did it.
 
@@ -326,11 +344,15 @@ She gave him the finger.
 
 ***
 
-When he finally managed it again, he was sitting in an auditorium. There was no performance taking place. Nevertheless, a great many of the people there seemed to be paying attention to something.
+When he finally managed it again, he was standing beneath the light in the alley. It felt as though he'd been left there by somebody who'd been very kind to him. There was almost a tune going through his head, the way there sometimes was before he could remember the song. He stood for a moment trying to place it.
 
-Clement spent a while looking in the direction they were looking. He couldn't see anything particularly interesting.
+Then he pinched his nose. "Yes!"
 
-He remembered the objective he'd written down before going to sleep. Find somebody who might be a sleeper.
+He was rather pleased with himself for remembering so quickly. He'd been making a point of looking down narrow streets on his way to the university and checking whether he was awake.
+
+He remembered the objective he'd written down before going to sleep. Find somebody who might be a sleeper. He left the alley without waiting to see if Victoria would turn up.
+
+A little later he was sitting in what resembled an auditorium. He couldn't remember sitting down. There was no performance taking place, but a great many of the people there seemed to be paying attention to something. Clement spent a while looking in the direction they were looking. He couldn't see anything particularly interesting.
 
 He turned to the person beside him. "Excuse me." Nothing. "Do you know where we are?"
 
@@ -478,9 +500,9 @@ He began making distinctions in his notes.
 
 Things he'd seen. Things he'd thought. Things he'd felt. The third category was considerably longer than the first. Occasionally he'd been perfectly content for what seemed like a long time and couldn't remember having done anything at all.
 
-One night, he found himself helping somebody. He couldn't remember how it had started. He was conscious of having agreed to something. There was a small, rather irritating presence beside him that kept drawing his attention towards other people. Occasionally, it would become very interested in somebody, and Clement would stop and wait. He was reminded of going shopping with his mother.
+One night, he was in the alley again. The light above the entrance seemed to be coming from the wrong side, but he was too busy helping somebody to look up at it. He couldn't remember how it had started. There was a small, rather irritating presence beside him that kept drawing his attention towards other people passing the entrance. Occasionally, it would become very interested in somebody, and Clement would stop and wait. He was reminded of going shopping with his mother.
 
-At some point, it occurred to him that he could check whether he was dreaming. He pinched his nose. "Brilliant." He resumed what he'd been doing. The presence beside him seemed pleased.
+They'd gone some distance when it occurred to him that he could check whether he was dreaming. He pinched his nose. "Brilliant." He resumed what he'd been doing. The presence beside him seemed pleased.
 
 There was somebody it particularly wanted to approach. Clement could feel its impatience, and for some reason he found that impatience quite funny. He tried to encourage it. Go on, then. It drew closer to the other person.
 
@@ -512,7 +534,7 @@ Eventually, Clement stopped. "Fuck." He was doing exactly what Miriam did to him
 
 He watched the man disappear among the others. He'd wanted so badly for him to answer that he'd barely paid attention to the little he'd managed to understand before he'd started asking about Gabriel.
 
-He sat down and tried to recall it: the waiting, the woman, the rather touching certainty that whoever the man was waiting for would eventually come. He rested his chin on his knees. His shadow fell beside him as though he were sitting upright, but he was looking past it at the people coming and going.
+He sat down and tried to recall it: the waiting, the woman, the rather touching certainty that whoever the man was waiting for would eventually come. He rested his chin on his knees. His shadow fell beside him as though he were sitting upright, but he was looking past it at the people coming and going. He wondered whether Victoria had ever gone back to McDonald's hoping to find him. It hadn't really occurred to him that somebody he was looking for might be looking for him too.
 
 Clement found himself thinking about Miriam sitting beside her son's bed. Somebody ought to have been waiting for that man too.
 
@@ -621,6 +643,14 @@ She waited.
 "I don't know. Maybe."
 
 He rubbed his forehead. "But I've been trying to make things happen. Things you're supposed to be able to do. I can't make anything happen."
+
+"Do you still start at McDonald's?"
+
+"In the alley, yeah. Usually."
+
+"Have you tried going somewhere else?"
+
+"Of course. I can leave. I just never know where I'll end up, and I've never managed to get back there by trying to."
 
 "Nothing?"
 
@@ -742,7 +772,7 @@ The following morning, he received a message from Miriam.
 
 **Nothing again. I did everything you said.**
 
-He'd had another lucid dream. He'd spent most of it attempting to follow something that he found enormously interesting. It appeared to have been engaged in a lengthy disagreement with several others, although Clement's assessment of who was being unreasonable changed every time he approached a different participant. He'd woken up in the middle of trying to take somebody's side.
+He'd had another lucid dream. For once, he'd recognized the alley before he'd had time to wonder what he was doing there. He'd tried staying put for a while. It hadn't been particularly interesting, so he'd left and spent most of the dream attempting to follow something that he found enormously interesting. It appeared to have been engaged in a lengthy disagreement with several others, although Clement's assessment of who was being unreasonable changed every time he approached a different participant. He'd woken up in the middle of trying to take somebody's side.
 
 He began composing a response to Miriam.
 
@@ -770,9 +800,9 @@ He opened his notebook. There were pages of descriptions now. Some had seemed fa
 
 He began adding little comments to the older entries. Things he'd reconsidered. Questions he'd like to ask, if he could find a way of asking them. Occasionally, something he'd experienced on a subsequent night made an older encounter seem less incomprehensible, although it was difficult to establish whether he was learning anything or simply getting better at inventing explanations.
 
-He wanted to find the man who'd been waiting. He wanted to know what had happened to the little thing he'd abandoned after it had been rejected. He wanted to spend longer among those gathered around the woman on the ground. He'd hardly looked at them properly.
+He wanted to find the man who'd been waiting. He wanted to know what had happened to the little thing he'd abandoned after it had been rejected. He wanted to spend longer among those gathered around the woman on the ground. He'd hardly looked at them properly. Starting in the same alley hadn't helped him find any of them again.
 
-And he wanted to find Gabriel. He wasn't quite sure how that had happened.
+And he wanted to find Gabriel. He wasn't quite sure when that had stopped being something he'd agreed to do for Miriam.
 
 ***
 
@@ -814,7 +844,7 @@ He put his phone down. A moment later, he picked it up again.
 
 **Clement:** I'll tell you about it tomorrow.
 
-He turned off the light. For several minutes, he lay thinking about Victoria. He still liked to imagine meeting her again. Sometimes they'd go for coffee. Sometimes she'd come over to his apartment and he'd show her the project they'd discussed at McDonald's. He thought she'd probably enjoy hearing about the dreams. He'd tell her about the name, too.
+He turned off the light. For several minutes, he lay thinking about Victoria. He still liked to imagine meeting her again. Sometimes they'd go for coffee. Sometimes she'd come over to his apartment and he'd show her the project they'd discussed at McDonald's. He thought she'd probably enjoy hearing about the dreams. He'd tell her about the name, too. He was almost certain he'd be back in the alley tonight. He tried to remember that feeling he'd had on the last few occasions, the little fragment of something that had seemed so familiar at the time. He couldn't. He'd ask Victoria what she'd thanked him for if he ever saw her again.
 
 Eventually, his thoughts drifted towards the people he'd encountered the previous night. He wondered whether their disagreement had been resolved. Whether any of them would recognize him if he returned. He wondered what they'd been doing throughout the day, while he'd been attending lectures and eating lunch and sitting at his computer. He found it surprisingly difficult to imagine them having ceased to exist. Even the stretches of time he'd spent doing very little seemed worth returning to.
 

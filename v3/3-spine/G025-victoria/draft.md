@@ -282,7 +282,11 @@ He got through about two pages before his attention began to wander. Every time 
 
 There was a reply to his message. The woman had only met Victoria at the event and hadn't thought to ask for her contact details. Clement thanked her, then wrote to the account that had posted the original video. He asked if they could forward a message from him if they happened to know Victoria.
 
-He was getting cold by the time he packed his things. On the way home, he stopped at McDonald's. He wasn't particularly hungry, but he bought something to eat and found a table facing the entrance. It was nearly eight when he finally got home and opened the reading he'd been supposed to finish.
+He was getting cold by the time he packed his things. On the way home, he stopped at McDonald's. He wasn't particularly hungry, but he bought something to eat and found a table facing the entrance.
+
+When he left, he walked the way she'd taken him. He recognized the alley from the light above the service entrance. Somebody had left a flattened cardboard box beside one of the bins. He slowed down, although there was nothing to suggest that Victoria had any more reason to be there than he'd had that evening. He couldn't remember whether she'd turned into it deliberately or simply noticed it as they'd passed.
+
+It was nearly eight when he finally got home and opened the reading he'd been supposed to finish.
 
 ***
 
@@ -626,15 +630,13 @@ He repeated the sentence several times. He pictured the dream about the universi
 
 ***
 
-He was waiting for Martin to join the server. Something had gone wrong with the lobby. Everybody appeared to have loaded into a different part of the map, and there were people in his team who weren't supposed to be there. He tried opening the menu. Nothing happened.
+He was in the alley behind McDonald's. He had the rather pleasant feeling that somebody was pleased with him, and for a few seconds he stood there smiling without remembering what he'd done. He turned towards the bins, expecting to find Victoria. There was nobody beside him. He could see his shadow on the wall beneath the light above the service entrance.
 
-There was a guy beside him attempting to get past a railing. He'd approached it several times, each time drawing back a little earlier than the last.
+He walked towards the street. A guy was standing at the end of the alley, trying to get past a railing. Clement watched him approach it several times, each time drawing back a little earlier than the last.
 
 "Mate, just go around."
 
-The guy didn't acknowledge him. Clement turned. There was no monitor. He was standing there.
-
-For a few seconds, he looked around with the rather stupid conviction that he'd encountered a problem with the game. Then he remembered sitting on the edge of his bed, drinking water. The alarm.
+The guy didn't acknowledge him. Clement had been to the alley on Sunday. There hadn't been a railing there. He looked back at the service entrance and wondered what he was doing here. He remembered sitting on the edge of his bed, drinking water. The alarm.
 
 He grabbed his nose and inhaled. Air filled his lungs.
 
@@ -652,9 +654,9 @@ The guy beside the railing had gone. Clement tried imagining himself floating. H
 
 "Okay." Perhaps he needed something less ambitious.
 
-There was a broad, ugly stretch of concrete in front of him, with nothing on it but his own shadow. He decided there was going to be a tree in the middle of it. He looked away, convinced himself as thoroughly as he could that the tree was already there, and looked back. Concrete.
+He looked towards the service entrance. There was room for a tree beside the bins, and he decided there was going to be one. He looked away, convinced himself as thoroughly as he could that it was already there, and looked back. No tree.
 
-Beyond it, something was happening. There were several people gathered around a woman sitting on the ground. Clement could see the back of her head between them. She appeared to be holding something in her lap. He walked over.
+He went out the other end of the alley. He'd expected the street where Victoria had hailed the taxi, but found himself crossing a broad stretch of concrete. Something was happening further along. There were several people gathered around a woman sitting on the ground. Clement could see the back of her head between them. She appeared to be holding something in her lap. He walked over.
 
 As he approached, he became unpleasantly aware that he'd interrupted something. The sensation was so immediate that he stopped before anybody turned towards him. There was something wrong with the woman. He couldn't see what it was.
 
@@ -692,7 +694,7 @@ He opened his notebook.
 
 *Couldn't fly or generate objects.*
 
-He hesitated over the next entry. There was something about the woman on the ground that bothered him. He could remember the awkwardness of having intruded more clearly than he could remember what any of the people had looked like. He wrote:
+He added *Started in the alley near McDonald's.* It seemed fairly obvious why he'd dreamed about that. He hesitated over the next entry. There was something about the woman on the ground that bothered him. He could remember the awkwardness of having intruded more clearly than he could remember what any of the people had looked like. He wrote:
 
 *Dream characters quite convincing.*
 

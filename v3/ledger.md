@@ -191,10 +191,10 @@ Clement's field of study is now established as marketing (superseding the open p
 
 | id | title | pov | when | verdict | notes |
 |---|---|---|---|---|---|
-| G025 | [Victoria](3-spine/G025-victoria/draft.md) | Clement | after G022 and G024, during the original sleep; exact chapter placement open | spine (user request) | Miriam investigation, Victoria's name and viral clip, active hunt, first lucid dream and waking notes; friends learn her identity, not the name guess; further feedback pending; continued in G026 |
+| G025 | [Victoria](3-spine/G025-victoria/draft.md) | Clement | after G022 and G024, during the original sleep; exact chapter placement open | spine (user request) | Miriam investigation, Victoria's name and viral clip, active hunt, first lucid dream beginning in the alley and waking notes; friends learn her identity, not the name guess; further feedback pending; continued in G026 |
 
 ## Out-of-band spine split — G026
 
 | id | title | pov | when | verdict | notes |
 |---|---|---|---|---|---|
-| G026 | [Gabriel](3-spine/G026-gabriel/draft.md) | Clement | after G025; during the original sleep; exact chapter placement open | spine (user-requested split) | existing G025 continuation, starting with Miriam's response to his first lucid dream; further explorations, ongoing hunt for Victoria, meeting Gabriel, and Clement's confession; no prose changes; further feedback pending |
+| G026 | [Gabriel](3-spine/G026-gabriel/draft.md) | Clement | after G025; during the original sleep; exact chapter placement open | spine (user-requested split) | existing G025 continuation, starting with Miriam's response to his first lucid dream; further explorations beginning in the alley, ongoing hunt for Victoria, meeting Gabriel, and Clement's confession; holistically revised after the split; further feedback pending |
