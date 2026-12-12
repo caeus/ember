@@ -126,23 +126,17 @@ She was walking in the opposite direction. He followed.
 
 She asked him about his friends, whether they all studied together and whether he'd ever met the ones he played with online. He found that answering questions was considerably easier than coming up with things to say. Whenever there was a silence, he frantically searched for something interesting to ask her. Before he could settle on anything, she'd usually started talking again.
 
-At one point their shoulders brushed, and he moved slightly to the side. A few steps later, she was walking just as close to him.
-
-He wondered if he should say something about her appearance. Something casual. He tried assembling a compliment that wouldn't sound like a compliment. Nothing satisfactory came to mind.
+At one point their shoulders brushed, and he moved slightly to the side. A few steps later, she was walking just as close to him. He wondered if he should say something about her appearance. Something casual. He tried assembling a compliment that wouldn't sound like a compliment. Nothing satisfactory came to mind.
 
 She turned into a narrow street between two buildings. He followed her. There was considerably less noise here. A light above a service entrance illuminated a pair of bins. She stopped. He stopped too.
 
 "What?"
 
-She stepped closer and touched him intimately.
+She stepped closer and reached between his legs. For a moment he simply stared at her. She looked up at him, searching his face as though she were afraid of what he might think of her. He nodded, managing a breathless yes.
 
-For a moment he simply stared at her. She looked up at him, searching his face. He nodded, managing a breathless yes.
+When she knelt, he glanced nervously toward the entrance to the alley. He could hardly believe what was happening. When she got to her feet again, she lifted her skirt. She wasn't wearing underwear. Had she gone out like that? She drew him toward her before he could give it much thought.
 
-When she knelt, he glanced nervously toward the entrance to the alley. He could hardly believe what was happening.
-
-A little later, she stood up and lifted her skirt. She wasn't wearing underwear. Had she gone out like that? She drew him toward her before he could give it much thought.
-
-Everything that followed seemed impossibly fast. He was painfully aware of his own inexperience, of where to put his hands, of whether he was supposed to say something. Each time he hesitated, she guided him. At some point he stopped worrying about what he looked like.
+They had sex, and it all seemed impossibly fast. He was painfully aware of his own inexperience, of where to put his hands, of whether he was supposed to say something. Each time he hesitated, she guided him. At some point he stopped worrying about what he looked like.
 
 ***
 
