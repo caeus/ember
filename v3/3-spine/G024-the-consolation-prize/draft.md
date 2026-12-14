@@ -134,183 +134,171 @@ She couldn't even remember taking her earrings off.
 
 "Sweetheart, go into the kitchen and make me a sandwich."
 
-Victoria turned.
+Victoria turned. There was a large white tent on the lawn, with a crowd gathered around it and two cameras inside a set of metal barriers. A woman was standing at a microphone, waiting for the laughter to subside.
 
-A large white tent had been erected on the lawn. There were cameras, metal crowd barriers and perhaps a hundred people gathered around a muscular man sitting behind a table.
+"No, seriously," she said. "My mother's an architect. Why shouldn't I be proud of that?"
+
+"Because the fucking profession exists because men built it. Who built civilisation? Who built the roads? The hospitals?"
+
+Victoria wandered closer. A red banner hung from the table beneath the tent.
 
 **BRING BACK SLUT SHAMING.**
 
 **PROVE ME WRONG.**
 
+Oh, lovely.
+
+The woman said something about women having children. The man assured her that he had enormous respect for mothers and wanted to see more women making their families a priority. Victoria raised her hand.
+
+"Behind the barrier, please," somebody told her.
+
+There was a queue. The man was called Gyron Maines, apparently. She looked him up while she waited and was still scrolling through his videos when somebody touched her elbow.
+
+"You're next."
+
+She put her phone away.
+
+"Hi. Sorry, that woman whose mother's an architect. Would you rather her mother had stayed home?"
+
+"Well, if she's got young children and a husband who can afford to provide, yeah."
+
+"But she's an architect. She's presumably rather good at it."
+
+"I'm sure there are plenty of women who can do it. The vast majority of the people who've made significant contributions to that field have been men."
+
+"Yes, but you've just told me you'd rather she didn't do it."
+
+"Once she has children."
+
+"Well, when the fuck were they all supposed to be inventing things?"
+
+"Who's saying they couldn't?"
+
+"You! You'd have been telling them to go home!"
+
+He laughed and explained that women could pursue their interests, but that men and women tended to have different priorities. Victoria was trying to establish what that had to do with the woman whose mother was an architect when he brought up marriage.
+
+"Look at what women are doing with all this freedom. They're spending the best years of their lives fucking around, and then they're complaining that nobody wants to marry them."
+
+She stopped smiling.
+
+"Nobody?"
+
+"Nobody they'd actually want. They can get a beta male to marry them."
+
+"What's a beta male?"
+
+"A guy who doesn't have the same options a high-value man has."
+
+"Okay. What if he's got loads of options and he doesn't mind?"
+
+"Why would he not mind?"
+
+"I don't know. Why would he?"
+
+Gyron gave her an incredulous look.
+
+"If he can get an equally attractive woman who hasn't slept with half the city, why would he pick the one who has?"
+
+"Maybe he likes her."
+
+A man beside the barrier laughed.
+
+"Sure. Or maybe he doesn't actually have those options."
+
+"But I just told you he does!"
+
+"You're inventing a guy."
+
+"Well, how would you know? If we met one, how would you know whether he had options?"
+
+"Look at the kind of women he's with."
+
+She stared at him for a second. "Oh. So if he goes out with her, that's how you know?"
+
+"Among other things, yes."
+
 "Oh, for fuck's sake."
 
-She went over.
+Gyron smiled.
 
-A woman at the microphone was asking the man whether he genuinely believed women were incapable of contributing to society outside the home.
+"No, seriously. I've slept with men who..." She became aware of the camera to her left. "...who I think you'd probably consider betas, and they're not unattractive men at all."
 
-"Who built civilisation?" he asked. "Who built the roads? The hospitals? Who developed practically every technology you use?"
+"What do they do?"
 
-Victoria raised her hand.
+"What?"
 
-The man was called Gyron Maines, apparently. She searched for him while she waited. Good God. Millions of followers.
+"For work."
 
-By the time she got to the microphone, he'd moved on to something else.
+She tried to remember what the man last night had said about his job. Something involving schools. She could remember his dog's name.
 
-"Sorry, can we go back to the civilisation thing?"
+"I don't know, actually."
 
-"Sure."
+"Right. Because you weren't considering them for marriage."
 
-"Who was raising the children while the men were building civilisation?"
+"No, some of them I genuinely liked. I could quite happily have kept seeing them."
 
-"The women."
+"That's different from raising a family with a man."
 
-"Right. And you approve of that arrangement?"
+"Of course it is."
 
-"Absolutely."
+"And when you have children, you're going to care a great deal more about how much he makes."
 
-"Then why are you giving men all the credit?"
+"How much do I make?"
 
-"I'm talking about innovation. The things that actually advanced society."
+"I don't know. What do you do?"
 
-"Well, presumably you'd have considerably fewer men doing those things if the women hadn't been looking after their fucking children."
+"I'm studying medicine."
 
-A woman laughed somewhere behind her.
+"Okay. So let's say you're earning good money. Would you rather be with a man who earns more than you or less?"
 
-Gyron smiled. "Nobody's saying motherhood isn't important."
+"Who is he?"
 
-"Then what are you saying?"
+"Same guy. In every conceivable respect. Fifty grand a year or five hundred."
 
-"That men and women excel at different things. Historically, men have demonstrated a considerably greater capacity for innovation."
+"Five hundred."
 
-"But women weren't allowed to do half those things!"
+"There you go."
 
-"Why do you think that was?"
+Victoria laughed. "Wait, what? Is that it?"
 
-"Oh, I don't know, Gyron. Why do you think it was?"
+"You'd pick the higher-earning man."
 
-He began explaining the differences between male and female psychology. Victoria listened for a while, trying to establish whether he was making a historical argument or a biological one.
+"Well, if you're offering me the same man and more money, yes, Gyron. Obviously. But introduce me to the man on fifty grand and I might really like him. How much more money would the other one have to make for me to stop liking him?"
 
-"Okay, but you can't use the consequences of oppression as its justification."
+"Nobody's suggesting you marry somebody you don't like."
 
-"What oppression? Look at women today. You're educated, you're independent, you've got all the freedom in the world. And what are you doing with it? Sleeping around and wondering why you can't find husbands."
+"Good! Because I haven't got the faintest idea what I'd do with half a million a year. I'd probably still be working."
 
-Victoria felt her smile stiffen.
+"Okay, but you understand that these men also get to choose, right? There are guys you're going to really like who aren't going to touch you because of your past."
 
-"Women who sleep around can't find husbands?"
+"Yeah. Duh. That's useful information for me, isn't it?"
 
-"They can find husbands. They're just not going to be the kind of husbands they actually want."
+"How so?"
 
-"Why not?"
+"Well, I wouldn't want to marry a man who thinks less of me for that. Why the fuck would I want to get past his screening process?"
 
-"Because high-value men have options. A guy who has options isn't going to commit to a promiscuous woman."
+"Because you might really want him. And by the time you find out, it's too late to do anything about it."
 
-"And if he does?"
+She opened her mouth. For a moment she could hear her brother laughing about Laura. She looked away from Gyron and found a woman at the barrier watching her quite intently.
 
-"Generally speaking, you're dealing with a beta male."
-
-She waited for him to elaborate.
-
-"Why?"
-
-"Because a man with options isn't going to do that."
-
-"No, I understand what you're saying. How do you know he doesn't have options?"
-
-"Because of the choice he's making."
-
-Victoria laughed.
-
-"Oh, come on! So he's a beta because he doesn't care, and you know alphas care because you've decided everybody who doesn't is a beta?"
-
-"You're ignoring how men actually operate."
-
-"No, I'm not. I've slept with men who..."
-
-She stopped.
-
-Gyron's eyebrows went up.
-
-Lovely. There were at least three cameras pointed at her.
-
-"...who I imagine you'd consider beta males. And they're very attractive men. They're funny, they're intelligent, they're charming."
-
-"Okay. How much money do they make?"
-
-"I don't know."
+"Well, then I'd be upset, wouldn't I?"
 
 "Exactly."
 
-"What do you mean, exactly? I found them attractive without knowing how much money they made!"
+"But there might be another guy who's more concerned about whether I want children, or whether we get along. Maybe he's got standards I don't meet for entirely different reasons. Maybe he doesn't give a shit how many men I've slept with."
 
-"Sure. For sex. I'm talking about selecting a husband."
+"And I'm telling you, the kind of man who has an abundance of options..."
 
-"So am I!"
+"Oh, for God's sake. We've just done this."
 
-"Wait until you actually want a family."
-
-"I do want a family."
-
-"Then you're going to care about a man's ability to provide."
-
-"Of course. But I'm going to have my own money."
-
-"And?"
-
-"And I don't particularly want a fucking yacht, Gyron. What am I supposed to do with all this money I apparently need my husband to have?"
-
-A few people laughed. Gyron didn't.
-
-"Okay, two men. Exactly the same. One makes fifty thousand a year, the other makes five hundred thousand. Which one are you choosing?"
-
-"The second one, probably."
-
-"Thank you."
-
-"But they don't fucking exist!"
-
-"That's not the point."
-
-"Well, it rather is! What if the other one's funnier? What if he's better in bed? What if I want three children and the rich one doesn't want any? You've made them identical so that money is literally the only thing I can choose between."
-
-"You're getting emotional."
-
-"Yes, because you're being irritating."
-
-He laughed. She wished she'd said something cleverer.
-
-"Look, you can have whatever preferences you want. But the men you want are also entitled to reject you based on your sexual history."
-
-"Yeah. Duh."
-
-Gyron looked at her.
-
-"If a man doesn't want me because of my sexual history, then clearly he's not the kind of man I want. Why the fuck would I want to circumvent that?"
-
-"Because you might actually like the guy."
-
-"Well, obviously. Until I find out he doesn't like me!"
-
-She laughed, although something about the prospect had made her distinctly uncomfortable.
-
-"And another man might care considerably more about other things. Or he might not care at all. He's not necessarily compromising his standards. He just doesn't have yours."
-
-"Because men who have options..."
-
-"Oh, for God's sake."
-
-"...are generally going to exercise those options in a way that..."
+He continued.
 
 "You know what? You're just gonna repeat the same shit like a fucking parrot. No offense to parrots, which are apparently smarter than you."
 
-Gyron continued speaking. Nothing came out of the speakers.
+Gyron's voice disappeared in the middle of a word. Victoria could still hear him speaking across the little stretch of grass between them, but the speakers had gone quiet. He tapped his microphone, looked towards the cameras and tried again.
 
-Victoria looked at him.
-
-He tapped his microphone, then turned towards the man beside the cameras. The man hurried over. Gyron was still talking.
-
-Somebody in the crowd started laughing.
-
-Victoria stepped away from the microphone.
+Somebody laughed. A man in a headset hurried past Victoria, and she moved out of his way.
 
 ***
 
@@ -322,7 +310,7 @@ A woman in a denim jacket caught up with her as she was leaving.
 
 "Can I post it?"
 
-She'd recorded the entire thing. Victoria caught a glimpse of herself on the woman's phone, standing with one hand on her hip. She hadn't realised quite how short her skirt looked from that angle.
+She'd recorded the entire thing. Victoria caught a glimpse of herself on the woman's phone, standing with one hand on her hip. She remembered the moment she'd looked directly at the camera and stopped speaking.
 
 "Yeah, of course."
 
