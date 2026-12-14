@@ -138,7 +138,7 @@ Victoria turned. A woman was standing at a microphone outside a large white tent
 
 "No, seriously," she said. "My mother's an architect. Why shouldn't I be proud of that?"
 
-"Because the fucking profession exists because men built it. Who built civilisation? Who built the roads? The hospitals?"
+"Who built civilisation? Who built the roads? The hospitals?"
 
 Victoria wandered closer. A red banner hung from the table beneath the tent.
 
@@ -146,19 +146,23 @@ Victoria wandered closer. A red banner hung from the table beneath the tent.
 
 **PROVE ME WRONG.**
 
-Oh, lovely.
+Gyron Maines, apparently. She'd never heard of him.
 
-The man assured the woman that he had enormous respect for mothers. Victoria joined the queue. She'd just looked up his name, Gyron Maines, when somebody touched her elbow and directed her towards the microphone.
+"Women weren't even allowed to study architecture for most of that time," the woman said.
 
-"Hi. Sorry, that woman whose mother's an architect. Would you rather her mother had stayed home?"
+"And yet men managed to build entire fucking cities while women were at home raising children. Why are we trying to change an arrangement that worked?"
 
-"Well, if she's got young children and a husband who can afford to provide, yeah."
+"The consequences of oppression aren't a justification for it, you fucking asshole."
 
-"But you were just complaining that it's all men who've made significant contributions to architecture."
+Several people turned towards Victoria. Gyron looked up.
 
-"That's historically been the case."
+"Who said that?"
 
-"Well, when the fuck were the women supposed to be doing it? You'd have been telling them to go home!"
+"I did."
+
+"Come up here. Come on."
+
+Oh, God. The woman at the microphone was looking at her now, smiling. She offered Victoria the microphone as she came through the gap in the barriers.
 
 "That was a hundred years ago. What's stopping you now?"
 
