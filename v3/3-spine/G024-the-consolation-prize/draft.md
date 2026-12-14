@@ -160,9 +160,15 @@ The man assured the woman that he had enormous respect for mothers. Victoria joi
 
 "Well, when the fuck were the women supposed to be doing it? You'd have been telling them to go home!"
 
-He began explaining what men and women prioritised differently. Somewhere along the way he arrived at marriage.
+"That was a hundred years ago. What's stopping you now?"
 
-"Look at what women are doing with all this freedom. They're spending the best years of their lives fucking around, and then they're complaining that nobody wants to marry them."
+"Well, considerably less than a hundred years ago."
+
+"Exactly."
+
+"No, it's getting better. It's not gone." She glanced at the banner. "And apparently some people are quite upset that it's getting better. You're literally asking for some of it back."
+
+"I'm asking for women to be held accountable. Look at what women are doing with all this freedom. They're spending the best years of their lives fucking around, and then they're complaining that nobody wants to marry them."
 
 She stopped smiling.
 
