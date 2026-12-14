@@ -138,43 +138,57 @@ Victoria turned. A woman was standing at a microphone outside a large white tent
 
 "No, seriously," she said. "My mother's an architect. Why shouldn't I be proud of that?"
 
-"Who built civilisation? Who built the roads? The hospitals?"
+"How many children does your mother have?"
 
-Victoria wandered closer. A red banner hung from the table beneath the tent.
+"Three."
+
+"And your father works?"
+
+"Yes."
+
+"Okay. Would it have been so terrible for her to stay home and raise you?"
+
+"She likes being an architect!"
+
+"Then why are you asking me?"
+
+"Oh, leave her alone," Victoria said.
+
+The man looked past the woman at the microphone. Victoria was rather surprised to discover that he'd heard her. A red banner hung from his table.
 
 **BRING BACK SLUT SHAMING.**
 
 **PROVE ME WRONG.**
 
-Gyron Maines, apparently. She'd never heard of him.
+"What's that?"
 
-"Women weren't even allowed to study architecture for most of that time," the woman said.
-
-"And yet men managed to build entire fucking cities while women were at home raising children. Why are we trying to change an arrangement that worked?"
-
-"The consequences of oppression aren't a justification for it, you fucking asshole."
-
-Several people turned towards Victoria. Gyron looked up.
-
-"Who said that?"
-
-"I did."
+"She likes her job."
 
 "Come up here. Come on."
 
-Oh, God. The woman at the microphone was looking at her now, smiling. She offered Victoria the microphone as she came through the gap in the barriers.
+A woman beside Victoria moved aside to let her through. The architect's daughter handed her the microphone and slipped out through the gap in the barriers. Victoria smiled at her as they passed.
 
-"That was a hundred years ago. What's stopping you now?"
+"So you think women should be pursuing careers instead of raising their children?"
 
-"Well, considerably less than a hundred years ago."
+"Instead of? She raised three children."
 
-"Exactly."
+"And if her husband could afford to support them, what was the necessity for her to work?"
 
-"No, it's getting better. It's not gone." She glanced at the banner. "And apparently some people are quite upset that it's getting better. You're literally asking for some of it back."
+"She wanted to. Why is that not a good enough reason?"
+
+"Because there are things that men are better at and things that women are better at. Look at who's made the major contributions to architecture throughout history. Who built civilisation? The roads, the hospitals? If women were equally suited to those things, where are their achievements?"
+
+"They weren't allowed to do them! The consequences of oppression aren't a justification for it, you fucking asshole."
+
+Her voice sounded rather loud coming out of the speakers. The man, Gyron Maines according to the banner, laughed.
+
+"What oppression? What's stopping you from becoming an architect today?"
+
+"Considerably less than a hundred years ago. It's getting better. That doesn't mean it's gone." She glanced at the banner. "And apparently some people are quite upset that it's getting better. You're literally asking for some of it back."
 
 "I'm asking for women to be held accountable. Look at what women are doing with all this freedom. They're spending the best years of their lives fucking around, and then they're complaining that nobody wants to marry them."
 
-She stopped smiling.
+Victoria shifted her grip on the microphone.
 
 "Nobody?"
 
@@ -288,7 +302,7 @@ A woman in a denim jacket caught up with her as she was leaving.
 
 "Can I post it?"
 
-She'd recorded the entire thing. Victoria caught a glimpse of herself on the woman's phone, standing with one hand on her hip. She remembered the moment she'd looked directly at the camera and stopped speaking.
+She'd recorded the entire thing. Victoria caught a glimpse of herself on the woman's phone, standing with one hand on her hip. She wondered whether the little pause after she'd said she'd slept with those men was as conspicuous on the recording as it had felt at the time.
 
 "Yeah, of course."
 
