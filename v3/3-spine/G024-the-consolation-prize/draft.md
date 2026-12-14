@@ -1,10 +1,142 @@
-Victoria had bought herself a coffee she didn't particularly want and was considering going home. There was nothing waiting for her there, either. She had exhausted her usual distractions, and the prospect of spending another afternoon watching other people have interesting lives on her phone was becoming intolerable.
+"He's not even funny."
 
-A burst of laughter carried across the lawn. A large white tent had been erected on the grass, surrounded by perhaps a hundred people. More were coming over from the path. Phones hovered above the crowd, their screens glinting in the daylight. A man's amplified voice rose above the chatter, followed by a woman's indignant shout and a fresh outbreak of laughter.
+"He's quite funny," Victoria said.
 
-Victoria wandered over and rose onto her toes to peer between two shoulders. Beneath the tent, a muscular man sat behind a black table, with a microphone, an enormous bottle of water and the comfortable posture of someone receiving visitors in his own home.
+"Thank you, Victoria."
 
-A red banner hung from the table.
+"Not when you're trying to be, Daniel."
+
+Sophie nearly choked on her drink.
+
+They'd spent most of the morning going through clinical cases, and Daniel had developed a rather unflattering impression of their supervisor which he'd been refining over lunch. Victoria made him do it again, this time with the little noise the man made whenever somebody suggested a particularly stupid diagnosis.
+
+"Stop," Sophie said. "I'm actually going to fucking do that tomorrow."
+
+Victoria reached across the table and stole one of Daniel's chips.
+
+"Get your own."
+
+"I don't want chips."
+
+"Clearly."
+
+Sophie was looking for somewhere to celebrate her birthday. She'd found a little place with live music, although she was having difficulty establishing whether the musicians were any good. Victoria listened to a recording through one of her earphones.
+
+"Oh, I like her."
+
+"Really?"
+
+"Listen to the bass."
+
+Daniel held out his hand for the earphone.
+
+They spent a little while listening to different recordings of the same woman. Victoria particularly liked one in which she'd forgotten the lyrics and somebody from the audience had supplied them.
+
+"We should go even if it's not your birthday."
+
+"Well, it is my birthday."
+
+"Convenient."
+
+Her phone vibrated.
+
+**Had a really lovely time last night x**
+
+She dismissed the notification.
+
+"Are you coming early tomorrow?" Daniel asked.
+
+"Of course."
+
+"Wonderful. You can explain the renal thing to me."
+
+She'd promised to look at it last night.
+
+"Send me what you're struggling with."
+
+He did. Victoria put her phone away.
+
+"By the way," Sophie said, "you look like shit."
+
+Victoria blew her a kiss.
+
+***
+
+She'd lasted four days.
+
+On Monday, she'd deleted two apps from her phone and gone to bed feeling rather pleased with herself. By Thursday evening, she'd been lying on her bed trying to read about renal insufficiency and getting increasingly frustrated with her inability to concentrate.
+
+She'd put her phone in the kitchen. Twenty minutes later, she'd gone to get it.
+
+What embarrassed her most was how quickly she'd become cheerful once she'd decided to go out. Suddenly she had energy. She'd put music on, spent forty minutes making herself pretty and practically skipped down the stairs when the taxi arrived.
+
+The man had been lovely. She'd had a wonderful time.
+
+And then, sometime before dawn, she'd found herself lying awake beside him, desperately wishing she were the sort of person who could spend an evening reading a fucking book.
+
+She'd nearly cried in the taxi home.
+
+Four days. For God's sake.
+
+***
+
+Her brothers were discussing dinner on Sunday. The eldest had received some rather good news at work and their mother had apparently decided that everybody was coming home to celebrate.
+
+Victoria called him.
+
+"Why didn't you tell me?"
+
+"I literally just did."
+
+"No, Mum told me."
+
+He laughed. She made him explain what had happened, interrupting whenever he used an acronym she didn't recognise. It sounded rather impressive once she'd established what everybody actually did.
+
+"I'm so proud of you, darling."
+
+"Thanks, little one."
+
+She smiled.
+
+Their other brother joined the call. He wanted to go somewhere expensive, preferably at his brother's expense. Victoria suggested a restaurant she'd been to recently.
+
+"Oh, God, no. Laura goes there."
+
+"Is she still seeing that guy?"
+
+"Which one?"
+
+Their eldest brother laughed.
+
+"Come on," Victoria said.
+
+"What? You should see the state of his department. Half the guys there have had a go."
+
+"Maybe she just likes engineers."
+
+"She can like whatever the fuck she wants. I'm not marrying her."
+
+"Well, I don't think she's asking you to."
+
+"Thank Christ for that."
+
+They settled on somewhere else. Her eldest brother offered to pick her up on Sunday and reminded her that she'd left a coat at his apartment.
+
+"Love you, little one."
+
+"Love you too."
+
+After they hung up, Victoria opened the message she'd received at lunch. The man had also sent a photograph of something she'd left beside his bed.
+
+She couldn't even remember taking her earrings off.
+
+***
+
+"Sweetheart, go into the kitchen and make me a sandwich."
+
+Victoria turned.
+
+A large white tent had been erected on the lawn. There were cameras, metal crowd barriers and perhaps a hundred people gathered around a muscular man sitting behind a table.
 
 **BRING BACK SLUT SHAMING.**
 
@@ -12,290 +144,222 @@ A red banner hung from the table.
 
 "Oh, for fuck's sake."
 
-Metal crowd barriers enclosed a patch of lawn in front of the tent. Two cameras stood on tripods inside, one trained on the man, the other on a microphone on a stand several feet in front of his table. A young man wearing a headset managed the queue at a gap in the barriers. Occasionally, someone shouted from the crowd, and the speaker would invite them forward with a gracious extension of his hand. His name was printed in smaller letters at the bottom of the banner. Gyron Maines. It meant nothing to her.
+She went over.
 
-She squeezed between two spectators. A woman in a denim jacket had her phone raised above her head, filming. Beside her, a girl with a canvas tote was arguing with a man over something Gyron had said before Victoria arrived.
+A woman at the microphone was asking the man whether he genuinely believed women were incapable of contributing to society outside the home.
 
-"Then why are you still here?" the man asked.
+"Who built civilisation?" he asked. "Who built the roads? The hospitals? Who developed practically every technology you use?"
 
-"Because he's still fucking talking."
+Victoria raised her hand.
 
-"So because she likes makeup, she's deceptive?" a girl at the microphone asked.
+The man was called Gyron Maines, apparently. She searched for him while she waited. Good God. Millions of followers.
 
-"Absolutely. What's the purpose of makeup?"
+By the time she got to the microphone, he'd moved on to something else.
 
-"Because I enjoy wearing it?"
+"Sorry, can we go back to the civilisation thing?"
 
-"Okay. Take it off." When the girl frowned, he added, "Right now. Take it off."
+"Sure."
 
-Laughter broke out near the front. The woman in denim lowered her phone and looked at the men laughing.
+"Who was raising the children while the men were building civilisation?"
 
-"Why would I do that?"
+"The women."
 
-"Exactly. You want the benefits of being perceived as more attractive than you actually are. Women understand deception from a very young age. Makeup, push-up bras, heels, filters. Then they get offended when men learn to look past that shit."
+"Right. And you approve of that arrangement?"
 
-The girl attempted to explain the difference between deception and self-expression. Gyron interrupted twice, asked whether she used filters on Instagram and eventually dismissed her with a compliment about her eyelashes.
+"Absolutely."
 
-"Let her finish!" the girl with the tote shouted.
+"Then why are you giving men all the credit?"
 
-Gyron was already gesturing for the next person. The girl at the microphone came away furious, and two women made room for her. One put an arm around her shoulders. Gyron took a drink.
+"I'm talking about innovation. The things that actually advanced society."
 
-The next challenger was a young man in a baseball cap. He seemed reluctant to disagree with Gyron, prefacing his question with an assurance that he'd been watching his content for years. His girlfriend wanted him to start saving for an engagement ring. He was struggling with the expense.
+"Well, presumably you'd have considerably fewer men doing those things if the women hadn't been looking after their fucking children."
 
-"How long did it take you to sleep with her?" Gyron asked.
+A woman laughed somewhere behind her.
 
-The young man hesitated. "About two months."
+Gyron smiled. "Nobody's saying motherhood isn't important."
 
-"And the guys before you?"
+"Then what are you saying?"
 
-"I don't really know."
+"That men and women excel at different things. Historically, men have demonstrated a considerably greater capacity for innovation."
 
-"Find out."
+"But women weren't allowed to do half those things!"
 
-A few men murmured their approval.
+"Why do you think that was?"
 
-"What the hell does that have to do with a ring?" a woman behind Victoria asked. Her companion shushed her.
+"Oh, I don't know, Gyron. Why do you think it was?"
 
-The young man tried to explain that his girlfriend was affectionate, that she cooked for him and that he had no reason to doubt her loyalty.
+He began explaining the differences between male and female psychology. Victoria listened for a while, trying to establish whether he was making a historical argument or a biological one.
 
-"Bro, I'm not telling you she can't be a good girlfriend. I'm telling you to figure out whether she actually desires you. A woman can do everything a wife is supposed to do and still be with a man for the lifestyle he provides. Meanwhile, there's another dude she'd have fucked in his car."
+"Okay, but you can't use the consequences of oppression as its justification."
 
-"You don't even know her!"
+"What oppression? Look at women today. You're educated, you're independent, you've got all the freedom in the world. And what are you doing with it? Sleeping around and wondering why you can't find husbands."
 
-Gyron held up a finger towards the crowd without taking his eyes off the young man, whose ears had turned pink.
+Victoria felt her smile stiffen.
 
-"Which guy would you rather be?"
+"Women who sleep around can't find husbands?"
 
-Victoria's lips parted. The young man laughed awkwardly and rubbed the back of his neck. "Yeah. I get you."
+"They can find husbands. They're just not going to be the kind of husbands they actually want."
 
-"Exactly. Don't be the consolation prize with a paycheck."
+"Why not?"
 
-Gyron gave him an approving nod. As the young man returned to the crowd, a woman called after him, telling him not to listen to that shit. He kept walking.
+"Because high-value men have options. A guy who has options isn't going to commit to a promiscuous woman."
 
-Victoria sucked hard on her straw. Ice rattled against her teeth.
+"And if he does?"
 
-A nursing student came forward. Her mother had raised three children while working full-time, and she wanted to know what, exactly, Gyron found objectionable about that. Within a minute they were discussing her future husband.
+"Generally speaking, you're dealing with a beta male."
 
-"If he's capable of providing for you, why the fuck are you spending forty hours a week taking orders from another man?"
+She waited for him to elaborate.
 
-"I like nursing."
+"Why?"
 
-"More than your children?"
+"Because a man with options isn't going to do that."
 
-"I don't have children!"
+"No, I understand what you're saying. How do you know he doesn't have options?"
 
-Several women laughed. The student smiled at them.
+"Because of the choice he's making."
 
-"Precisely. You're young. You're reasonably attractive. This is when you should be leveraging that to find a good husband."
+Victoria laughed.
 
-"But what if I fall in love with someone who can't afford to support an entire family?"
+"Oh, come on! So he's a beta because he doesn't care, and you know alphas care because you've decided everybody who doesn't is a beta?"
 
-"Then you've selected poorly."
+"You're ignoring how men actually operate."
 
-"So I'm supposed to reject him because of his salary?"
+"No, I'm not. I've slept with men who..."
 
-"If you want to be a mother and you want to raise your children properly, yes. You vet for a man's ability to provide. That's your responsibility as a woman."
+She stopped.
 
-The student folded her arms. "That sounds incredibly materialistic."
+Gyron's eyebrows went up.
 
-"No, sweetheart. That's being an adult."
+Lovely. There were at least three cameras pointed at her.
 
-Victoria stopped chewing her straw. The girl with the tote was straining to see past a man who had stepped in front of her. "Oh, fuck off with the sweetheart."
+"...who I imagine you'd consider beta males. And they're very attractive men. They're funny, they're intelligent, they're charming."
 
-The student made the mistake of asking whether Gyron believed women belonged in the kitchen. A woman near the microphone shouted something about having a degree. Gyron asked the crowd to be respectful, then answered with a lengthy analogy about soldiers, generals and the impossibility of having two people in command of an army.
+"Okay. How much money do they make?"
 
-By the time the student relinquished the microphone, her original question had disappeared. The girl with the tote was at the opening in the barrier, trying to get the man with the headset to let her through. He pointed her towards the back of the queue.
+"I don't know."
 
-Victoria checked the time. She had been standing there for forty minutes.
+"Exactly."
 
-The next man was tall, with dark hair and an untidy beard. He wore a faded green T-shirt that tightened pleasantly across his shoulders when he folded his arms. His girlfriend had recently qualified as an engineer. He was a teacher. Apparently, she was about to start earning considerably more than him. He wanted to know why that should bother him.
+"What do you mean, exactly? I found them attractive without knowing how much money they made!"
 
-"Give it five years," Gyron said.
+"Sure. For sex. I'm talking about selecting a husband."
 
-The man smiled. "Okay."
+"So am I!"
 
-"No, seriously. Give it five years. She's surrounded by guys making good money, guys with status. You think she's not going to start comparing?"
+"Wait until you actually want a family."
 
-"She already knows engineers."
+"I do want a family."
 
-"And you're a teacher."
+"Then you're going to care about a man's ability to provide."
 
-"That's right."
+"Of course. But I'm going to have my own money."
 
-"Good luck, bro."
+"And?"
 
-His eyes flicked towards the men at the front of the crowd. Several people laughed. The woman in denim was shaking her head.
+"And I don't particularly want a fucking yacht, Gyron. What am I supposed to do with all this money I apparently need my husband to have?"
 
-The man smiled again, though less easily this time. "So what would you have me do? Tell her to quit a job she loves?"
+A few people laughed. Gyron didn't.
 
-"You should be establishing a dynamic where you're the leader of the relationship. If she's out there accumulating her own resources, developing her own network, becoming increasingly independent, what leverage do you have?"
+"Okay, two men. Exactly the same. One makes fifty thousand a year, the other makes five hundred thousand. Which one are you choosing?"
 
-"I don't particularly want leverage over my girlfriend."
+"The second one, probably."
 
-"Oh, Jesus Christ." Gyron looked out at the crowd, grinning. "Get a load of this fucking guy."
+"Thank you."
 
-"He's got a point!" a woman shouted from the other side of the tent. A man told her to go up there and say it herself.
+"But they don't fucking exist!"
 
-The teacher shrugged. He seemed more disappointed than embarrassed, which Victoria found enormously attractive. He attempted to speak again, but Gyron had already pointed towards the next challenger.
+"That's not the point."
 
-Victoria watched him leave the microphone. He caught her looking and she smiled. He smiled back.
+"Well, it rather is! What if the other one's funnier? What if he's better in bed? What if I want three children and the rich one doesn't want any? You've made them identical so that money is literally the only thing I can choose between."
 
-Lovely.
+"You're getting emotional."
 
-She opened the front camera on her phone. She loosened another button on her blouse, pulled her skirt a little higher and applied a generous coat of pink lip gloss. She shook out her hair, rearranged it over one shoulder and examined the result. A little ridiculous. Perfect.
+"Yes, because you're being irritating."
 
-She slipped her phone into her handbag and raised her hand. Gyron was listening to a man in a polo shirt explaining something about divorce legislation. His eyes wandered across the crowd, settled on Victoria and briefly travelled downwards.
+He laughed. She wished she'd said something cleverer.
 
-"You. Girl in the skirt. You got something?" When she pointed at herself, he said, "Yeah, you. Come on up."
+"Look, you can have whatever preferences you want. But the men you want are also entitled to reject you based on your sexual history."
 
-The man in the polo shirt was still speaking. From somewhere in the queue came an indignant "Seriously?"
+"Yeah. Duh."
 
-Victoria made her way towards the opening in the barrier. The girl with the tote looked her up and down. As Victoria passed the teacher, she handed him her empty coffee cup. He accepted it reflexively, then looked at it and laughed. She touched his forearm in thanks.
+Gyron looked at her.
 
-At the microphone, she adjusted the stand, bent slightly towards it and looked at Gyron. "That teacher's got bigger balls than you."
+"If a man doesn't want me because of my sexual history, then clearly he's not the kind of man I want. Why the fuck would I want to circumvent that?"
 
-A woman let out a delighted shriek. Someone at the barrier told Victoria to shut up.
+"Because you might actually like the guy."
 
-Gyron burst out laughing. "Oh, this should be good. How old are you?"
+"Well, obviously. Until I find out he doesn't like me!"
 
-"Old enough to know when a man's scared of his girlfriend."
+She laughed, although something about the prospect had made her distinctly uncomfortable.
 
-The girl with the tote slapped her palm against the barrier. Beside her, the woman in denim had raised her phone again.
+"And another man might care considerably more about other things. Or he might not care at all. He's not necessarily compromising his standards. He just doesn't have yours."
 
-"Okay, so let me educate you on something. Understanding female nature and being afraid of women are two entirely different things. You understand that, right?"
+"Because men who have options..."
 
-"Sure. But his girlfriend could leave him tomorrow. She's got a good job, she's surrounded by successful men, she's got all these wonderful options you keep talking about."
+"Oh, for God's sake."
 
-"Correct."
+"...are generally going to exercise those options in a way that..."
 
-"And she's still sleeping with him." Victoria glanced towards the teacher. "I'd be rather pleased with myself."
+"You know what? You're just gonna repeat the same shit like a fucking parrot. No offense to parrots, which are apparently smarter than you."
 
-A young man near the barrier chuckled. Another nodded.
+Gyron continued speaking. Nothing came out of the speakers.
 
-"You're thinking like a woman," Gyron said. "Men and women don't assess these things the same way. A woman's income is irrelevant to a man who's already successful. We don't give a shit."
+Victoria looked at him.
 
-"Good. So if I'm pretty and sweet and make you happy, you're not going to care what I earn?"
+He tapped his microphone, then turned towards the man beside the cameras. The man hurried over. Gyron was still talking.
 
-"Assuming you're actually sweet, feminine, cooperative, which, based on the thirty seconds I've known you..." He tilted his head. "I'm not convinced."
+Somebody in the crowd started laughing.
 
-Victoria smiled and let the laughter subside. "But the money itself doesn't make me less attractive?"
+Victoria stepped away from the microphone.
 
-"No. It's the behaviours associated with these career women. The arrogance, the masculine energy, the entitlement. And their standards become completely fucking delusional."
+***
 
-"Right. I'll be sweet, then."
+A woman in a denim jacket caught up with her as she was leaving.
 
-"That's a start."
+"That was brilliant."
 
-She nodded seriously. "Actually, could you help me choose a husband?"
+"Oh, God. Was it?"
 
-"Oh, don't," a woman groaned. Victoria could feel the exasperation of the women around her. Not her too.
+"Can I post it?"
 
-Gyron spread his hands. "Let's hear it."
+She'd recorded the entire thing. Victoria caught a glimpse of herself on the woman's phone, standing with one hand on her hip. She hadn't realised quite how short her skirt looked from that angle.
 
-"Two men. Both lovely. Both want children. One's tall, handsome, very intelligent. I could talk to him for hours. He's wealthy enough that I could stay home with the kids."
+"Yeah, of course."
 
-"Okay."
+"What's your name?"
 
-"The other's much more my type. He's funny, a little mischievous. The way he flirts with me, he can make me laugh and get me all flustered in the same breath. I can't keep my hands off him. But we'd need both our salaries to raise a family."
+"Victoria."
 
-Gyron leaned forward. "How old are they?"
+They talked for a few minutes. The woman's boyfriend had apparently been watching Gyron for years, and she'd accumulated a considerable number of grievances concerning him. Victoria sympathised. He sounded exhausting.
 
-"Same age."
+When they parted, Victoria bought herself another coffee and found a bench in the sun. Daniel had sent her three questions about tomorrow's case, the second of which was surprisingly interesting. She opened the material and began reading.
 
-"And you're attracted to both?"
+She got through most of it before receiving another message.
 
-"Yes. Just considerably more to the second one."
+**You're welcome to come and collect them tonight if you like ;)**
 
-"Well, if you want to have a family, you need to stop thinking like a fucking teenager and start prioritising qualities that are conducive to a successful marriage."
+She smiled.
 
-"So the first one."
+Then she hated herself for smiling.
 
-"Obviously."
+She put her phone down beside her and finished the paragraph she'd been reading. She read it again. She couldn't remember what the first sentence said.
 
-The girl with the tote turned to the woman beside her, both hands out in exasperation.
+She picked up her phone.
 
-"And I should stop seeing the funny one?"
+**Victoria:** I really shouldn't. I've got loads to do tomorrow.
 
-"What, you wanna keep the other dude around to fuck on the weekends?" Gyron grinned. "If you're serious about finding a husband, yeah."
+**No worries! Another time x**
 
-Victoria gave a small, regretful sigh. "Shame."
+He'd made it so easy for her. She felt a sudden, disproportionate disappointment.
 
-A few men laughed.
+For several minutes she sat watching people cross the lawn. A young couple had stopped beside a tree to kiss. The woman was laughing at something, trying to straighten the man's collar while he kept pulling her towards him.
 
-"See?" Gyron addressed the crowd. "This is exactly what I'm talking about. Women will prioritise short-term gratification over long-term stability."
+Victoria wanted that. She wanted a man to adore her, to bring her home to his family, to make plans with her for years they hadn't lived yet. She wanted her brothers to meet him and like him.
 
-"Well, no. I'm taking your advice. I'll marry the first one. I'll be faithful, I'll look after his children, I'll make his home lovely. I'll make a real effort to stay pretty for him."
+She wondered what she'd tell him about herself.
 
-"Good."
+Her phone was still in her hand.
 
-The nursing student, still standing just beyond the barrier, was staring at Victoria with her mouth slightly open.
+**Victoria:** Actually, what time are you free?
 
-Victoria turned towards the spectators. "Would you boys like to be the first man?"
-
-A man who'd been laughing a moment ago looked at his friend. Neither answered.
-
-Gyron chuckled and pointed a thumb at his chest. "Hey, hey. You're debating me, not the audience."
-
-Victoria turned back to him. "Would you?"
-
-"It depends. If she's an attractive woman who respects me, who's loyal, who's going to be a good mother, those are the things that men actually value in a relationship."
-
-"Even knowing I'd rather have been with the other one?"
-
-Gyron's eyes flicked towards the men at the barrier. He drew breath and sat forward. Victoria caught the change in his expression.
-
-"See, the problem with this hypothetical is..."
-
-"If I marry the funny one, I have to keep working. I can't be the kind of wife you want me to be. If I marry the other one, I can. But he gets to be that consolation prize with a paycheck you were talking about earlier."
-
-"There's a difference between a woman selecting for provision and a woman using a man for his resources."
-
-"Of course. I'll be faithful. I'll be a wonderful mother. I'll do everything you've asked. But if it wasn't for his money, I'd be marrying someone else."
-
-Gyron opened his mouth. Victoria leaned into the microphone. "You want me to give up my own money, so I have to turn down men I want for men who can afford me. Then you tell those men to be suspicious of women who chose them for their money." She tilted her head. "Gyron, I'd make a much better gold digger if I listened to you."
-
-The girl with the tote screamed. Victoria caught a glimpse of her with both hands in the air as the woman beside her doubled over laughing. From further back came a long, gleeful "YES!" A cluster of men to Victoria's left erupted, one slapping his friend on the chest. Others started objecting, loudly enough that they could scarcely hear one another. The nursing student was clapping above her head.
-
-Gyron raised his voice. "First of all, you're creating a hypothetical situation that doesn't account for hypergamy. Women don't typically want men who make less than them in the first place."
-
-"They both make more than me."
-
-"Okay, but you're assuming that sexual attraction is the only component of female attraction."
-
-"I like both of them. But if I have my own money, you have to make me want you more than the other guy. If I don't, you can just outbid him. Is that your idea of an alpha male, Gyron? The highest fucking bidder?"
-
-This time Victoria barely heard the laughter. Gyron was looking directly at her, his mouth drawn tight.
-
-"You know what's funny? You came up here dressed like that, advocating for women to do whatever the fuck they want sexually, and you think you're somehow qualified to give men advice on selecting wives."
-
-A familiar heat crept up Victoria's neck. She became acutely conscious of the open buttons of her blouse, the shortness of her skirt, the camera pointed at her.
-
-"You're probably exactly the kind of woman these guys should stay the fuck away from."
-
-"Answer her!" the girl with the tote shouted.
-
-Victoria gripped the microphone stand. For an instant, she wanted to tell him about herself. To produce some evidence of her decency, something sufficiently intimate and indisputable to wipe that expression off his face.
-
-Instead, she looked towards the teacher. He was still holding her cup. She turned back to Gyron and smiled. "Don't flatter yourself, Gyron. I make my own money. I don't have to settle for men like you."
-
-The girl with the tote was jumping up and down. Gyron tried to speak over the cheering, but Victoria couldn't make out his words. She caught his eyes flicking towards the men at the front of the crowd again. This time he wasn't smiling.
-
-She let go of the microphone stand and turned her back on him. At the gap in the barriers, the man with the headset was trying to persuade the girl with the tote to stop shouting. Victoria's hands were trembling.
-
-The nursing student caught her by the elbow. "Thank you. Fucking hell, thank you."
-
-Victoria smiled at her. The woman in denim wanted to know if she could post the video; someone else was already asking Victoria a question about her argument. She slipped past them and returned to the teacher, who held up her empty cup.
-
-"I believe this is yours."
-
-"Oh, you kept it."
-
-"I wasn't sure what our arrangement was."
-
-She laughed. A proper laugh this time, sudden and delicious. He introduced himself. She gave him her name, moved closer and plucked a tiny piece of dried grass from his sleeve. "Are you busy?"
-
-"Not particularly."
-
-"Good." She took his arm and began walking. Victoria buttoned her blouse.
-
-Then, after a few steps, she undid it again.
+She sent the message and immediately began working out what she was going to wear.
