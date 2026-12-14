@@ -190,15 +190,17 @@ She adjusted the microphone stand.
 
 "She wanted to. Why is that not a good enough reason?"
 
-"Because there are things that men are better at and things that women are better at. Look at who's made the major contributions to architecture throughout history. Who built civilisation? The roads, the hospitals? If women were equally suited to those things, where are their achievements?"
+"Look at architecture throughout history. Who are the great architects? Men. Who built civilisation? Men. Why are we trying so hard to get women into these professions when men have been doing a perfectly good job of it for centuries?"
 
-"They weren't allowed to do them! The consequences of oppression aren't a justification for it, you fucking asshole."
+"Well, women couldn't even get into the fucking schools!"
 
-Her voice sounded rather loud coming out of the speakers. The man, Gyron Maines according to the banner, laughed.
+"Society worked perfectly well without them in those professions."
 
-"What oppression? What's stopping you from becoming an architect today?"
+"But you can't use the consequences of keeping women out as an argument for keeping them out!"
 
-"Considerably less than a hundred years ago. It's getting better. That doesn't mean it's gone." She glanced at the banner. "And apparently some people are quite upset that it's getting better. You're literally asking for some of it back."
+"Who's keeping you out now?"
+
+"Nobody's stopping me from studying, no. Things have improved. That doesn't mean the problem's gone away." She glanced at the banner. "And you've apparently come here to bring some of it back."
 
 "I'm asking for women to be held accountable. Look at what women are doing with all this freedom. They're spending the best years of their lives fucking around, and then they're complaining that nobody wants to marry them."
 
