@@ -134,7 +134,7 @@ She couldn't even remember taking her earrings off.
 
 "Sweetheart, go into the kitchen and make me a sandwich."
 
-Victoria turned. There was a large white tent on the lawn, with a crowd gathered around it and two cameras inside a set of metal barriers. A woman was standing at a microphone, waiting for the laughter to subside.
+Victoria turned. A woman was standing at a microphone outside a large white tent on the lawn, waiting for the laughter to subside.
 
 "No, seriously," she said. "My mother's an architect. Why shouldn't I be proud of that?"
 
@@ -148,35 +148,19 @@ Victoria wandered closer. A red banner hung from the table beneath the tent.
 
 Oh, lovely.
 
-The woman said something about women having children. The man assured her that he had enormous respect for mothers and wanted to see more women making their families a priority. Victoria raised her hand.
-
-"Behind the barrier, please," somebody told her.
-
-There was a queue. The man was called Gyron Maines, apparently. She looked him up while she waited and was still scrolling through his videos when somebody touched her elbow.
-
-"You're next."
-
-She put her phone away.
+The man assured the woman that he had enormous respect for mothers. Victoria joined the queue. She'd just looked up his name, Gyron Maines, when somebody touched her elbow and directed her towards the microphone.
 
 "Hi. Sorry, that woman whose mother's an architect. Would you rather her mother had stayed home?"
 
 "Well, if she's got young children and a husband who can afford to provide, yeah."
 
-"But she's an architect. She's presumably rather good at it."
+"But you were just complaining that it's all men who've made significant contributions to architecture."
 
-"I'm sure there are plenty of women who can do it. The vast majority of the people who've made significant contributions to that field have been men."
+"That's historically been the case."
 
-"Yes, but you've just told me you'd rather she didn't do it."
+"Well, when the fuck were the women supposed to be doing it? You'd have been telling them to go home!"
 
-"Once she has children."
-
-"Well, when the fuck were they all supposed to be inventing things?"
-
-"Who's saying they couldn't?"
-
-"You! You'd have been telling them to go home!"
-
-He laughed and explained that women could pursue their interests, but that men and women tended to have different priorities. Victoria was trying to establish what that had to do with the woman whose mother was an architect when he brought up marriage.
+He began explaining what men and women prioritised differently. Somewhere along the way he arrived at marriage.
 
 "Look at what women are doing with all this freedom. They're spending the best years of their lives fucking around, and then they're complaining that nobody wants to marry them."
 
@@ -194,9 +178,7 @@ She stopped smiling.
 
 "Why would he not mind?"
 
-"I don't know. Why would he?"
-
-Gyron gave her an incredulous look.
+"Why wouldn't he?"
 
 "If he can get an equally attractive woman who hasn't slept with half the city, why would he pick the one who has?"
 
@@ -206,11 +188,7 @@ A man beside the barrier laughed.
 
 "Sure. Or maybe he doesn't actually have those options."
 
-"But I just told you he does!"
-
-"You're inventing a guy."
-
-"Well, how would you know? If we met one, how would you know whether he had options?"
+"But how would you know? If we met one, how would you know whether he had options?"
 
 "Look at the kind of women he's with."
 
@@ -236,21 +214,13 @@ She tried to remember what the man last night had said about his job. Something 
 
 "Right. Because you weren't considering them for marriage."
 
-"No, some of them I genuinely liked. I could quite happily have kept seeing them."
+"No, some of them I really liked. Clever, funny men. I'd quite happily have kept seeing them."
 
-"That's different from raising a family with a man."
+"That's different from raising a family. You're going to care about his ability to provide."
 
-"Of course it is."
+"I'd be working too. I'm studying medicine."
 
-"And when you have children, you're going to care a great deal more about how much he makes."
-
-"How much do I make?"
-
-"I don't know. What do you do?"
-
-"I'm studying medicine."
-
-"Okay. So let's say you're earning good money. Would you rather be with a man who earns more than you or less?"
+"Okay. Would you rather be with a guy who earns more than you or less?"
 
 "Who is he?"
 
@@ -268,7 +238,7 @@ Victoria laughed. "Wait, what? Is that it?"
 
 "Nobody's suggesting you marry somebody you don't like."
 
-"Good! Because I haven't got the faintest idea what I'd do with half a million a year. I'd probably still be working."
+"Good! I haven't even got a use for half a million a year. I'd still want to work."
 
 "Okay, but you understand that these men also get to choose, right? There are guys you're going to really like who aren't going to touch you because of your past."
 
@@ -276,7 +246,7 @@ Victoria laughed. "Wait, what? Is that it?"
 
 "How so?"
 
-"Well, I wouldn't want to marry a man who thinks less of me for that. Why the fuck would I want to get past his screening process?"
+"Well, I wouldn't want to marry a man who thinks less of me for that. Why the fuck would I want to talk him into it?"
 
 "Because you might really want him. And by the time you find out, it's too late to do anything about it."
 
@@ -286,7 +256,7 @@ She opened her mouth. For a moment she could hear her brother laughing about Lau
 
 "Exactly."
 
-"But there might be another guy who's more concerned about whether I want children, or whether we get along. Maybe he's got standards I don't meet for entirely different reasons. Maybe he doesn't give a shit how many men I've slept with."
+"But another guy might care more about whether I want children. Or whether we get along. Maybe he doesn't give a shit how many men I've slept with. That doesn't mean he's lowering his standards."
 
 "And I'm telling you, the kind of man who has an abundance of options..."
 
@@ -296,9 +266,7 @@ He continued.
 
 "You know what? You're just gonna repeat the same shit like a fucking parrot. No offense to parrots, which are apparently smarter than you."
 
-Gyron's voice disappeared in the middle of a word. Victoria could still hear him speaking across the little stretch of grass between them, but the speakers had gone quiet. He tapped his microphone, looked towards the cameras and tried again.
-
-Somebody laughed. A man in a headset hurried past Victoria, and she moved out of his way.
+Gyron's voice disappeared in the middle of a word. He was still speaking, but she could only just hear him over the crowd. He tapped his microphone. Somebody laughed, and a man in a headset hurried past Victoria towards the table.
 
 ***
 
