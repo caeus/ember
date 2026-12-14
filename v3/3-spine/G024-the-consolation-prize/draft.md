@@ -1,361 +1,127 @@
-"He's not even funny."
+**Sophie:** WHERE THE FUCK ARE YOU
 
-"He's quite funny," Victoria said.
+**Victoria:** Where are YOU?
 
-"Thank you, Victoria."
+**Sophie:** We're outside. We've been looking for you everywhere.
 
-"Not when you're trying to be, Daniel."
+**Victoria:** Outside WHERE darling
 
-Sophie nearly choked on her drink.
+Victoria caught her reflection in the window of a closed restaurant and stopped to sort out her hair. There was a little mascara beneath her left eye, which she rubbed away with her thumb.
 
-They'd spent most of the morning going through clinical cases, and Daniel had developed a rather unflattering impression of their supervisor which he'd been refining over lunch. Victoria made him do it again, this time with the little noise the man made whenever somebody suggested a particularly stupid diagnosis.
+God, she'd enjoyed that. She hadn't even found the man particularly attractive at first. He'd been standing outside a pub eating something from a cardboard box, and she'd asked him what it was. Somehow, twenty minutes later, she'd been leading him into a side street with his hand in hers. He'd been so nervous that she'd had to ask him twice whether he wanted to have sex with her. She laughed remembering his face. Poor darling. She'd barely given him time to recover before announcing that she needed to find her friends.
 
-"Stop," Sophie said. "I'm actually going to fucking do that tomorrow."
+Her boyfriend had sent her a photograph of the pizza he'd made himself for dinner.
 
-Victoria reached across the table and stole one of Daniel's chips.
+**Victoria:** That actually looks really good baby x
 
-"Get your own."
+She enlarged the photograph. She could see his stupid little slippers at the bottom of it. She'd bought him those. Fuck. She desperately wanted to see him now. To get into bed with him and put her cold feet between his legs while he complained. She wondered whether he'd still be awake when she got home.
 
-"I don't want chips."
+"Excuse me!"
 
-"Clearly."
+Two men were standing beneath the awning of a bar. One held a little microphone and the other had a phone mounted on a grip.
 
-Sophie was looking for somewhere to celebrate her birthday. She'd found a little place with live music, although she was having difficulty establishing whether the musicians were any good. Victoria listened to a recording through one of her earphones.
+"Can we ask you a question?"
 
-"Oh, I like her."
+"Is it difficult?"
 
-"Really?"
+The man with the microphone laughed. He was quite pretty, actually. Lovely eyelashes.
 
-"Listen to the bass."
+"Are you single?"
 
-Daniel held out his hand for the earphone.
+"No."
 
-They spent a little while listening to different recordings of the same woman. Victoria particularly liked one in which she'd forgotten the lyrics and somebody from the audience had supplied them.
+"Okay. Would you forgive your boyfriend if he cheated on you?"
 
-"We should go even if it's not your birthday."
+"Oh, God. What a horrible question."
 
-"Well, it is my birthday."
+He laughed again. "Would you, though?"
 
-"Convenient."
+"I don't know. I'd be absolutely devastated."
 
-Her phone vibrated.
+"What if it was just sex? He was out with his boys, he got drunk, whatever. He doesn't even remember her name."
 
-**Had a really lovely time last night x**
+She pulled a face. "Well, that's not particularly reassuring, is it?"
 
-She dismissed the notification.
+"But you know men can do that without having any feelings for the woman, right?"
 
-"Are you coming early tomorrow?" Daniel asked.
+"Yes?"
 
-"Of course."
+"Women are different."
 
-"Wonderful. You can explain the renal thing to me."
+Victoria waited for him to elaborate. He apparently thought he had. "Different how, darling?"
 
-She'd promised to look at it last night.
+"For a woman to sleep with a man, generally speaking, she has to feel something for him. She has to admire him. Respect him. A man doesn't necessarily need any of that."
 
-"Send me what you're struggling with."
-
-He did. Victoria put her phone away.
-
-"By the way," Sophie said, "you look like shit."
-
-Victoria blew her a kiss.
-
-***
-
-She'd lasted four days.
-
-On Monday, she'd deleted two apps from her phone and gone to bed feeling rather pleased with herself. By Thursday evening, she'd been lying on her bed trying to read about renal insufficiency and getting increasingly frustrated with her inability to concentrate.
-
-She'd put her phone in the kitchen. Twenty minutes later, she'd gone to get it.
-
-What embarrassed her most was how quickly she'd become cheerful once she'd decided to go out. Suddenly she had energy. She'd put music on, spent forty minutes making herself pretty and practically skipped down the stairs when the taxi arrived.
-
-The man had been lovely. She'd had a wonderful time.
-
-And then, sometime before dawn, she'd found herself lying awake beside him, desperately wishing she were the sort of person who could spend an evening reading a fucking book.
-
-She'd nearly cried in the taxi home.
-
-Four days. For God's sake.
-
-***
-
-Her brothers were discussing dinner on Sunday. The eldest had received some rather good news at work and their mother had apparently decided that everybody was coming home to celebrate.
-
-Victoria called him.
-
-"Why didn't you tell me?"
-
-"I literally just did."
-
-"No, Mum told me."
-
-He laughed. She made him explain what had happened, interrupting whenever he used an acronym she didn't recognise. It sounded rather impressive once she'd established what everybody actually did.
-
-"I'm so proud of you, darling."
-
-"Thanks, little one."
-
-She smiled.
-
-Their other brother joined the call. He wanted to go somewhere expensive, preferably at his brother's expense. Victoria suggested a restaurant she'd been to recently.
-
-"Oh, God, no. Laura goes there."
-
-"Is she still seeing that guy?"
-
-"Which one?"
-
-Their eldest brother laughed.
-
-"Come on," Victoria said.
-
-"What? You should see the state of his department. Half the guys there have had a go."
-
-"Maybe she just likes engineers."
-
-"She can like whatever the fuck she wants. I'm not marrying her."
-
-"Well, I don't think she's asking you to."
-
-"Thank Christ for that."
-
-They settled on somewhere else. Her eldest brother offered to pick her up on Sunday and reminded her that she'd left a coat at his apartment.
-
-"Love you, little one."
-
-"Love you too."
-
-After they hung up, Victoria opened the message she'd received at lunch. The man had also sent a photograph of something she'd left beside his bed.
-
-She couldn't even remember taking her earrings off.
-
-***
-
-"Sweetheart, go into the kitchen and make me a sandwich."
-
-Victoria turned. A woman was standing at a microphone outside a large white tent on the lawn, waiting for the laughter to subside.
-
-"No, seriously," she said. "My mother's an architect. Why shouldn't I be proud of that?"
-
-"How many children does your mother have?"
-
-"Three."
-
-"And your father works?"
-
-"Yes."
-
-"Okay. Would it have been so terrible for her to stay home and raise you?"
-
-"She likes being an architect!"
-
-"Then why are you asking me?"
-
-Victoria moved closer. A red banner hung from the table beneath the tent.
-
-**BRING BACK SLUT SHAMING.**
-
-**PROVE ME WRONG.**
-
-A young man wearing a headset was managing a queue at the opening in the crowd barriers. She went over and asked whether she could have a go. He pointed her towards the back.
-
-There were two people ahead of her when he came back to ask what she wanted to talk about.
-
-"The sandwich thing."
-
-He looked her up and down. She was wearing a short skirt and a blouse with the top buttons undone. She smiled at him.
-
-"Is he always like this?"
-
-The man grinned. He said something to another member of the crew, who turned to look at her. They both laughed. When the architect's daughter finished, the man with the headset caught Gyron's eye and pointed towards Victoria. Gyron looked her over.
-
-"Yeah, let's get this young lady up here."
-
-The man ahead of her objected. The crew member assured him he'd be next, then opened the barrier for Victoria.
-
-She adjusted the microphone stand.
-
-"Hi."
-
-"Hey, sweetheart. What have you got for me?"
-
-"Well, what's wrong with that woman's mother being an architect?"
-
-"So you think women should be pursuing careers instead of raising their children?"
-
-"Instead of? She raised three children."
-
-"And if her husband could afford to support them, what was the necessity for her to work?"
-
-"She wanted to. Why is that not a good enough reason?"
-
-"Look at architecture throughout history. Who are the great architects? Men. Who built civilisation? Men. Why are we trying so hard to get women into these professions when men have been doing a perfectly good job of it for centuries?"
-
-"Well, women couldn't even get into the fucking schools!"
-
-"Society worked perfectly well without them in those professions."
-
-"But you can't use the consequences of keeping women out as an argument for keeping them out!"
-
-"Who's keeping you out now?"
-
-"Nobody's stopping me from studying, no. Things have improved. That doesn't mean the problem's gone away." She glanced at the banner. "And you've apparently come here to bring some of it back."
-
-"I'm asking for women to be held accountable. Look at what women are doing with all this freedom. They're spending the best years of their lives fucking around, and then they're complaining that nobody wants to marry them."
-
-Victoria shifted her grip on the microphone stand.
-
-"Nobody?"
-
-"Nobody they'd actually want. They can get a beta male to marry them."
-
-"What's a beta male?"
-
-"A guy who doesn't have the same options a high-value man has."
-
-"Okay. What if he's got loads of options and he doesn't mind?"
-
-"Why would he not mind?"
-
-"Why wouldn't he?"
-
-"If he can get an equally attractive woman who hasn't slept with half the city, why would he pick the one who has?"
-
-"Maybe he likes her."
-
-A man beside the barrier laughed.
-
-"Sure. Or maybe he doesn't actually have those options."
-
-"But how would you know? If we met one, how would you know whether he had options?"
-
-"Look at the kind of women he's with."
-
-She stared at him for a second. "Oh. So if he goes out with her, that's how you know?"
-
-"Among other things, yes."
-
-"Oh, for fuck's sake."
-
-Gyron smiled.
-
-"No, seriously. I've slept with men who..." She became aware of the camera to her left. "...who I think you'd probably consider betas, and they're not unattractive men at all."
-
-"What do they do?"
+"Oh, bless you."
 
 "What?"
 
-"For work."
+She was laughing now. She tried to stop because he seemed genuinely offended, which unfortunately made it worse.
 
-She tried to remember what the man last night had said about his job. Something involving schools. She could remember his dog's name.
+"No, sorry. Do you actually believe that?"
 
-"I don't know, actually."
+"It's female psychology."
 
-"Right. Because you weren't considering them for marriage."
+"Well, what's happening when a woman just wants to get laid?"
 
-"No, some of them I really liked. Clever, funny men. I'd quite happily have kept seeing them."
+"She's still selecting a man based on certain characteristics."
 
-"That's different from raising a family. You're going to care about his ability to provide."
+"Yes. Is he nice? Is he attractive? Has he got somewhere we can go?"
 
-"I'd be working too. I'm studying medicine."
+"Exactly. Women are selective."
 
-"Okay. Would you rather be with a guy who earns more than you or less?"
+"Being selective and being emotionally invested are two completely different things."
 
-"Who is he?"
+"Why are you being selective, then?"
 
-"Same guy. In every conceivable respect. Fifty grand a year or five hundred."
+"Because I'm going to have to fucking look at him!"
 
-"Five hundred."
+The man holding the phone laughed. Victoria liked him rather more for it.
 
-"There you go."
+"Okay, but let me ask you this," the interviewer said. "Would you be comfortable with your boyfriend going out and doing what you've just described?"
 
-Victoria laughed. "Wait, what? Is that it?"
+"No."
 
-"You'd pick the higher-earning man."
+"So you understand the problem."
 
-"Well, if you're offering me the same man and more money, yes, Gyron. Obviously. But introduce me to the man on fifty grand and I might really like him. How much more money would the other one have to make for me to stop liking him?"
+"What problem? I haven't said it's acceptable to cheat on somebody."
 
-"Nobody's suggesting you marry somebody you don't like."
+"But you're making excuses for women who do."
 
-"Good! I haven't even got a use for half a million a year. I'd still want to work."
+"No, sweetheart. I'm explaining that we can have sex with people we don't particularly care about. You're the one trying to establish that this would somehow be less upsetting if my boyfriend did it."
 
-"Okay, but you understand that these men also get to choose, right? There are guys you're going to really like who aren't going to touch you because of your past."
+Her phone started vibrating in her handbag. She dug it out and saw Sophie's name.
 
-"Yeah. Duh. That's useful information for me, isn't it?"
+"One second."
 
-"How so?"
+"Have you ever cheated on him?"
 
-"Well, I wouldn't want to marry a man who thinks less of me for that. Why the fuck would I want to talk him into it?"
+Victoria looked up at him, then at the phone his friend was holding. "What, on camera?"
 
-"Because you might really want him. And by the time you find out, it's too late to do anything about it."
+"Yeah."
 
-She opened her mouth. For a moment she could hear her brother laughing about Laura. She looked away from Gyron and found a woman at the barrier watching her quite intently.
+"If I had, why on earth would I tell you?"
 
-"Well, then I'd be upset, wouldn't I?"
+"So that's not a no."
 
-"Exactly."
+"Well, what would a no tell you? You've got a fucking camera pointed at me." She laughed and answered Sophie's call. The thought of her boyfriend watching any of this made her stomach turn.
 
-"But another guy might care more about whether I want children. Or whether we get along. Maybe he doesn't give a shit how many men I've slept with. That doesn't mean he's lowering his standards."
+"Where are you?" Sophie shouted.
 
-"And I'm telling you, the kind of man who has an abundance of options..."
+"I'm coming! Jesus Christ, woman."
 
-"Oh, for God's sake. We've just done this."
+"Are you with someone?"
 
-He continued.
+"No, I'm on my own."
 
-"You know what? You're just gonna repeat the same shit like a fucking parrot. No offense to parrots, which are apparently smarter than you."
+She spotted Sophie across the road, waving both arms above her head. Daniel was beside her with somebody Victoria didn't recognise. She waved back and hurried towards them, delighted to see them.
 
-Gyron's voice disappeared in the middle of a word. He was still speaking, but she could only just hear him over the crowd. He tapped his microphone. Somebody laughed, and a man in a headset hurried past Victoria towards the table.
+"Where the fuck have you been?" Sophie asked.
 
-***
+Victoria wrapped her arms around her and kissed her cheek.
 
-A woman in a denim jacket caught up with her as she was leaving.
+"I'll tell you tomorrow."
 
-"That was brilliant."
+"Oh, for fuck's sake, Victoria."
 
-"Oh, God. Was it?"
-
-"Can I post it?"
-
-She'd recorded the entire thing. Victoria caught a glimpse of herself on the woman's phone, standing with one hand on her hip. She wondered whether the little pause after she'd said she'd slept with those men was as conspicuous on the recording as it had felt at the time.
-
-"Yeah, of course."
-
-"What's your name?"
-
-"Victoria."
-
-They talked for a few minutes. The woman's boyfriend had apparently been watching Gyron for years, and she'd accumulated a considerable number of grievances concerning him. Victoria sympathised. He sounded exhausting.
-
-When they parted, Victoria bought herself another coffee and found a bench in the sun. Daniel had sent her three questions about tomorrow's case, the second of which was surprisingly interesting. She opened the material and began reading.
-
-She got through most of it before receiving another message.
-
-**You're welcome to come and collect them tonight if you like ;)**
-
-She smiled.
-
-Then she hated herself for smiling.
-
-She put her phone down beside her and finished the paragraph she'd been reading. She read it again. She couldn't remember what the first sentence said.
-
-She picked up her phone.
-
-**Victoria:** I really shouldn't. I've got loads to do tomorrow.
-
-**No worries! Another time x**
-
-He'd made it so easy for her. She felt a sudden, disproportionate disappointment.
-
-For several minutes she sat watching people cross the lawn. A young couple had stopped beside a tree to kiss. The woman was laughing at something, trying to straighten the man's collar while he kept pulling her towards him.
-
-Victoria wanted that. She wanted a man to adore her, to bring her home to his family, to make plans with her for years they hadn't lived yet. She wanted her brothers to meet him and like him.
-
-She wondered what she'd tell him about herself.
-
-Her phone was still in her hand.
-
-**Victoria:** Actually, what time are you free?
-
-She sent the message and immediately began working out what she was going to wear.
+She started laughing. Sophie was trying very hard to look cross, but she was laughing too, and Victoria held onto her a little longer than she ordinarily would have.
