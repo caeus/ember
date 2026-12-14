@@ -152,21 +152,35 @@ Victoria turned. A woman was standing at a microphone outside a large white tent
 
 "Then why are you asking me?"
 
-"Oh, leave her alone," Victoria said.
-
-The man looked past the woman at the microphone. Victoria was rather surprised to discover that he'd heard her. A red banner hung from his table.
+Victoria moved closer. A red banner hung from the table beneath the tent.
 
 **BRING BACK SLUT SHAMING.**
 
 **PROVE ME WRONG.**
 
-"What's that?"
+A young man wearing a headset was managing a queue at the opening in the crowd barriers. She went over and asked whether she could have a go. He pointed her towards the back.
 
-"She likes her job."
+There were two people ahead of her when he came back to ask what she wanted to talk about.
 
-"Come up here. Come on."
+"The sandwich thing."
 
-A woman beside Victoria moved aside to let her through. The architect's daughter handed her the microphone and slipped out through the gap in the barriers. Victoria smiled at her as they passed.
+He looked her up and down. She was wearing a short skirt and a blouse with the top buttons undone. She smiled at him.
+
+"Is he always like this?"
+
+The man grinned. He said something to another member of the crew, who turned to look at her. They both laughed. When the architect's daughter finished, the man with the headset caught Gyron's eye and pointed towards Victoria. Gyron looked her over.
+
+"Yeah, let's get this young lady up here."
+
+The man ahead of her objected. The crew member assured him he'd be next, then opened the barrier for Victoria.
+
+She adjusted the microphone stand.
+
+"Hi."
+
+"Hey, sweetheart. What have you got for me?"
+
+"Well, what's wrong with that woman's mother being an architect?"
 
 "So you think women should be pursuing careers instead of raising their children?"
 
@@ -188,7 +202,7 @@ Her voice sounded rather loud coming out of the speakers. The man, Gyron Maines 
 
 "I'm asking for women to be held accountable. Look at what women are doing with all this freedom. They're spending the best years of their lives fucking around, and then they're complaining that nobody wants to marry them."
 
-Victoria shifted her grip on the microphone.
+Victoria shifted her grip on the microphone stand.
 
 "Nobody?"
 
