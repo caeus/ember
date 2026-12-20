@@ -6,7 +6,7 @@
 
 "Especially those."
 
-Miriam looked disappointed. Clement had agreed to a fifteen-minute call. Forty minutes later, he knew considerably more about the administrative structure of the city's hospitals than he had ever wanted to know.
+Miriam looked disappointed. Clement had agreed to a fifteen-minute call. Forty minutes later, he knew considerably more about the administrative structure of the city's hospitals than he had ever wanted to know. Miriam was a nurse. He'd assumed this would make the conversation about medical records considerably shorter.
 
 "Couldn't you recover them somehow?"
 
@@ -192,11 +192,25 @@ Something about watching her now felt different. He'd spent weeks attempting to 
 
 Victoria. He said it aloud. It sounded exactly right.
 
-He wondered whether she'd felt anything unusual that evening too. Perhaps there had been something in their conversation that neither of them had quite recognized at the time. Something had made her approach his table, after all. He'd been eating a burger. She could have sat anywhere.
+He found a longer clip of the interview. Gyron was asking her name.
+
+"Victoria. I'm twenty, I study medicine, and yes, I have a boyfriend. Anything else? Would you like to know whether he approves of my outfit?"
+
+A boyfriend. For some reason, despite all the fairly horrible things he'd imagined her doing since that evening, he hadn't considered the possibility that she'd had a boyfriend at the time. He let the video play.
+
+"I just want to know whether you're happy with him."
+
+She didn't answer. Gyron made a joke about how long she was taking, and she insulted him again. Clement went back a few seconds. There was quite a long pause, actually. He watched her face.
+
+Well, that was interesting.
+
+He went back a little further. She studied medicine. He'd spent the better part of their conversation at McDonald's telling her about his degree and hadn't even thought to ask what she was studying. He opened a new tab to see where you could study medicine in the city. Then he remembered Miriam.
+
+He wondered whether Victoria had felt anything unusual that evening too. Perhaps there had been something in their conversation that neither of them had quite recognized at the time. Something had made her approach his table, after all. He'd been eating a burger. She could have sat anywhere.
 
 He watched her turn towards someone beyond the edge of the recording and smile. He'd have given practically anything to be standing there.
 
-He went back to the woman who'd commented that she'd spoken to Victoria and composed a message. He explained that he'd met her at McDonald's a few weeks ago and would love to see her again. He asked whether the woman could put them in touch. He read it several times, removed a sentence about having been unable to stop thinking about her, and sent it.
+He went back to the woman who'd commented that she'd spoken to Victoria and composed a message. He explained that he'd met her at McDonald's a few weeks ago and would love to see her again. He asked whether the woman could put them in touch. He read it several times, removed a sentence about having been unable to stop thinking about her, and sent it. He spent a little while looking at the websites of the medical faculties. There was a page about clinical placements with several hospitals listed. He recognized one of their names from a conversation with Miriam.
 
 ***
 
@@ -238,7 +252,7 @@ Martin had broken up with his girlfriend the previous year. For several months a
 
 "You know what would happen with a girl like that?" Martin continued. "You'd spend half your life wondering whether the reason she wasn't answering her phone was that she was getting fucked by somebody else."
 
-Clement looked at Victoria's face. He'd wondered what she'd been doing after she got into the taxi. Occasionally, he'd managed to construct entire evenings for her. They rarely ended well. "Yeah, probably."
+Clement looked at Victoria's face. He wondered whether her boyfriend had been sitting at home that Friday. Had she told him she was going out? He'd spent weeks imagining himself as the guy she'd chosen. Imagining himself as the guy waiting for her to come home wasn't quite as appealing. "Yeah, probably."
 
 "Exactly."
 
@@ -332,6 +346,26 @@ She took a sip from her mug. "There's a telecommunications facility near the hos
 
 He laughed. She laughed too, although he suspected she'd be asking the AI about telecommunications facilities as soon as they finished.
 
+"Do you have medical students at your hospital?" he asked.
+
+"Of course. Why?"
+
+"Just wondering. Are they there for the whole year? Or do they go to different hospitals?"
+
+"Depends on what they're doing." She was looking at him rather curiously. "Are you thinking of changing degrees?"
+
+He laughed. "No. Definitely not."
+
+She smiled and took another drink. He looked back at the map. "Do you ever go and speak to any of these families in person?"
+
+"Sometimes. Most of them I've only spoken to on the phone."
+
+"Well, if you need somebody to come with you at some point, I don't mind."
+
+"Oh, lovely. Thank you."
+
+He wondered how much time medical students actually spent in hospitals. He'd look it up afterwards.
+
 "Can I ask you something?" she said.
 
 "Go on."
@@ -422,7 +456,7 @@ He put the phone face down on his desk.
 
 ***
 
-They met in person the following afternoon. Miriam had forty minutes between finishing work and going home. She'd suggested a café near the hospital, and Clement, having run out of plausible reasons not to meet her, had agreed.
+They met in person the following afternoon. Miriam had forty minutes between finishing work and going home and suggested a café near the hospital. Clement agreed rather more readily than he'd intended. He got there early and took a table by the window. Several people in scrubs went past, which was exciting for about ten minutes. He had absolutely no idea how to distinguish a medical student from a doctor.
 
 She was considerably shorter than he'd expected. "You're very young."
 
@@ -548,9 +582,31 @@ He looked at his coffee. He wasn't going to tell somebody's mother that he'd had
 
 She took another look at Victoria. "Can't you contact her through this?"
 
-"I don't know her surname. And she hasn't posted it herself."
+"I don't know her surname. And she hasn't posted it herself." He drew the phone towards him. "Actually, wait. There's something I wanted to ask you."
 
-"Somebody must know her."
+He found the clip in which Victoria introduced herself and handed the phone back. Miriam watched it.
+
+"Oh. She's studying medicine."
+
+"Yeah."
+
+"Is that why you were asking me about the students?"
+
+He felt himself going red. "Maybe."
+
+She laughed. "Oh, for God's sake, Clement."
+
+"Do you recognize her?"
+
+"No, darling. Sorry."
+
+"If you ever do happen to see her, could you give her my number?"
+
+"Of course. But hasn't she just told you she's got a boyfriend?"
+
+"Yeah." He looked at his phone, then back at Miriam. "I'd still like to see her again."
+
+"Right." She smiled. "Have you tried anybody else?"
 
 "I've asked a couple of people who were there. And I went to the park on Sunday. I must have sat there for three hours."
 
@@ -584,7 +640,7 @@ Miriam raised her eyebrows. "Really?"
 
 "Well, it's a lovely coincidence."
 
-He smiled down at the table. She'd said lovely. He liked that.
+He smiled down at the table. She'd said lovely. He liked that. When Miriam checked the time and told him she really ought to go, he found himself a little disappointed. He'd got absolutely nowhere as far as Victoria was concerned. He asked her to let him know how it went that night.
 
 ***
 
@@ -612,7 +668,7 @@ That sounded sufficiently scientific. He took a photograph and sent it to Miriam
 
 He put his phone away. Ten minutes later, he took it out again and watched Victoria tell Gyron that she didn't want men like him wasting her time. He imagined what he'd say if he ever met her again.
 
-He'd probably tell her he'd seen the video. She'd laugh. He'd explain that although he agreed with Gyron on certain things, he'd thought the way she'd handled him was brilliant. No. He wouldn't mention agreeing with Gyron.
+He'd probably tell her he'd seen the video. She'd laugh. He'd explain that although he agreed with Gyron on certain things, he'd thought the way she'd handled him was brilliant. No. He wouldn't mention agreeing with Gyron. And he definitely wouldn't ask her about her boyfriend in the first thirty seconds of the conversation.
 
 He wondered how she'd react if he told her about the name. He'd have to show her the messages. Otherwise, she'd think he'd made it up. He fell asleep smiling.
 

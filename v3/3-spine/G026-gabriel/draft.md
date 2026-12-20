@@ -234,6 +234,12 @@ She was laughing now. "You didn't tell me that!"
 
 "No."
 
+"Was she with her boyfriend then?"
+
+He rubbed his cheek. "I don't know. She didn't mention him."
+
+"Right."
+
 She leaned back against the sofa. "Well, you're an idiot."
 
 "Thank you."
@@ -300,7 +306,11 @@ He'd have preferred a little hesitation on her part. "Yeah."
 
 "Do you want a relationship with her?"
 
-He hesitated. "I don't even know her."
+He hesitated. "She's got a boyfriend."
+
+"That's not what I asked."
+
+"I don't even know her."
 
 Miriam nodded.
 
@@ -600,9 +610,17 @@ She stared at him. "What do you mean?"
 
 She picked up her fork again. "Yes, you've mentioned that."
 
-"No, I mean I really didn't care. At all. I only agreed to talk to you because Alba's my professor."
+"No, I mean I really didn't care. At all. I only agreed to talk to you because Alba's my professor. She said she'd take it into account when deciding my final grade."
 
 "Oh."
+
+"And then I found out Victoria was studying medicine."
+
+She looked at him. "Is that why you suddenly wanted to come with me to see people?"
+
+He smiled apologetically. "Yeah."
+
+"Unbelievable."
 
 He looked at his plate. "And when I suggested lucid dreaming, I was just trying to come up with something that would get you off my back."
 
@@ -728,23 +746,21 @@ She asked him whether he'd heard anything else about Victoria.
 
 "There's another video."
 
-He showed her. It was a longer recording, taken from further away. Towards the end, Victoria could be seen leaving the microphone and approaching a tall man in a green shirt. She was smiling. Clement had watched that part rather more often than he cared to admit.
+He showed her. It was a longer recording, taken from further away. From this angle he could see Gyron looking towards the camera while he waited for Victoria to answer his question about her boyfriend. Clement had been rather excited to discover that the pause was just as long in this version.
 
-"Who's he?" Miriam asked.
+"See?" he said.
 
-"Some teacher."
+"What?"
 
-"Oh."
+"He asks her if she's happy with her boyfriend. Look how long she takes to answer."
 
-She watched for another few seconds. Victoria took the man's arm. Miriam glanced at Clement. He pretended not to notice.
+Miriam watched it again. "Well, I wouldn't particularly want to discuss my boyfriend with him either."
 
-"He's quite handsome," she said.
+"Yeah, but she could quite easily have just said yes."
 
-"Yeah, alright."
+"She could have quite easily told him to fuck off, too."
 
-She laughed. "Sorry."
-
-He closed the video. "You know what's stupid?"
+He laughed. She handed him his phone. He closed the video. "You know what's stupid?"
 
 "What?"
 

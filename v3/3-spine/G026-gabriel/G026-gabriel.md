@@ -15,7 +15,7 @@ cycle:
   sequel:
     reaction: "Fascination, unease, growing attachment to Miriam, and pleasure in his apparent aptitude."
     dilemma: null
-    decision: "Admit his initial dishonesty and continue exploring for his own reasons."
+    decision: "Admit his initial dishonesty, including his ulterior motives for engaging with Miriam, and continue exploring for his own reasons."
   note: "Chapter-scale scaffold for the second part of the user-requested split of G025."
 ---
 
@@ -26,8 +26,8 @@ cycle:
 1. Clement tells Miriam about his first lucid dream and its starting point; she asks him to look for Gabriel.
 2. Across several nights, his Field experiences begin in the alley, though its details vary. He retains lucidity but cannot reliably control his surroundings, return to the alley at will, or control the entities he encounters. His thoughts increasingly turn to Victoria there.
 3. His conversations with Miriam become personal, including his encounter with Victoria and her relationship with Gabriel's father.
-4. Clement comes to suspect the sleepers are present, without identifying any. He visits Miriam, meets Gabriel, admits his original dishonesty and continues exploring out of curiosity.
-5. Miriam remains unable to achieve lucidity. Clement feels both sympathy and satisfaction at his apparent advantage. His search for Victoria continues.
+4. Clement comes to suspect the sleepers are present, without identifying any. He visits Miriam, meets Gabriel, admits the full extent of his initial self-serving motives and his dishonesty about the lucid-dream research, and continues exploring out of curiosity.
+5. Miriam remains unable to achieve lucidity. Clement feels both sympathy and satisfaction at his apparent advantage. His search for Victoria continues; he interprets her hesitation in the Gyron interview as a possible sign of relationship trouble, while Miriam offers a less flattering alternative.
 
 **Notes**
 

@@ -27,7 +27,7 @@ Derived from [approved prose](draft.md) and [genome](G024-the-consolation-prize.
 - Her hesitation on camera and her thought of her boyfriend afterward reveal different facets of the same unresolved relationship.
 
 ## Connections
-- [G025](../G025-victoria/draft.md) establishes the later circulation of clips of Victoria confronting Gyron. Clement recognizes her and learns her name from this footage and associated comments.
+- [G025](../G025-victoria/draft.md) establishes the later circulation of clips of Victoria confronting Gyron. Clement recognizes her and learns her name, that she studies medicine and that she has a boyfriend from this footage and associated comments. The medical detail gives him a further reason to engage with Miriam; Victoria's conspicuous hesitation feeds his private speculation about her relationship.
 - Gyron, his production team and spectators may have competing incentives to publish, cut, suppress or reframe the encounter. Leah's request raises a separate question about who gets exposed by the footage.
 - The women could reappear independently, but no such return is established.
 
