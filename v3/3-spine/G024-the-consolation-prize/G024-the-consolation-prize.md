@@ -9,26 +9,27 @@ needs: []
 cycle:
   shape: scene
   scene:
-    goal: "Entertain herself and turn Gyron's own arguments against him."
-    conflict: "Gyron controls the spectacle, the microphone and the audience's expectations."
-    disaster: "Yes, but: she exposes the contradiction, yet his final personal attack leaves her visibly shaken."
-  note: "The public victory does not resolve Victoria's private shame; the encounter with the teacher remains open."
+    goal: "Interrupt Leah's public humiliation and get her out of the crowd."
+    conflict: "Gyron redirects the spectacle onto Victoria and probes her own relationship."
+    disaster: "Yes, but: she gets Leah away, while the encounter leaves her private contradiction exposed to herself and potentially to an audience."
+  note: "The rescue succeeds. Victoria's own sexual anticipation, desire for fidelity and affection for her boyfriend remain unresolved."
 ---
 
-**Logline.** Bored by an uneventful afternoon, Victoria dismantles a misogynistic campus entertainer's advice by making his preferred relationship model unattractive to his own audience.
+**Logline.** On her way towards a night of sexual possibility, Victoria impulsively intervenes when a street interviewer humiliates a young woman for going out without her boyfriend; her own relationship becomes an uncomfortable question.
 
 **Beats**
 
-1. Victoria stops at a public debate tent and watches Gyron condemn deceptive appearance, warn a young man against being selected for provision rather than desire, and prescribe financial dependence to a nursing student.
-2. A teacher resists Gyron's advice to gain leverage over his higher-earning girlfriend. Victoria takes an interest in him, exaggerates her appearance, and attracts Gyron's attention.
-3. She attacks Gyron's masculine confidence, then elicits his admission that a woman's earnings are not themselves a defect.
-4. She asks him to choose between two hypothetical husbands: the one she desires more and the one who can afford to support her without her working. He endorses the provider.
-5. She recalls his warning to the earlier challenger, exposing the incentives his own advice creates even for loyal, nonexploitative women. Gyron redirects to her personal credibility and ends the exchange.
-6. Shaken despite her victory, Victoria returns to the teacher and leaves with him. She buttons and then unbuttons her blouse.
+1. Victoria relishes the physical anticipation of an unpredictable night, reflects on her uncanny eye for receptive and pleasant men, and resents that her relationship cannot furnish this particular experience. She genuinely likes her boyfriend and would be upset if he sought the same thing.
+2. Near the park, Gyron questions Leah about her dress and absent boyfriend. Leah explains her boyfriend bought the dress and that she is simply going dancing. Gyron calls him a cuck, and the initially amused exchange becomes humiliating.
+3. Victoria interrupts on impulse, insults Gyron's haircut, checks on Leah, and tries to lead both girls away. Gyron grabs her arm and she demands he let go.
+4. Gyron redirects his questions at Victoria. She challenges the assumption that women need permission and attacks his presumed insecurity. He changes tack, asking her name and whether she is happy with her boyfriend.
+5. Her hesitation exposes the private contradiction. She retaliates with a joke about his girlfriend, then rejects his claim that no worthwhile man will take her seriously. His colleague inadvertently cheers her retort.
+6. Leah asks to leave and asks not to be included in the video to protect her boyfriend from public ridicule. Victoria leaves with both women and takes out her phone, wanting to tell her boyfriend about the haircut.
 
 **Notes**
 
-- Victoria's opening motivation is boredom. Her sexuality and discomfort with its social meaning emerge through action and reaction, without resolving her longer arc.
-- Gyron is a fictional entertainer inspired by Myron Gaines; the scene does not reproduce an actual exchange.
-- The teacher's subsequent relationship with Victoria, the chronology, and the exact chapter placement remain open.
-- User approved spine placement, with prose feedback to follow. Preserve the draft as presented.
+- Victoria intervenes for Leah, not to seek the microphone or stage an ideological debate. Her attraction to sexual possibility predates the confrontation and is not pathologized.
+- Her private desire for reciprocal monogamy and genuine affection coexist with her anticipation of casual encounters. No new sexual encounter or relationship outcome is established.
+- Gyron is a fictional entertainer inspired by Myron Gaines; this is not a reproduction of an actual exchange.
+- Leah has her own relationship and interests. Her request concerning the footage does not establish whether it will be honored.
+- User approved the replacement prose for spine commitment. Earlier versions remain in Git history.

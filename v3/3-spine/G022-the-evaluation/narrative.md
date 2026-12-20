@@ -37,4 +37,4 @@ Derived from [approved prose](draft.md) and [genome](G022-the-evaluation.md). Au
 - Jess and the friends can complicate any new commitment through schedules, competing loyalties, or unchanged habits he now experiences differently, not merely by supplying commentary.
 
 ## Boundaries
-- Author-side: Alba knows Miriam through the hospital and has offered to introduce her to Clement. Her identity and role remain undisclosed in the prose. No reply, meeting, new research goal, explicit exchange or specific grade increase is established. Alba's daughter's identity remains open. Do not identify the professor with the male teacher in G024. Follow [world](../../world.md), [narrative constraints](../../narrative.md) and [reveal order](../../reveal-order.md).
+- Author-side: Alba knows Miriam through the hospital and has offered to introduce her to Clement. Her identity and role remain undisclosed in the prose. No reply, meeting, new research goal, explicit exchange or specific grade increase is established. Alba's daughter's identity remains open. Follow [world](../../world.md), [narrative constraints](../../narrative.md) and [reveal order](../../reveal-order.md).

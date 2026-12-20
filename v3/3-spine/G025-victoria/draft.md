@@ -122,27 +122,27 @@ On Saturday, Alex sent him a video.
 
 **Alex:** women ☕ 
 
-Clement opened it. A woman was standing at a microphone in front of Gyron Maines.
+Clement opened it. A woman was standing in front of Gyron Maines.
 
-"If I marry the funny one, I have to keep working. I can't be the kind of wife you want me to be."
+"Did your mum give you permission to go out with that fucking haircut?"
 
 He stopped the video and brought the phone closer to his face. No fucking way.
 
-He dragged the little circle back to the beginning. The woman had her hair over one shoulder. She was wearing a short skirt and a blouse, the top buttons undone. As Gyron began answering her, she tilted her head slightly and pressed her lips together.
+He dragged the little circle back to the beginning. She was wearing a little black top and a long skirt with a slit almost to her hip. He watched her turn towards someone outside the frame.
 
 It was her.
 
 He got out of bed. "Fuck." He watched the video standing up.
 
-He knew Gyron. They'd watched some of his longer interviews on Discord, although Clement generally preferred the guys who went into more detail about evolutionary psychology. Gyron had a tendency to interrupt people before they'd finished making their points. He was doing it now. She didn't seem particularly bothered.
+He knew Gyron. They'd watched some of his longer interviews on Discord, although Clement generally preferred the guys who went into more detail about evolutionary psychology. The clip cut to a later exchange.
 
-"You want me to give up my own money, so I have to turn down men I want for men who can afford me. Then you tell those men to be suspicious of women who chose them for their money."
+"Oh, bless her. Is she allowed out, or are you worried she'll meet somebody better than you?"
 
 Clement grinned.
 
-"Gyron, I'd make a much better gold digger if I listened to you."
+"I can understand the concern, actually. It's not a terribly high bar, is it?"
 
-The crowd erupted. He watched her smile. God, she was pretty.
+People laughed. He watched her smile. God, she was pretty.
 
 He opened the conversation with Alex.
 
@@ -154,9 +154,9 @@ He erased the second message before sending it. Alex was going to ask him a hund
 
 **Clement:** where's the full video?
 
-Alex sent him a link to another account. This one had published several clips of the confrontation, including one in which Gyron made a rather unflattering assessment of her suitability as a wife. Clement watched that one twice.
+Alex sent him a link to another account. This one had published several clips of the confrontation, including one that showed Victoria trying to get another girl away from Gyron. Clement watched that one twice.
 
-The second time, he found himself watching her hands. She'd been holding the microphone stand quite casually before Gyron commented on her appearance. Afterwards, her fingers tightened around it. He didn't like that.
+The second time, he found himself watching Gyron's hand. He'd actually grabbed Victoria by the arm as she was leaving. He didn't like that.
 
 He opened the comments.
 
@@ -164,11 +164,11 @@ He opened the comments.
 
 *Imagine her body count.*
 
-*Gyron couldn't even answer the question lmao.*
+*She got him with the haircut lmao.*
 
 *She knew exactly what she was doing dressing like that.*
 
-He started typing a reply to the last comment. Of course she'd known what she was doing. That was the fucking point. He deleted it.
+He started typing a reply to the last comment. What the fuck did her outfit have to do with him grabbing her? He deleted it.
 
 One of the videos had been reposted with a caption.
 
@@ -200,23 +200,23 @@ He went back to the woman who'd commented that she'd spoken to Victoria and comp
 
 ***
 
-"Mate, she's not even making an argument."
+"Mate, she's just insulting him."
 
-"She is, though."
+"That's not all she's doing."
 
-"No, listen. The whole premise is bullshit. Women don't actually behave like that."
+"No, listen. Gyron's got a point."
 
 Clement adjusted his headphones. Martin was sharing his screen. The three of them had been supposed to start a game twenty minutes ago.
 
-"She's talking about two hypothetical guys," Clement said.
+"He called the other girl's boyfriend a cuck because he'd bought her a dress," Clement said.
 
-"Exactly. In reality, she's going to find the rich guy more attractive. That's the whole point."
+"That's not why. It's about what happens when girls go clubbing without their boyfriends."
 
-"Well, clearly not always."
+"He doesn't even know them."
 
 Alex laughed. "Are we defending the hoes now?"
 
-"Fuck off. I'm saying you can disagree with somebody and still acknowledge that they've made a decent argument."
+"Fuck off. I'm saying she can have a point without you having to agree with everything she says."
 
 Martin played the clip again.
 
@@ -242,7 +242,7 @@ Clement looked at Victoria's face. He'd wondered what she'd been doing after she
 
 "Exactly."
 
-"But that's got nothing to do with whether she's right about the money thing."
+"But that's got nothing to do with how he was treating the other girl."
 
 "Oh, for fuck's sake."
 
@@ -276,11 +276,11 @@ Clement laughed with them. He'd spent weeks wanting them to believe him, and for
 
 ***
 
-The next afternoon, Clement took his laptop to the park. He had some reading to do for the following morning and figured he might as well do it outside. He bought a coffee and sat on a bench overlooking the lawn where Gyron's tent had been. The only people on it were a family having lunch and a group of boys kicking a ball around.
+The next afternoon, Clement took his laptop to the park. He had some reading to do for the following morning and figured he might as well do it outside. He bought a coffee and sat on a bench near the entrance where Gyron had been interviewing people. A family was having lunch on the lawn and a group of boys were kicking a ball around.
 
 He got through about two pages before his attention began to wander. Every time somebody passed along the path behind him, he found himself turning around. Once, he was so convinced that he'd recognized her that he'd already closed his laptop by the time the woman came close enough for him to see her face. He pretended he'd been about to get up anyway and went to buy another coffee.
 
-There was a reply to his message. The woman had only met Victoria at the event and hadn't thought to ask for her contact details. Clement thanked her, then wrote to the account that had posted the original video. He asked if they could forward a message from him if they happened to know Victoria.
+There was a reply to his message. The woman had only met Victoria that evening and hadn't thought to ask for her contact details. Clement thanked her, then wrote to the account that had posted the original video. He asked if they could forward a message from him if they happened to know Victoria.
 
 He was getting cold by the time he packed his things. On the way home, he stopped at McDonald's. He wasn't particularly hungry, but he bought something to eat and found a table facing the entrance.
 
@@ -386,7 +386,7 @@ She began writing. Clement minimized the call and opened a new browser tab.
 
 "Did you have any luck?"
 
-"Not yet. I'm still researching induction techniques." He was eating crisps, with a video of the debate open on his computer. He'd just discovered another recording of it and was considerably more interested in that than in any of the tabs he'd opened about lucid dreaming.
+"Not yet. I'm still researching induction techniques." He was eating crisps, with a video of the confrontation open on his computer. He'd just discovered another recording of it and was considerably more interested in that than in any of the tabs he'd opened about lucid dreaming.
 
 "Okay. Let me know."
 
@@ -610,9 +610,9 @@ That sounded sufficiently scientific. He took a photograph and sent it to Miriam
 
 **Miriam:** Good luck!
 
-He put his phone away. Ten minutes later, he took it out again and watched Victoria tell Gyron that she didn't have to settle for men like him. He imagined what he'd say if he ever met her again.
+He put his phone away. Ten minutes later, he took it out again and watched Victoria tell Gyron that she didn't want men like him wasting her time. He imagined what he'd say if he ever met her again.
 
-He'd probably tell her he'd seen the video. She'd laugh. He'd explain that although he agreed with Gyron on certain things, he'd thought her argument was actually quite clever. No. He wouldn't mention agreeing with Gyron.
+He'd probably tell her he'd seen the video. She'd laugh. He'd explain that although he agreed with Gyron on certain things, he'd thought the way she'd handled him was brilliant. No. He wouldn't mention agreeing with Gyron.
 
 He wondered how she'd react if he told her about the name. He'd have to show her the messages. Otherwise, she'd think he'd made it up. He fell asleep smiling.
 

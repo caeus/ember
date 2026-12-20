@@ -185,7 +185,7 @@ Clement's field of study is now established as marketing (superseding the open p
 
 | id | title | pov | when | verdict | notes |
 |---|---|---|---|---|---|
-| G024 | [The Consolation Prize](3-spine/G024-the-consolation-prize/draft.md) | Victoria | chronology and chapter placement open | spine (user request) | approved for placement; feedback pending; Victoria exposes Gyron's contradictory advice on provision and desire without resolving her own shame |
+| G024 | [The Consolation Prize](3-spine/G024-the-consolation-prize/draft.md) | Victoria | chronology and chapter placement open | spine (user request) | user-approved replacement prose; Victoria intervenes in Leah's humiliation by Gyron, whose question exposes her unresolved relationship tension; recorded confrontation supplies G025's clips |
 
 ## Out-of-band spine commitment — G025
 
